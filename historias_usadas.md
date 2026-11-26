@@ -1,0 +1,12 @@
+# Historias ya hechas (no repetir)
+- Violet Jessop (la insumergible)
+- Vesna Vulović (caída de 10.000 m)
+- Tsutomu Yamaguchi (dos bombas atómicas)
+- Roy Sullivan (7 rayos)
+- Phineas Gage (barra de hierro)
+- Hiroo Onoda (29 años en guerra)
+- Mike, el pollo sin cabeza
+- Stanislav Petrov (evitó la guerra nuclear)
+- La guerra de los emús
+- Juan Pujol «Garbo» (espía doble)
+- Ann Hodges (meteorito en el sofá)

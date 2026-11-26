@@ -9,7 +9,8 @@ Cada video: `id`, `titulo`, `video` (ruta en este repo), `portada` (ruta), `capt
 URL pública de un archivo: `https://raw.githubusercontent.com/garypantojasosa-coder/pasodeverdad-videos/main/<ruta>`
 
 ## Reglas de publicación (cada ejecución)
-1. Publicar como máximo **1** video por ejecución: el primero con `estado: pendiente`, en orden.
+1. Publicar como máximo **1** video por ejecución: el primero con `estado: pendiente`, en orden, saltando los que
+   tengan `no_antes_de` posterior a la fecha de hoy (hora de Canarias). Ese día, publícalo antes que los demás.
 2. Antes de publicar, comprobar con get_data (media_caption, timestamp, últimos 7 días) que ese
    título no esté ya publicado. Si ya está, marcarlo `publicado` y NO volver a subirlo.
 3. No publicar si en las últimas 4 horas ya salió otro Reel de la cuenta.
