@@ -1,0 +1,51 @@
+# Producción diaria — PASÓ DE VERDAD
+
+Objetivo: **2 videos nuevos al día**, listos en la cola de Instagram (`cola.json`) antes de las 16:00 (hora de Canarias),
+y enviados al usuario con portada, título y descripción para que los suba a TikTok y otras redes.
+Calidad por encima de todo: cada video debe poder hacerse viral.
+
+## 1. Elegir la historia
+- Historia **real y verificable**, que parezca mentira, con un dato final aún más fuerte.
+- Que no esté en `historias_usadas.md`. Revisa también `informes/aprendizajes.md` (qué temas y ganchos funcionan mejor)
+  y prioriza esos temas. Hasta ahora: supervivencia imposible, guerra/espías y récords rinden más que los de animales.
+- Si una fecha de aniversario cae en los próximos días, aprovéchala (campo `no_antes_de` en cola.json).
+- Verifica cada dato con **al menos 2 fuentes fiables** (WebSearch/WebFetch). Si un dato no se puede confirmar, quítalo.
+  Nada de inventar cifras, fechas ni citas.
+
+## 2. Guion (50–55 s)
+- 140–150 palabras (más de 160 se pasa de 58 s). 9–11 frases cortas = 9–11 «beats».
+- Frase 1 = GANCHO: el dato más increíble en ≤ 12 palabras («A este hombre… y siguió hablando»).
+- Un mini-gancho cada 10–15 s («Y aquí viene lo increíble…»). El dato más fuerte, al final.
+- **Todos los números escritos con letras** (mil novecientos cuarenta y cuatro, veintisiete…), para que la voz los lea bien.
+- Tono cercano, español neutro de España. Sin violencia gráfica ni símbolos de odio (nada de esvásticas, sangre, etc.).
+- Añade el guion a `motor/scripts.json` con id `NN_apellido` (NN = siguiente número libre, mira `videos/`).
+
+## 3. Voz (ElevenLabs, voz de Marcos)
+- `creative_generate_speech`: model_id `eleven_v4`, voice_id `eEyWolF7iBpMA65GbtAm` («Marcos The Agent»),
+  `generations_count: 1`, prompt = el guion completo en una sola línea. NUNCA repitas la llamada para reintentar (cobra otra vez).
+- `creative_get_generations` (flow_id + generation_id) → `full_res_url` → `curl -sS -o motor/voice/ID.mp3 "<url>"`.
+- `cd motor && python3 prep.py ID` → recorta, ajusta a ≤ 54 s, transcribe y alinea palabras (`timings/ID.json`).
+  Requiere `pip install --break-system-packages faster-whisper` si falta (si falla, prep.py usa un reparto aproximado).
+
+## 4. Animación (estilo papel recortado)
+- Escribe `motor/story_apellido.py` siguiendo los ejemplos `story_gage.py`, `story_garbo.py`, `story_hodges.py`:
+  un plano por beat (`SHOTS`), personajes articulados (`chars.py`: `DEF_LOOK`, `mk`, `idle`, `walk`, `talk`, `draw_fig`),
+  objetos (`props.py`), fondos/efectos/etiquetas (`engine.py`). Sincroniza todo con las palabras (`c.wf("palabra")`).
+- Reglas visuales: algo se mueve SIEMPRE (cámara, personaje, partículas); cada dato clave tiene su etiqueta de papel;
+  el gancho tiene impacto visual en los primeros 2 s; contenido importante entre y=700 y y=1800 (los subtítulos van en y≈540).
+  Los personajes son siempre caricaturas de papel genéricas.
+- Previsualiza: `python3 render.py ID preview t1 t2 ...` → mira `/tmp/prev_ID.jpg` con Read y corrige lo que se vea mal
+  (solapes, textos cortados, cosas fuera de cuadro). No renderices completo hasta que la previsualización esté bien.
+- Render: `python3 render.py ID part 0 2 & python3 render.py ID part 1 2` (2 procesos) y espera a que terminen.
+- Audio + montaje: `python3 audio.py ID PVNN_Titulo_Sin_Tildes` → `motor/final/…mp4` (-14 LUFS).
+- Portada: `python3 cover.py ID <segundo> "LÍNEA 1|LÍNEA 2|LÍNEA 3" "PALABRA,CLAVE" PVNN_portada` → `motor/covers/`.
+- Revisa 6–8 fotogramas del video final y la portada antes de seguir.
+
+## 5. Entrega
+- Copia el mp4 a `videos/` y la portada a `portadas/`. Añade la historia a `historias_usadas.md`.
+- Añade el video al final de `cola.json` con `estado: pendiente` y su `caption` según las reglas de PUBLICACION.md
+  (gancho + 2–3 frases + pregunta + 6–8 hashtags con #).
+- Commit (mensaje terminado en «Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>») y push a main.
+  No subas `motor/work/`, `motor/voice/` ni `motor/final/` (están en .gitignore).
+- Envía al usuario con SendUserFile el mp4 y la portada, y con SendUserMessage el título y la descripción
+  en bloques de código para copiar y pegar.

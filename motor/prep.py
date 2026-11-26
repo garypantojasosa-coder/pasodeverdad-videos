@@ -13,8 +13,16 @@ subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(
 dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", vw], capture_output=True, text=True).stdout)
 # transcribe final voice
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vw, "-ac", "1", "-ar", "16000", "-f", "f32le", f"/tmp/{VID}.f32"], check=True)
-subprocess.run(["python3", f"{D}/wh.py", f"/tmp/{VID}.f32", f"/tmp/{VID}_wh.json"], check=True, capture_output=True)
-wh = json.load(open(f"/tmp/{VID}_wh.json"))
+try:
+    subprocess.run(["python3", f"{D}/wh.py", f"/tmp/{VID}.f32", f"/tmp/{VID}_wh.json"], check=True, capture_output=True, timeout=900)
+    wh = json.load(open(f"/tmp/{VID}_wh.json"))
+except Exception as e:  # fallback sin whisper: reparte palabras por longitud dentro de los tramos con voz
+    print("whisper no disponible, uso reparto aproximado:", e)
+    a = np.fromfile(f"/tmp/{VID}.f32", dtype=np.float32); fr = 160; en = np.sqrt(np.convolve(a**2, np.ones(fr)/fr, "same")[::fr])
+    voiced = en > max(0.01, en.max()*0.06); t = np.arange(len(voiced))*fr/16000
+    sw0 = [w for b in json.load(open(f"{D}/scripts.json"))[VID]["beats"] for w in b.split()]
+    tv = t[voiced]; L = np.array([len(w) + 2 for w in sw0], float); cum = np.concatenate([[0], np.cumsum(L)])/L.sum()
+    idx = (cum*(len(tv) - 1)).astype(int); wh = [{"text": w, "start": float(tv[idx[i]]), "end": float(tv[max(idx[i], idx[i+1] - 1)])} for i, w in enumerate(sw0)]
 script = json.load(open(f"{D}/scripts.json"))[VID]
 sw = [t for b in script["beats"] for t in b.split()]
 def n(s): s = unicodedata.normalize("NFD", s.lower()); return re.sub(r"[^a-z0-9ñ]", "", "".join(c for c in s if unicodedata.category(c) != "Mn"))
