@@ -47,5 +47,8 @@ Calidad por encima de todo: cada video debe poder hacerse viral.
   (gancho + 2–3 frases + pregunta + 6–8 hashtags con #).
 - Commit (mensaje terminado en «Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>») y push a main.
   No subas `motor/work/`, `motor/voice/` ni `motor/final/` (están en .gitignore).
-- Envía al usuario con SendUserFile el mp4 y la portada, y con SendUserMessage el título y la descripción
-  en bloques de código para copiar y pegar.
+- **Siempre darle al usuario la opción de descargar cada video** (lo sube él a TikTok y otras redes):
+  una llamada a SendUserFile por cada mp4 (solo ese archivo, display "render") y otra aparte para su portada.
+  Después, con SendUserMessage: título y descripción en bloques de código para copiar y pegar, y los enlaces
+  de descarga directa `https://raw.githubusercontent.com/garypantojasosa-coder/pasodeverdad-videos/main/videos/<archivo>.mp4`
+  y `.../portadas/<archivo>.jpg` (se abren en el navegador del móvil y se guardan con «Descargar»).
