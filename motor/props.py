@@ -286,3 +286,12 @@ def clock_hands(img, x, y, t, sc=1.0):
     a1 = t*6; a2 = t*.5
     d.line((x, y, x + math.sin(a1)*80*sc, y - math.cos(a1)*80*sc), fill=(30, 30, 34, 255), width=int(8*sc))
     d.line((x, y, x + math.sin(a2)*55*sc, y - math.cos(a2)*55*sc), fill=(30, 30, 34, 255), width=int(12*sc))
+
+# ------------------------------------------------------------------ mascota del canal: PEPE VERDAD (detective)
+from chars import DEF_LOOK as _DL
+PEPE = dict(_DL); PEPE.update(hat="fedora", hat_col=(60, 50, 44), shirt=(255, 196, 40), shirt_d=(220, 160, 20), pants=(60, 60, 72),
+                              lapels=(236, 176, 30), tie=(206, 50, 40), collar=(255, 255, 255), mustache=True, hair=(60, 40, 30), belt=None, boot=(40, 30, 26))
+def pepe_lupa(c, h):
+    x, y = h; c.cap((x, y), (x + 40, y - 60), 14, (80, 56, 36)); c.circ(x + 62, y - 96, 46, (50, 50, 56)); c.circ(x + 62, y - 96, 36, (200, 230, 245)); c.circ(x + 50, y - 108, 10, (255, 255, 255))
+def pepe_sello(c, h):
+    x, y = h; c.rect((x - 34, y - 20, x + 34, y + 10), (206, 50, 40), 6); c.cap((x, y - 20), (x, y - 70), 18, (110, 76, 50)); c.circ(x, y - 78, 22, (110, 76, 50))

@@ -34,6 +34,10 @@ Calidad por encima de todo: cada video debe poder hacerse viral.
 - **Series reconocibles** en el título y en pantalla: «SOBREVIVIÓ A LO IMPOSIBLE», «ESPÍAS DE VERDAD»,
   «ANIMALES QUE HICIERON HISTORIA»… con su número (#1, #2…). Las series hacen que la gente siga la cuenta.
 - **Cierre con motivo para seguir**: última frase tipo «Y mañana, una historia todavía más increíble».
+- **Mascota PEPE VERDAD** (detective de papel, gabardina amarilla; `from props import PEPE, pepe_lupa, pepe_sello`):
+  sale SIEMPRE en el último plano, entrando por un lado, con el sello (`hand_f=pepe_sello`) y estampando
+  `show_stamp(..., "VERIFICADO")`, y un bocadillo «¡Sígueme para más!». Puede salir también en el gancho con la lupa.
+  Siempre el mismo aspecto: así la gente reconoce el canal.
 - **Datos que la gente quiera compartir**: récords, «el único», «el primero», cifras imposibles.
 
 ## 4. Animación (estilo papel recortado)
