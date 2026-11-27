@@ -3,7 +3,9 @@ import math, random
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-W, H, FPS = 1080, 1920, 30
+import os as _os
+LAND = _os.environ.get("PV_FMT") == "land"
+W, H, FPS = (1920, 1080, 30) if LAND else (1080, 1920, 30)
 MF = "/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf"
 _FC = {}
 def font(size, wt="Bold"):
@@ -322,8 +324,9 @@ def check(img, cx, cy, r, a, col=GREEN):
 
 def brand(img):
     d = ImageDraw.Draw(img, "RGBA")
-    d.rounded_rectangle([56, 118, 108, 170], 13, fill=YEL); d.text((82 - d.textlength("PV", font=f_logo)/2, 125), "PV", font=f_logo, fill=DARK)
-    d.text((122, 125), "PASÓ DE VERDAD", font=f_logo, fill=(255, 255, 255, 230))
+    oy = -72 if LAND else 0
+    d.rounded_rectangle([56, 118 + oy, 108, 170 + oy], 13, fill=YEL); d.text((82 - d.textlength("PV", font=f_logo)/2, 125 + oy), "PV", font=f_logo, fill=DARK)
+    d.text((122, 125 + oy), "PASÓ DE VERDAD", font=f_logo, fill=(255, 255, 255, 230))
 
 def make_groups(words):
     groups, cur = [], []
@@ -347,10 +350,13 @@ def captions(img, t, groups, vend):
             full = [d.textlength(w["text"], font=f_capb) for w in g]
             lines = [[]]; lw = 0
             for i in range(len(toks)):
-                if lw + full[i] > W - 200 and lines[-1]: lines.append([]); lw = 0
+                if lw + full[i] > (1300 if LAND else W - 200) and lines[-1]: lines.append([]); lw = 0
                 lines[-1].append(i); lw += full[i] + 20
             for li, idx in enumerate(lines):
-                tot = sum(ws_[i] for i in idx) + 20*(len(idx)-1); x = (W - tot)/2; y = 540 + li*84
+                tot = sum(ws_[i] for i in idx) + 20*(len(idx)-1); x = (W - tot)/2; y = (H - 90 - 84*len(lines) + li*84) if LAND else 540 + li*84
+                if LAND and li == 0:
+                    mw = max(sum(full[i] for i in ix) + 20*(len(ix)-1) for ix in lines)
+                    d.rounded_rectangle(((W - mw)/2 - 34, y - 14, (W + mw)/2 + 34, y + 84*len(lines) + 4), 26, fill=(14, 14, 20, 150))
                 for i in idx:
                     fn, cw = fonts[i]
                     col = (255, 255, 255, 255) if cw else (235, 235, 235, 150)

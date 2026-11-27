@@ -9,7 +9,7 @@ D = os.path.dirname(os.path.abspath(__file__))
 VID = sys.argv[1]
 TM = json.load(open(f"{D}/timings/{VID}.json"))
 story = importlib.import_module("story_" + VID.split("_", 1)[1])
-WORDS = TM["words"]; BEATS = TM["beats"]; DUR = TM["dur"] + 1.0
+WORDS = TM["words"]; BEATS = TM["beats"]; DUR = TM["dur"] + getattr(story, "TAIL", 1.0)
 GROUPS = make_groups(WORDS)
 NOCAP = os.environ.get("NOCAP") == "1"
 
@@ -29,9 +29,7 @@ SPANS = shot_spans()
 class Ctx:
     def __init__(s, sh, t0, t1):
         s.sh, s.t0, s.t1, s.T = sh, t0, t1, t1 - t0; s.store = {}
-        b = BEATS[sh["beat"]]; nw = len(b["text"].split())
-        k0 = sum(len(x["text"].split()) for x in BEATS[:sh["beat"]])
-        s.bw = WORDS[k0:k0+nw]
+        s.bw = [x for x in WORDS if t0 - .25 <= x["start"] < t1]
     def w(s, k, end=False):
         """time (local to shot) of k-th word of this beat (negative k from end)."""
         x = s.bw[k]; return (x["end"] if end else x["start"]) - s.t0
@@ -95,9 +93,9 @@ if __name__ == "__main__":
                 ctx.lt = n/FPS - a; ctx.t = n/FPS
                 for ps in ctx.store.values(): ps.step(1/FPS)
             ims.append(frame(ctx, t - a))
-        cols = min(6, len(ims)); rows = (len(ims) + cols - 1)//cols
-        sheet = Image.new("RGB", (cols*360, rows*640))
-        for k, im in enumerate(ims): sheet.paste(im.resize((360, 640)), ((k % cols)*360, (k//cols)*640))
+        tw, th = (W//4, H//4) if W > H else (360, 640); cols = min(4 if W > H else 6, len(ims)); rows = (len(ims) + cols - 1)//cols
+        sheet = Image.new("RGB", (cols*tw, rows*th))
+        for k, im in enumerate(ims): sheet.paste(im.resize((tw, th)), ((k % cols)*tw, (k//cols)*th))
         sheet.save(f"/tmp/prev_{VID}.jpg"); print("preview ok")
     elif mode == "part":
         N, M = int(sys.argv[3]), int(sys.argv[4])

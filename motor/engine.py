@@ -4,7 +4,9 @@ import math, random, json, os, sys, functools
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageChops
 
-W, H, FPS = 1080, 1920, 30
+import os as _os
+LAND = _os.environ.get("PV_FMT") == "land"
+W, H, FPS = (1920, 1080, 30) if LAND else (1080, 1920, 30)
 GF = "/usr/share/fonts/truetype/google-fonts/ofl/"
 _F = {}
 def anton(s):

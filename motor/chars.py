@@ -16,7 +16,7 @@ def mk(**k):
     p = dict(DEF_POSE); p.update(k); return p
 
 def walk(t, speed=1.7, amp=1.0):
-    ph = t*2*math.pi*speed; s = math.sin(ph)
+    ph = round(t*speed*16)/16*2*math.pi; s = math.sin(ph)
     return dict(lf=(.42*s*amp, -.05 - .35*max(0, -s)*amp), lb=(-.42*s*amp, -.05 - .35*max(0, s)*amp),
                 af=(-.5*s*amp, .25), ab=(.5*s*amp, .25), bob=-abs(math.cos(ph))*14*amp, lean=-.04)
 
@@ -27,8 +27,8 @@ def idle(t, seed=0):
 
 def talk(t, seed=0):
     m = "talk" if (math.sin(t*13 + seed) + math.sin(t*7.3 + seed)) > -.3 else "smile"
-    g = math.sin(t*3.1 + seed)
-    return dict(mouth=m, af=(.35 + g*.12, 2.0 + g*.45), tilt=math.sin(t*2.3 + seed)*.04)
+    g = round(math.sin(t*3.1 + seed)*4)/4
+    return dict(mouth=m, af=(.35 + g*.12, 2.0 + g*.45), tilt=round(math.sin(t*2.3 + seed)*4)/100)
 
 def _limb(c, p0, a1, l1, a2, l2, w1, w2, col, col2=None):
     x1 = p0[0] + math.sin(a1)*l1; y1 = p0[1] + math.cos(a1)*l1
@@ -186,6 +186,7 @@ def figure(L, p, pose_key=None):
     return im, (hcx + 20, hcy + 20), (hf[0] + 20, hf[1] + 20)
 
 _FC = {}
+_AC = {}
 def figure_c(L, p, key):
     """cached figure for static background characters."""
     if key not in _FC: _FC[key] = figure(L, p)
@@ -193,7 +194,16 @@ def figure_c(L, p, key):
 
 def draw_fig(img, L, p, x, floor, sc=1.0, flip=False, key=None, rot=0):
     """place figure so its feet stand on y=floor at x. returns head & hand positions in screen coords."""
-    spr, hp, fp = figure_c(L, p, key) if key else figure(L, p)
+    if key: spr, hp, fp = figure_c(L, p, key)
+    else:
+        bob = p.get("bob", 0); p0 = dict(p); p0["bob"] = 0
+        if not (p0["eyes"] == "spiral" or p0["mouth"] == "wobble"): p0["t"] = 0
+        ak = (id(L),) + tuple((k, round(v, 2) if isinstance(v, float) else (tuple(round(x, 2) for x in v) if isinstance(v, tuple) else (id(v) if callable(v) else v))) for k, v in sorted(p0.items()))
+        if ak not in _AC:
+            if len(_AC) > 700: _AC.pop(next(iter(_AC)))
+            _AC[ak] = figure(L, p0)
+        spr, hp, fp = _AC[ak]
+        floor = floor + bob*sc
     if flip: spr = spr.transpose(Image.FLIP_LEFT_RIGHT); hp = (spr.width - hp[0], hp[1]); fp = (spr.width - fp[0], fp[1])
     # feet at about y = HIPY + 300 + 20 (canvas) + 20 pad
     fy = HIPY + 320 + 20
