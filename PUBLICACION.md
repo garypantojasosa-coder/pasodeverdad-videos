@@ -38,6 +38,13 @@ tema, caption, hora). Mantener `informes/aprendizajes.md` con las conclusiones a
 está pendiente (se puede reescribir el caption en cola.json antes de publicar).
 Responder comentarios nuevos solo si son preguntas sobre la historia, en tono amable y breve.
 
+## Después de publicar (cada Reel)
+- Publicar un **primer comentario** con `create_comment` en el Reel nuevo: una pregunta corta que invite a debatir
+  (ej. «¿Tú habrías hecho lo mismo? 👀» o «¿Conocías esta historia? Sí / No»). Solo 1 comentario por Reel.
+- Publicar una **historia** con `create_story` usando la portada (image_url = raw URL de la portada) para avisar
+  a los seguidores del Reel nuevo. Solo 1 historia por Reel.
+- Contestar los comentarios de la gente con amabilidad (preguntas o reacciones), sin spam.
+
 ## Nunca
 - Publicar más de 1 video por ejecución ni más de 4 al día.
 - Borrar publicaciones, ni tocar otras cuentas (YouTube FrestyleTattoo, etc.).

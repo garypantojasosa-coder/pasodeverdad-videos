@@ -28,6 +28,14 @@ Calidad por encima de todo: cada video debe poder hacerse viral.
 - `cd motor && python3 prep.py ID` → recorta, ajusta a ≤ 54 s, transcribe y alinea palabras (`timings/ID.json`).
   Requiere `pip install --break-system-packages faster-whisper` si falta (si falla, prep.py usa un reparto aproximado).
 
+## 3b. Lo que aprendimos de las cuentas grandes del nicho (aplicar SIEMPRE)
+- **Texto gancho en pantalla los primeros 1,5 s**: el titular del video en grande (como la portada) encima de la
+  primera escena, para que quien hace scroll entienda la historia sin sonido. Luego desaparece y siguen los subtítulos.
+- **Series reconocibles** en el título y en pantalla: «SOBREVIVIÓ A LO IMPOSIBLE», «ESPÍAS DE VERDAD»,
+  «ANIMALES QUE HICIERON HISTORIA»… con su número (#1, #2…). Las series hacen que la gente siga la cuenta.
+- **Cierre con motivo para seguir**: última frase tipo «Y mañana, una historia todavía más increíble».
+- **Datos que la gente quiera compartir**: récords, «el único», «el primero», cifras imposibles.
+
 ## 4. Animación (estilo papel recortado)
 - Escribe `motor/story_apellido.py` siguiendo los ejemplos `story_gage.py`, `story_garbo.py`, `story_hodges.py`:
   un plano por beat (`SHOTS`), personajes articulados (`chars.py`: `DEF_LOOK`, `mk`, `idle`, `walk`, `talk`, `draw_fig`),
