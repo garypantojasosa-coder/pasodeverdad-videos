@@ -10,3 +10,6 @@
 - La guerra de los emús
 - Juan Pujol «Garbo» (espía doble)
 - Ann Hodges (meteorito en el sofá)
+- Juliane Koepcke (ya salió en el video largo PV_LARGO1)
+- Poon Lim (133 días en una balsa)
+- Operación Mincemeat (el muerto que engañó a Hitler)
