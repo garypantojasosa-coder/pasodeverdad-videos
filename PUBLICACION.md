@@ -1,7 +1,8 @@
 # Publicación automática en Instagram — PASÓ DE VERDAD
 
 Cuenta: @paso__de_verdad (Windsor connector `instagram`, account `17841455329633624`).
-Horario: 2 Reels al día, ~16:30 y ~22:30 hora de Canarias.
+Horario: 4 Reels al día, ~10:00, ~14:00, ~18:00 y ~22:00 hora de Canarias (cada tarea arranca a :52 de la hora anterior).
+El informe diario completo lo hace la ejecución de las 10:00; las demás hacen un análisis rápido.
 
 ## Cola (`cola.json`)
 Cada video: `id`, `titulo`, `video` (ruta en este repo), `portada` (ruta), `caption`, `estado`
@@ -13,7 +14,7 @@ URL pública de un archivo: `https://raw.githubusercontent.com/garypantojasosa-c
    tengan `no_antes_de` posterior a la fecha de hoy (hora de Canarias). Ese día, publícalo antes que los demás.
 2. Antes de publicar, comprobar con get_data (media_caption, timestamp, últimos 7 días) que ese
    título no esté ya publicado. Si ya está, marcarlo `publicado` y NO volver a subirlo.
-3. No publicar si en las últimas 4 horas ya salió otro Reel de la cuenta.
+3. No publicar si en las últimas 3 horas ya salió otro Reel de la cuenta.
 4. Publicar con `create_video_post` (video_url = raw URL, cover_url = raw URL de la portada,
    caption del video). Si falla, NO reintentar más de una vez; marcar `error` y avisar.
 5. Tras publicar: guardar `media_id`, `publicado_utc`, `estado: publicado`; commit y push.
@@ -25,7 +26,7 @@ URL pública de un archivo: `https://raw.githubusercontent.com/garypantojasosa-c
 - 5–8 hashtags, todos con #, siempre #pasodeverdad #historiasreales.
 - Emojis solo si encajan con la historia (nunca un animal equivocado).
 
-## Análisis diario (en cada ejecución, el de las 16:30 con informe completo)
+## Análisis diario (en cada ejecución, el de las 10:00 con informe completo)
 Leer con get_data, últimos 14 días: media_caption, timestamp, media_views, media_reach,
 media_reel_avg_watch_time (ms), media_reel_skip_rate, media_like_count, media_comments_count,
 media_saved, media_shares; y diarios: reach, views, accounts_engaged, follower_count.
@@ -38,6 +39,6 @@ está pendiente (se puede reescribir el caption en cola.json antes de publicar).
 Responder comentarios nuevos solo si son preguntas sobre la historia, en tono amable y breve.
 
 ## Nunca
-- Publicar más de 1 video por ejecución ni más de 2 al día.
+- Publicar más de 1 video por ejecución ni más de 4 al día.
 - Borrar publicaciones, ni tocar otras cuentas (YouTube FrestyleTattoo, etc.).
 - Cambiar este horario sin que el usuario lo pida.
