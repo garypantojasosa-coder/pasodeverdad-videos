@@ -1,12 +1,12 @@
 # Producción diaria — PASÓ DE VERDAD
 
-Objetivo: **2 videos nuevos al día**, listos en la cola de Instagram (`cola.json`) antes de las 16:00 (hora de Canarias),
+Objetivo: **4 videos nuevos al día** (se publican 4: 10, 14, 18 y 22 h), listos en la cola de Instagram (`cola.json`) antes de las 10:00 (hora de Canarias),
 y enviados al usuario con portada, título y descripción para que los suba a TikTok y otras redes.
 Calidad por encima de todo: cada video debe poder hacerse viral.
 
 ## 1. Elegir la historia
 - Historia **real y verificable**, que parezca mentira, con un dato final aún más fuerte.
-- Que no esté en `historias_usadas.md`. Revisa también `informes/aprendizajes.md` (qué temas y ganchos funcionan mejor)
+- Que no esté en `historias_usadas.md` ni en el video largo (`motor/story_largo.py`). Revisa también `informes/aprendizajes.md` (qué temas y ganchos funcionan mejor)
   y prioriza esos temas. Hasta ahora: supervivencia imposible, guerra/espías y récords rinden más que los de animales.
 - Si una fecha de aniversario cae en los próximos días, aprovéchala (campo `no_antes_de` en cola.json).
 - Verifica cada dato con **al menos 2 fuentes fiables** (WebSearch/WebFetch). Si un dato no se puede confirmar, quítalo.
@@ -21,6 +21,7 @@ Calidad por encima de todo: cada video debe poder hacerse viral.
 - Añade el guion a `motor/scripts.json` con id `NN_apellido` (NN = siguiente número libre, mira `videos/`).
 
 ## 3. Voz (ElevenLabs, voz de Marcos)
+- Antes de cada voz, `account_get_usage`: si quedan menos de 2.000 caracteres, no generes más y avisa al usuario.
 - `creative_generate_speech`: model_id `eleven_v4`, voice_id `eEyWolF7iBpMA65GbtAm` («Marcos The Agent»),
   `generations_count: 1`, prompt = el guion completo en una sola línea. NUNCA repitas la llamada para reintentar (cobra otra vez).
 - `creative_get_generations` (flow_id + generation_id) → `full_res_url` → `curl -sS -o motor/voice/ID.mp3 "<url>"`.
@@ -34,6 +35,8 @@ Calidad por encima de todo: cada video debe poder hacerse viral.
 - Reglas visuales: algo se mueve SIEMPRE (cámara, personaje, partículas); cada dato clave tiene su etiqueta de papel;
   el gancho tiene impacto visual en los primeros 2 s; contenido importante entre y=700 y y=1800 (los subtítulos van en y≈540).
   Los personajes son siempre caricaturas de papel genéricas.
+- Los sonidos `riser`, `rain`, `wind`, `tick`, `typing`, `morse` y `sand` necesitan duración: `"riser:1.5"`.
+- Nunca pases `sc=0` a `draw_fig` (falla el render): dibuja solo si la escala es > 0.
 - Previsualiza: `python3 render.py ID preview t1 t2 ...` → mira `/tmp/prev_ID.jpg` con Read y corrige lo que se vea mal
   (solapes, textos cortados, cosas fuera de cuadro). No renderices completo hasta que la previsualización esté bien.
 - Render: `python3 render.py ID part 0 2 & python3 render.py ID part 1 2` (2 procesos) y espera a que terminen.
