@@ -15,3 +15,4 @@
 - Operación Mincemeat (el muerto que engañó a Hitler)
 - Mauro Prosperi (9 días perdido en el Sáhara)
 - El Ejército Fantasma (tanques de goma, 23rd Headquarters Special Troops)
+- Bob Timm y John Cook (64 días volando sin aterrizar, avioneta Hacienda)
