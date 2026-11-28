@@ -336,6 +336,10 @@ def make_groups(words):
     if cur: groups.append(cur)
     return groups
 
+KEYWORDS = set()
+def _kn(s):
+    import unicodedata, re
+    s = unicodedata.normalize("NFD", s.lower()); return re.sub(r"[^a-z0-9ñ]", "", "".join(c for c in s if unicodedata.category(c) != "Mn"))
 def captions(img, t, groups, vend):
     d = ImageDraw.Draw(img, "RGBA")
     for gi, g in enumerate(groups):
@@ -360,6 +364,9 @@ def captions(img, t, groups, vend):
                 for i in idx:
                     fn, cw = fonts[i]
                     col = (255, 255, 255, 255) if cw else (235, 235, 235, 150)
+                    if KEYWORDS and _kn(toks[i]) in KEYWORDS:
+                        d.rounded_rectangle((x - 10, y - 4, x + ws_[i] + 10, y + 74), 12, fill=(255, 206, 40, 240))
+                        d.text((x, y), toks[i], font=fn, fill=(20, 20, 26, 255)); x += ws_[i] + 20; continue
                     d.text((x+3, y+4), toks[i], font=fn, fill=(0, 0, 0, 110))
                     d.text((x, y), toks[i], font=fn, fill=col); x += ws_[i] + 20
             break

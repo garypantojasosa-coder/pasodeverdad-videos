@@ -46,6 +46,17 @@ Calidad por encima de todo: cada video debe poder hacerse viral.
   de 2 líneas. Anton no tiene « »: usa comillas rectas. En la portada (`COVER`) no dibujes etiquetas en el plano elegido.
 - **Datos que la gente quiera compartir**: récords, «el único», «el primero», cifras imposibles.
 
+## 3c. Fórmula del video de 11 millones (analizado el 28/11) — aplicar en cada guion
+1. **Gancho = contradicción** que se ve en el primer segundo («Tu microondas no se inventó en una cocina… sino al lado de un radar»).
+2. **Temas que todo el mundo vive** (objetos, inventos, cosas cotidianas con historia real detrás) mezclados con las historias increíbles.
+3. **Romper un mito** («No es X. Es Y.») y explicar paso a paso con ejemplos cotidianos.
+4. **Cada frase con su dibujo**, nunca algo en pantalla que no se esté diciendo.
+5. **Final que le da la vuelta a todo** (el dato más fuerte o una reflexión que deje con la boca abierta).
+6. **Llamada a COMPARTIR con un amigo concreto** como última frase («Envíaselo a ese amigo que…»), con animación de la pantalla de enviar,
+   y después el cierre de Pepe Verdad. Compartir es lo que más empuja el alcance.
+7. **Palabras clave resaltadas** en los subtítulos: `KEYWORDS = [...]` en el story (recuadro amarillo).
+Ejemplo completo: `motor/story_spencer.py`.
+
 ## 4. Animación (estilo papel recortado)
 - Escribe `motor/story_apellido.py` siguiendo los ejemplos `story_gage.py`, `story_garbo.py`, `story_hodges.py`:
   un plano por beat (`SHOTS`), personajes articulados (`chars.py`: `DEF_LOOK`, `mk`, `idle`, `walk`, `talk`, `draw_fig`),

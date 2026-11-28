@@ -17,3 +17,4 @@
 - El Ejército Fantasma (tanques de goma, 23rd Headquarters Special Troops)
 - Bob Timm y John Cook (64 días volando sin aterrizar, avioneta Hacienda)
 - La epidemia de baile de Estrasburgo (1518)
+- Percy Spencer (el microondas y la barrita derretida)

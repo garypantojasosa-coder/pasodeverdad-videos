@@ -11,6 +11,8 @@ TM = json.load(open(f"{D}/timings/{VID}.json"))
 story = importlib.import_module("story_" + VID.split("_", 1)[1])
 WORDS = TM["words"]; BEATS = TM["beats"]; DUR = TM["dur"] + getattr(story, "TAIL", 1.0)
 GROUPS = make_groups(WORDS)
+import pvlib as _pv
+_pv.KEYWORDS = set(_pv._kn(k) for k in getattr(story, 'KEYWORDS', []))
 NOCAP = os.environ.get("NOCAP") == "1"
 
 def shot_spans():
