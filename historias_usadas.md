@@ -14,3 +14,4 @@
 - Poon Lim (133 días en una balsa)
 - Operación Mincemeat (el muerto que engañó a Hitler)
 - Mauro Prosperi (9 días perdido en el Sáhara)
+- El Ejército Fantasma (tanques de goma, 23rd Headquarters Special Troops)
