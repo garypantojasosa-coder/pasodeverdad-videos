@@ -38,6 +38,12 @@ Calidad por encima de todo: cada video debe poder hacerse viral.
   sale SIEMPRE en el último plano, entrando por un lado, con el sello (`hand_f=pepe_sello`) y estampando
   `show_stamp(..., "VERIFICADO")`, y un bocadillo «¡Sígueme para más!». Puede salir también en el gancho con la lupa.
   Siempre el mismo aspecto: así la gente reconoce el canal.
+- **Ya implementado en `motor/extra.py`** (desde PV16): en el story pon `HOOK = dict(lines=[...], hl=[...], series="SERIE #N")`
+  y `HOOK_T = 1.6` (render.py dibuja el gancho encima y oculta los subtítulos esos 1,6 s), y usa como último plano
+  `pepe_finale(img, c, lt, card_title="...")` con `sfx=FINSFX` y `TAIL = 1.4`. Series abiertas: SOBREVIVIÓ A LO IMPOSIBLE #1 (PV16),
+  ESPÍAS DE VERDAD #1 (PV17), RÉCORDS IMPOSIBLES #1 (PV18), MISTERIOS DE VERDAD #1 (PV19): el siguiente de cada serie es #2.
+- Etiquetas: con la cámara centrada en y=1000 (`c.cam = [z, 540, 1000]`) pon las etiquetas en y≥860 para no pisar los subtítulos
+  de 2 líneas. Anton no tiene « »: usa comillas rectas. En la portada (`COVER`) no dibujes etiquetas en el plano elegido.
 - **Datos que la gente quiera compartir**: récords, «el único», «el primero», cifras imposibles.
 
 ## 4. Animación (estilo papel recortado)
