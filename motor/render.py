@@ -62,7 +62,10 @@ def frame(ctx, lt):
     img = camera(img, z, fx, fy, sx, sy)
     if cut == "flash": flash(img, .85*math.exp(-lt*10))
     if cut == "white": flash(img, 1 - clamp(lt/.25))
-    if not NOCAP: captions(img, ctx.t, GROUPS, TM["dur"])
+    if not NOCAP and getattr(story, "HOOK", None):
+        from extra import hook_overlay
+        hook_overlay(img, ctx.t, story.HOOK)
+    if not NOCAP and ctx.t > getattr(story, "HOOK_T", 0): captions(img, ctx.t, GROUPS, TM["dur"])
     brand(img)
     return img.convert("RGB")
 
