@@ -57,6 +57,21 @@ Calidad por encima de todo: cada video debe poder hacerse viral.
 7. **Palabras clave resaltadas** en los subtítulos: `KEYWORDS = [...]` en el story (recuadro amarillo).
 Ejemplo completo: `motor/story_spencer.py`.
 
+## 3d. Cambios del 29-11 (diagnóstico diario, aplicar siempre)
+- **Duración**: el usuario prefiere 1:05–1:15. Calibración de la voz de Marcos: ~2,7 palabras/s → **185–190 palabras ≈ 70 s de voz**
+  (+ ~3,3 s de cierre = 1:13). Pon `"target": 70.0` en scripts.json (prep.py ya lo lee). Para la prueba corta de 50–55 s:
+  ~125–130 palabras, `"target": 46.0, "min_tempo": 0.94` y `TAIL ≈ 4.5`. Marca la prueba en cola.json con `prueba_duracion: true`.
+- **Gancho**: `HOOK = dict(..., top=True)` → texto arriba, visible desde el fotograma 1, sin banda oscura que tape la escena.
+  El primer fotograma es la imagen más impactante con el protagonista grande (fuerza `blink=False` en t=0) y la frase de choque desde 0,0 s.
+- **Compartir y comentar dentro del video**: penúltima frase «Envíaselo a ese amigo que…» + pregunta de una palabra («Responde sí o no»),
+  en voz y en pantalla (teléfono «ENVIAR» + carteles SÍ / NO). Ojo con `c.wf("no")`: si «no» sale antes en la frase, usa `nth=1`.
+- **Series**: número de parte en el cartel del gancho y en el caption; Pepe puede anunciar la siguiente con `pepe_finale(..., bubble="¡Mañana, la parte 5!")`.
+  Si se promete «mañana», la siguiente parte tiene que producirse y publicarse al día siguiente (ver campo `anuncia` en cola.json).
+- **Series abiertas**: ESPÍAS VS HITLER (PV12 Garbo, PV15 Mincemeat, PV17 Ejército fantasma = partes 1–3; PV21 Popov = parte 4;
+  **parte 5 prometida: Eddie Chapman «Zigzag», el ladrón que engañó a Hitler**), SOBREVIVIÓ A LO IMPOSIBLE (#2 Okene, #3 Joughin → siguiente #4),
+  HÉROES DE VERDAD (#1 Doss → siguiente #2).
+- **Etiquetas** a y≥860 (los subtítulos de 2 líneas llegan a ~650 y el zoom de cámara sube lo de arriba).
+
 ## 4. Animación (estilo papel recortado)
 - Escribe `motor/story_apellido.py` siguiendo los ejemplos `story_gage.py`, `story_garbo.py`, `story_hodges.py`:
   un plano por beat (`SHOTS`), personajes articulados (`chars.py`: `DEF_LOOK`, `mk`, `idle`, `walk`, `talk`, `draw_fig`),

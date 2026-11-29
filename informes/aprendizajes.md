@@ -12,3 +12,4 @@
 - Seguidores: ~0,9 por cada 1.000 vistas (13 en total). Probar series con «Parte N» y Pepe anunciando la siguiente parte. Serie abierta: ESPÍAS QUE ENGAÑARON A HITLER (parte 4 = Popov; la 5 será Eddie Chapman «Zigzag»). (29-11)
 - Visionado medio absoluto ~25–34 s sea cual sea la duración: un video más largo baja la retención en %. Prueba 29-11: 3 videos de 1:05–1:15 frente a 1 de ~52 s (`prueba_duracion: true`). (29-11)
 - PV16 Sáhara (supervivencia, 14:00) fue el peor reciente: 144 vistas y 13 s de visionado. (29-11)
+- PV21 (Popov) promete en voz «mañana, la parte cinco: el ladrón que engañó a Hitler» (Eddie Chapman «Zigzag»). La producción del día siguiente a su publicación debe hacer esa parte 5 y ponerla primera en la cola tras los `no_antes_de` del día. (29-11)

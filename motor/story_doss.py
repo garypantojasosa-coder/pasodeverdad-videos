@@ -148,7 +148,7 @@ def s3(img, c, lt):
     img.alpha_composite(grad((214, 220, 190), (190, 196, 160)))
     d = ImageDraw.Draw(img, "RGBA"); d.rectangle((0, 1640, W, H), fill=(150, 140, 100, 255))
     k = ease(lt/1.4)
-    hd, hf = draw_fig(img, DOSS, mk(**(walk(lt) if k < 1 else idle(lt)), t=lt, mouth="grin", af=(.3, .2)), lerp(-150, 540, k), 1880, sc=1.05)
+    hd, hf = draw_fig(img, DOSS, mk(**dict(walk(lt) if k < 1 else idle(lt), af=(.3, .2)), t=lt, mouth="grin"), lerp(-150, 540, k), 1880, sc=1.05)
     medic_mark(img, hd, 1.05)
     put(img, doctor_bag(), hf[0] + 20, hf[1] + 60, sc=.6)
     show_label(img, lt, c.wf("sanitario"), "SANITARIO", 540, 880, size=120, rot=-2)
