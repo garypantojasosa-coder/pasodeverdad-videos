@@ -13,3 +13,7 @@
 - Visionado medio absoluto ~25–34 s sea cual sea la duración: un video más largo baja la retención en %. Prueba 29-11: 3 videos de 1:05–1:15 frente a 1 de ~52 s (`prueba_duracion: true`). (29-11)
 - PV16 Sáhara (supervivencia, 14:00) fue el peor reciente: 144 vistas y 13 s de visionado. (29-11)
 - PV21 (Popov) promete en voz «mañana, la parte cinco: el ladrón que engañó a Hitler» (Eddie Chapman «Zigzag»). La producción del día siguiente a su publicación debe hacer esa parte 5 y ponerla primera en la cola tras los `no_antes_de` del día. (29-11)
+- 28-11 confirma: espías/engaño a Hitler a las 10:00 = récord (PV15 2.002 vistas, 3 compartidos). Supervivencia «lenta» (desierto, caminar) se hunde aunque sea a las 14:00 (PV16 150 vistas); el problema no es la franja. (29-11)
+- «Responde SÍ o NO» funciona a pequeña escala: 1 comentario en cada uno de los 4 Reels del 28-11 (antes 0). Mantener. El CTA de compartir solo en caption: 0 compartidos en PV16–PV18. (29-11)
+- Visionado absoluto bajando a 20–22 s (PV17/PV18) con skip 32–35 %: el cartel central sigue penalizando. Comparar PV21–PV24 (gancho arriba) con PV19/PV20 (cartel antiguo). (29-11)
+- La historia (create_story) con la portada funcionó el 29-11 (PV19) tras fallar por permisos el 28-11. (29-11)
