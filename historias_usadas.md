@@ -19,3 +19,4 @@
 - La epidemia de baile de Estrasburgo (1518)
 - Percy Spencer (el microondas y la barrita derretida)
 - Charles Joughin (el panadero del Titanic, PV24)
+- Dusko Popov «Triciclo» (avisó de Pearl Harbor, PV21)
