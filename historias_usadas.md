@@ -20,3 +20,4 @@
 - Percy Spencer (el microondas y la barrita derretida)
 - Charles Joughin (el panadero del Titanic, PV24)
 - Dusko Popov «Triciclo» (avisó de Pearl Harbor, PV21)
+- Harrison Okene (3 días en una burbuja de aire en un remolcador hundido, PV22)
