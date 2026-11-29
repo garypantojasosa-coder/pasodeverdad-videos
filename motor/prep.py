@@ -1,11 +1,13 @@
 """prep_voice.py VID : cut story from the long voice, humanize, fit to <=73 s, transcribe, align to script -> final_timings/VID.json + workf/VID/voice.wav"""
 import sys, os, json, re, random, subprocess, unicodedata, difflib, numpy as np
-VID = sys.argv[1]; L = "/home/claude/lv"; D = os.path.dirname(os.path.abspath(__file__)); SR = 44100; TARGET = 54.0
+VID = sys.argv[1]; L = "/home/claude/lv"; D = os.path.dirname(os.path.abspath(__file__)); SR = 44100
+TARGET = float(json.load(open(f"{D}/scripts.json"))[VID].get("target", 54.0))
 SRC = f"{D}/voice/{VID}.mp3"
 os.makedirs(f"{D}/work/{VID}", exist_ok=True); os.makedirs(f"{D}/timings", exist_ok=True)
 y = np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-i", SRC, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True).stdout, np.float32)
 nz = np.where(np.abs(y) > 0.003)[0]; y = y[max(0, nz[0] - int(.05*SR)): nz[-1] + int(.3*SR)]
-tempo = max(1.0, min(1.12, (len(y)/SR)/TARGET))
+MINT = float(json.load(open(f"{D}/scripts.json"))[VID].get("min_tempo", 1.0))
+tempo = max(MINT, min(1.12, (len(y)/SR)/TARGET))
 FX = (f"atempo={tempo:.4f},highpass=f=70,equalizer=f=170:t=q:w=1:g=1.5,"
       "deesser=i=0.25,acompressor=threshold=-21dB:ratio=2:attack=10:release=150:makeup=1.5,loudnorm=I=-16:TP=-1.5")
 vw = f"{D}/work/{VID}/voice.wav"

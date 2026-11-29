@@ -11,18 +11,21 @@ def hook_overlay(img, t, hook, T=1.6):
     if t > T + .25: return
     a = 1.0 if t < T else max(0., 1 - (t - T)/.25)
     k = back(clamp(t/.22)) if t < T else 1.0
-    put(img, _hook_spr(tuple(hook["lines"]), tuple(h.lower() for h in hook.get("hl", [])), hook.get("series", "")), W/2, H/2, sc=max(.02, k), alpha=a)
+    if hook.get("top"): k = 1.0  # visible desde el fotograma 1
+    put(img, _hook_spr(tuple(hook["lines"]), tuple(h.lower() for h in hook.get("hl", [])), hook.get("series", ""), hook.get("top", False)), W/2, H/2, sc=max(.02, k), alpha=a)
 
 @cached
-def _hook_spr(lines, hl, series):
+def _hook_spr(lines, hl, series, top=False):
+    """top=True (desde 29-11): texto arriba, sin banda oscura sobre la escena, para no tapar la imagen del gancho."""
     ov = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(ov)
-    y0 = 760; sizes = []
+    y0 = 330 if top else 760; sizes = []
     for ln in lines:
-        s = 136
+        s = 118 if top else 136
         while d.textlength(ln, font=anton(s)) > W - 110: s -= 4
         sizes.append(s)
     hh = sum(int(s*1.12) for s in sizes)
-    for y in range(y0 - 170, y0 + hh + 80):
+    for y in (range(0, y0 + hh + 60) if top else range(y0 - 170, y0 + hh + 80)):
+        if top: d.line((0, y, W, y), fill=(10, 10, 20, int(170*(1 - y/(y0 + hh + 60))**1.2))); continue
         u = (y - (y0 - 170))/(hh + 250); d.line((0, y, W, y), fill=(10, 10, 20, int(185*math.sin(math.pi*u)**.5)))
     if series:
         f = mont(42, "Black"); tw = d.textlength(series, font=f)
@@ -38,7 +41,7 @@ def _hook_spr(lines, hl, series):
     return ov
 
 # ------------------------------------------------------------------ cierre con Pepe Verdad
-def pepe_finale(img, c, lt, card=None, card_title=None, bg=((250, 222, 140), (246, 190, 90))):
+def pepe_finale(img, c, lt, card=None, card_title=None, bg=((250, 222, 140), (246, 190, 90)), bubble="¡Sígueme para más!"):
     """último plano: Pepe entra por la derecha, estampa VERIFICADO sobre el expediente y pide que le sigan."""
     img.alpha_composite(grad(*bg))
     d = ImageDraw.Draw(img, "RGBA")
@@ -63,7 +66,7 @@ def pepe_finale(img, c, lt, card=None, card_title=None, bg=((250, 222, 140), (24
     show_stamp(img, lt, tst, 360, 1330, "VERIFICADO")
     if abs(lt - tst) < 1/30 + .001: c.shake = 14
     else: c.shake = max(0, 14*(1 - (lt - tst)/.25)) if 0 < lt - tst < .25 else 0
-    show_bubble(img, lt, tst + .45, "¡Sígueme para más!", 700, 830, size=66)
+    show_bubble(img, lt, tst + .45, bubble, 560, 830, size=66)
     c.cam = [1.02, 540, 1000]
 
 FINSFX = lambda c: [(.1, "whoosh"), (.95, "stamp"), (1.45, "pop"), (1.5, "ding", .6)]
