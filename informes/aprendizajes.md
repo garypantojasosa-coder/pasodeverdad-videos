@@ -17,3 +17,6 @@
 - «Responde SÍ o NO» funciona a pequeña escala: 1 comentario en cada uno de los 4 Reels del 28-11 (antes 0). Mantener. El CTA de compartir solo en caption: 0 compartidos en PV16–PV18. (29-11)
 - Visionado absoluto bajando a 20–22 s (PV17/PV18) con skip 32–35 %: el cartel central sigue penalizando. Comparar PV21–PV24 (gancho arriba) con PV19/PV20 (cartel antiguo). (29-11)
 - La historia (create_story) con la portada funcionó el 29-11 (PV19) tras fallar por permisos el 28-11. (29-11)
+- Gancho arriba sin banda oscura confirmado en su primera prueba: PV21 (Popov, 18:00) 21,5 % de skip (récord), 30,9 s de visionado en un video de 73 s, 4,6 likes/100 y 2 compartidos en 4 h. La duración larga no penaliza si el gancho y el tema (espías/Hitler + serie «Parte N») son fuertes. (29-11)
+- Inventos (microondas) y misterio sin personaje (epidemia de baile) con el cartel antiguo: ~150 vistas y 13–16 s, igual que la supervivencia «lenta». No usar estos temas en franjas fuertes. (29-11)
+- create_story vuelve a estar denegado por permisos (18:00 y 22:00 del 29-11); funcionó solo a las 10:00 y 14:00. (29-11)
