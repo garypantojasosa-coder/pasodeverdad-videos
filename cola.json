@@ -249,6 +249,21 @@
       "seccion": "A_pasodeverdad"
     },
     {
+      "id": "PV31",
+      "titulo": "Tu nevera no fabrica frío",
+      "video": "videos/PV31_Tu_nevera_no_fabrica_frio.mp4",
+      "portada": "portadas/PV31_portada.jpg",
+      "estado": "pendiente",
+      "seccion": "C_comofunciona",
+      "prueba_duracion": true,
+      "duracion_s": 49.6,
+      "serie": "CÓMO FUNCIONA #2",
+      "fuentes": "Beko (Cómo funciona la nevera), Midea (Cómo funciona un refrigerador), TCL (Ciclo de refrigeración)",
+      "caption": "Tu nevera no fabrica frío… lo que hace es sacar el calor 🧊\n\nPor dentro corre un líquido que, al evaporarse, se lleva el calor de tu comida (como el sudor te refresca la piel). El compresor lo aprieta y lo calienta, y la rejilla de atrás suelta ese calor en tu cocina. Por eso la parte de atrás está caliente.\n\n📂 CÓMO FUNCIONA #2 · Cosas de cada día, en un minuto.\n\nEnvíaselo a ese amigo que deja la nevera abierta.\n\n¿Lo sabías? Responde SÍ o NO 👇\n\n#pasodeverdad #comofunciona #nevera #cocina #ciencia #curiosidades #sabiasque",
+      "media_id": null,
+      "publicado_utc": null
+    },
+    {
       "id": "PV30",
       "titulo": "La espía de la pierna de madera",
       "video": "videos/PV30_La_espia_de_la_pierna_de_madera.mp4",
