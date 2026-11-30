@@ -81,6 +81,17 @@ Ejemplo completo: `motor/story_spencer.py`.
 - Helpers reutilizables: `from story_popov import phone_share, finger_at` (CTA de compartir), gráficos de barras/hemiciclo en `story_elecciones.py`.
 - Ojo: rellenos con alfa muy baja sobre fondos `grad()` salen opacos; evita halos/franjas semitransparentes grandes.
 
+## 3f. IR AL GRANO + CAMBIOS DE PLANO (pedido por el usuario el 30-11, aplicar SIEMPRE)
+- «La gente va a lo que va»: UNA sola idea por video, sin tecnicismos (nada de «prostaglandinas», «bobinas», artículos de ley en la voz),
+  frases cortas como se lo contarías a un amigo, y directo al dato que sorprende. Si hace falta precisión (fuente, artículo), va en pantalla en pequeño, no en la voz.
+  Ejemplo: «La pastilla no sabe dónde te duele: va por todo el cuerpo y solo la notas donde suena la alarma del dolor».
+- Más puntos de vista de cámara: en cada plano 2–3 encuadres con `cam_keys(c, lt, [(t, zoom, x, y, "cut"|"move"), ...])` (extra.py):
+  primerísimo plano → plano general, vista cenital (desde arriba), barridos de un elemento a otro, seguir un objeto que se mueve.
+  Con zoom 1.0 usa el foco (540, 960). Con zoom > 1, las etiquetas pueden acabar encima de los subtítulos (y≈540–620 en pantalla):
+  calcula y_pantalla = (y - foco_y)*zoom + 960 y mantenlas por debajo de ~700.
+- Borrador sin voz (para enseñar antes de gastar créditos): `python3 draft_timings.py ID [palabras/s]` crea tiempos estimados y una voz en silencio;
+  render y audio.py igual que siempre. Cuando se apruebe, genera la voz y repite prep.py + render (prep.py sobrescribe los tiempos).
+
 ## 4. Animación (estilo papel recortado)
 - Escribe `motor/story_apellido.py` siguiendo los ejemplos `story_gage.py`, `story_garbo.py`, `story_hodges.py`:
   un plano por beat (`SHOTS`), personajes articulados (`chars.py`: `DEF_LOOK`, `mk`, `idle`, `walk`, `talk`, `draw_fig`),

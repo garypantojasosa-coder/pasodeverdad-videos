@@ -79,3 +79,18 @@ def _dossier(title):
         c.text((300, 150), title, anton(54), (30, 30, 36), anchor="mm")
         for i in range(5): c.rect((80, 210 + i*44, 520 if i % 2 else 440, 224 + i*44), (190, 186, 176))
     return paper_sprite(600, 480, dr)
+
+# ------------------------------------------------------------------ cambios de plano dentro de un mismo plano (desde 30-11)
+def cam_keys(c, lt, keys, drift=.015):
+    """keys = [(t, zoom, x, y, modo), ...] en tiempo local. modo "cut" = corte seco a ese encuadre (con golpe de zoom),
+    "move" = movimiento de cámara suave (0,7 s) desde el encuadre anterior. Entre claves, ligero empuje para que nada esté quieto."""
+    cur = keys[0]; prev = keys[0]; tk = 0.0
+    for k in keys:
+        if lt >= k[0]: prev, cur, tk = cur, k, k[0]
+    if len(cur) > 4 and cur[4] == "move" and lt - tk < .7:
+        u = ease((lt - tk)/.7); z = lerp(prev[1], cur[1], u); x = lerp(prev[2], cur[2], u); y = lerp(prev[3], cur[3], u)
+    else:
+        z, x, y = cur[1], cur[2], cur[3]
+    z *= 1 + drift*min(3, lt - tk)
+    if len(cur) > 4 and cur[4] == "cut" and tk > 0: z += .06*math.exp(-(lt - tk)*9)
+    c.cam = [max(1.0, z), x, y]

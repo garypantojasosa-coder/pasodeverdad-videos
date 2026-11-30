@@ -307,5 +307,60 @@
    "Envíaselo a ese amigo que se toma la pastilla y se frota la cabeza. ¿Lo sabías? Responde sí o no.",
    "Sígueme para más porqués."
   ]
+ },
+ "26_elecciones2": {
+  "title": "Y ahora, ¿qué pasa? (versión simple)",
+  "target": 70.0,
+  "beats": [
+   "España votó ayer. Y aun así, hoy no hay presidente.",
+   "El partido más votado fue el PP: ciento treinta y dos diputados.",
+   "Segundo, el PSOE: ciento dieciséis. Tercero, Vox: cincuenta y dos.",
+   "Para gobernar hacen falta ciento setenta y seis. Y nadie llega solo.",
+   "Así que toca sumar. PP, Vox y UPN juntos llegan a ciento ochenta y seis.",
+   "Todos los demás juntos se quedan en ciento sesenta y cuatro.",
+   "Pero sumar en un papel no basta. Hay que votarlo en el Congreso.",
+   "En menos de un mes se reúne el Congreso nuevo.",
+   "El Rey habla con los partidos y propone un candidato.",
+   "Ese candidato necesita ciento setenta y seis votos a favor. Si no los tiene, dos días después le vale con más síes que noes.",
+   "Y si en dos meses nadie lo consigue, todos a votar otra vez.",
+   "Y ahora el dato que casi nadie sabe: tú no votas al presidente. Votas a los diputados, y son ellos quienes lo eligen.",
+   "Envíaselo a ese amigo que cree que vota al presidente. ¿Lo sabías? Responde sí o no.",
+   "Sígueme y te cuento las noticias en un minuto."
+  ]
+ },
+ "27_induccion2": {
+  "title": "Cómo funciona tu placa de inducción (versión simple)",
+  "target": 70.0,
+  "beats": [
+   "Tu placa de inducción no calienta. La que se calienta es tu sartén.",
+   "Mira una vitro normal: el cristal se pone rojo, como una estufa. Y ese calor pasa a la olla.",
+   "En la inducción no hay nada rojo. Debajo del cristal hay una especie de imán eléctrico gigante.",
+   "Ese imán agita el metal de tu sartén por dentro, miles de veces por segundo.",
+   "Y de tanto agitarse, el metal se calienta solo. Como cuando te frotas las manos en invierno.",
+   "O sea: el fuego está dentro de la sartén.",
+   "Por eso el cristal casi no se calienta, solo lo que le pasa la sartén de encima.",
+   "Por eso, si levantas la sartén, se acabó el calor al momento.",
+   "Y por eso no vale cualquier sartén.",
+   "El truco: coge un imán de la nevera y ponlo en el fondo. Si se queda pegado, sirve. Si se cae, no.",
+   "Y un último dato: la inducción aprovecha casi toda la energía. Con el gas, se pierden dos tercios por el aire.",
+   "Envíaselo a ese amigo que tiene sartenes que no sirven. ¿Lo sabías? Responde sí o no.",
+   "Cómo funciona, número dos, muy pronto. Sígueme."
+  ]
+ },
+ "28_pastilla2": {
+  "title": "Cómo sabe la pastilla dónde te duele (versión simple)",
+  "target": 46.0,
+  "min_tempo": 0.94,
+  "beats": [
+   "¿Cómo sabe la pastilla dónde te duele?",
+   "No lo sabe.",
+   "Te la tomas, pasa a la sangre y viaja por todo tu cuerpo. Por la cabeza, por las rodillas, hasta por los dedos de los pies.",
+   "Donde algo te duele, tu cuerpo enciende una alarma.",
+   "Y la pastilla lo que hace es bajarle el volumen a esa alarma.",
+   "Por eso la notas donde duele: donde no suena ninguna alarma, casi no hay nada que bajar.",
+   "Y lo más loco: la aspirina se vendió durante más de setenta años sin que nadie supiera cómo funcionaba.",
+   "Envíaselo a ese amigo que se toma la pastilla y se frota la cabeza. ¿Lo sabías? Responde sí o no.",
+   "Sígueme para más porqués."
+  ]
  }
 }

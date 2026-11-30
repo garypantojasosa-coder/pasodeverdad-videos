@@ -171,7 +171,8 @@ subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "
 with wave.open(f"{Wd}/voice.wav") as wf: v = np.frombuffer(wf.readframes(wf.getnframes()), np.int16).astype(np.float32)/32768
 voice = np.zeros(N); voice[:min(N, len(v))] = v[:N]
 def rms_db(x): x = x[np.abs(x) > 1e-4]; return 20*np.log10(np.sqrt((x**2).mean()) + 1e-9)
-bed = mix*10**((rms_db(voice) - 13 - rms_db(mix))/20)
+vdb = rms_db(voice) if (np.abs(voice) > 1e-4).sum() > SR else -20.0  # borrador sin voz
+bed = mix*10**((vdb - 13 - rms_db(mix))/20)
 venv = lp(np.abs(voice), 3000); venv /= venv.max() + 1e-9
 bed *= 1 - .3*np.clip(venv*3, 0, 1)
 final = voice + bed; final /= max(1.0, np.abs(final).max()/0.95)
