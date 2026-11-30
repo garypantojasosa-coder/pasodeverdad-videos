@@ -147,6 +147,22 @@
       "seccion": "A_pasodeverdad"
     },
     {
+      "id": "PV26",
+      "titulo": "Y ahora, ¿qué pasa?",
+      "video": "videos/PV26_Y_ahora_que_pasa.mp4",
+      "portada": "portadas/PV26_portada.jpg",
+      "estado": "pendiente",
+      "seccion": "B_actualidad",
+      "caduca": "2026-12-02T01:30:00Z",
+      "prueba_duracion": false,
+      "duracion_s": 74.8,
+      "serie": "ACTUALIDAD · ELECCIONES 29-N",
+      "fuentes": "Escrutinio provisional del Ministerio del Interior (99 %) según El Español y OKDIARIO (30-11-2026, 00:05–00:22); Constitución Española arts. 68 y 99; Reglamento del Congreso (plazo de dos meses)",
+      "caption": "España ya ha votado… ¿por qué todavía no hay presidente? 🗳️\n\nCon el 99 % escrutado (datos provisionales del Ministerio del Interior): PP 132 escaños, PSOE 116, Vox 52, ERC 11 y Frente Amplio 10. La mayoría absoluta está en 176. Ahora toca: formar las Cortes (máximo 25 días, art. 68 de la Constitución), consultas del Rey e investidura (art. 99): 176 síes en la primera votación o más síes que noes 48 horas después. Si en dos meses nadie lo logra, se repiten las elecciones.\n\n📂 ACTUALIDAD · Las noticias, explicadas en un minuto.\n\nEnvíaselo a ese amigo que no entiende cómo se elige al presidente.\n\n¿Sabías que en España no se vota directamente al presidente? Responde SÍ o NO 👇\n\n#pasodeverdad #actualidad #elecciones29N #eleccionesgenerales #congreso #noticias #españa",
+      "media_id": null,
+      "publicado_utc": null
+    },
+    {
       "id": "PV13",
       "titulo": "El meteorito del sofá",
       "video": "videos/PV13_El_meteorito_del_sofa.mp4",
