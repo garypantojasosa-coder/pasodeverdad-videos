@@ -24,3 +24,6 @@
 - Seguidores estancados (+1 en un día, 14 en total): el motivo para seguir tiene que ser explícito. Desde el 30-11 hay 4 secciones con rótulo propio (A PASÓ DE VERDAD, B ACTUALIDAD, C CÓMO FUNCIONA #N, D POR QUÉ PASA #N) y Pepe anuncia la siguiente; comparar por sección con el campo `seccion` de cola.json. (30-11)
 - El microondas (único «cómo funciona/invento» hasta ahora) fue de los peores (141 vistas, 12,7 s), pero con el cartel antiguo: vigilar si la sección C sufre lo mismo con el gancho nuevo antes de sacar conclusiones. (30-11)
 - No prometer «mañana» en las series si no hay garantía de producirlo: desde PV25 se dice «muy pronto». (30-11)
+- PV22 Okene (73 s, gancho arriba + serie): 46,2 s de visionado medio (63 %) en sus primeras 8 h, récord absoluto (antes máx. 34 s). Con ritmo de plano cada 5–6 s, la duración de 1:10 no castiga. (30-11)
+- La prueba de duración corta rota de sección cada día (29-11 = A, 30-11 madrugada = D, 30-11 mañana = C) para no confundir duración con sección. (30-11)
+- ACTUALIDAD: si ya hay un video político pendiente, la siguiente pieza de actualidad elige otro tema (economía, precios, normas que afectan a todos) para no saturar. (30-11)

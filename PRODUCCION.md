@@ -79,6 +79,7 @@ Ejemplo completo: `motor/story_spencer.py`.
 - cola.json: campo `seccion` (A_pasodeverdad, B_actualidad, C_comofunciona, D_porquepasa). La de ACTUALIDAD va la primera de los pendientes con `caduca` (+48 h);
   si al empezar hay una de actualidad pendiente caducada, márcala `descartado`.
 - Helpers reutilizables: `from story_popov import phone_share, finger_at` (CTA de compartir), gráficos de barras/hemiciclo en `story_elecciones.py`.
+- Series a 30-11 (mañana): ESPÍAS VS HITLER parte 6 = PV30 Virginia Hall (siguiente: parte 7), CÓMO FUNCIONA #2 = PV31 nevera (siguiente #3), POR QUÉ PASA #2 = PV32 dedos (siguiente #3).
 - Ojo: rellenos con alfa muy baja sobre fondos `grad()` salen opacos; evita halos/franjas semitransparentes grandes.
 
 ## 3f. IR AL GRANO + CAMBIOS DE PLANO (pedido por el usuario el 30-11, aplicar SIEMPRE)

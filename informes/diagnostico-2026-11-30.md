@@ -49,3 +49,47 @@ Provisionales (< 12 h, primer día con gancho arriba + CTA en voz + serie):
 2. Actualidad primero en la cola (caduca en 48 h).
 3. Gancho de contradicción + personaje/objeto grande desde el fotograma 1 en las 4 secciones.
 4. 3 videos de ~1:10 y 1 de prueba de ~50 s (sección D).
+
+---
+## Actualización 05:45 (antes de producir PV29–PV32)
+
+Datos Windsor en caché (plan TRIAL, sin refresco forzado) leídos a las 05:45. 18 Reels en 14 días; se analizan **16 con ≥ 12 h**
+(PV21 lleva 11,8 h y PV22 7,8 h: provisionales). Seguidores: **14** (igual que a las 00:05; +1 frente a ayer).
+
+| Métrica | 05:45 (16 Reels ≥ 12 h) | 00:05 (15 Reels) | Ayer (29-11) | Tendencia |
+|---|---|---|---|---|
+| Vistas medias | 942 | 996 | 1.011 | ↓ (entran PV19 159 y PV20 141) |
+| Skip medio | 32,9 % (ponderado 31,0 %) | 32,6 % | 32,6 % | = sigue por encima del 25 % |
+| Compartidos / 200 vistas | 0,13 (12 en 17.989, con PV21/22) | 0,12 | 0,15 | = muy lejos de 1 |
+| Comentarios | 10 en total (1 por Reel desde el 28-11) | 7 | 4 | ↑ |
+| Seguidores / vistas | 14 / ~18.000 (0,8 por 1.000) | — | 0,9 | = estancado |
+| Visionado medio | 24,5 s | 25,3 s | 27 s | ↓ |
+
+Provisionales con el gancho nuevo (arriba, sin banda, personaje en acción, CTA en voz):
+- **PV22 Okene (73 s): 46,2 s de visionado medio = 63 % del video**, el mejor de la cuenta con diferencia (antes, máximo 34 s). Skip 30,5 %, 1.277 vistas, 1 compartido.
+- PV21 Popov (73 s): skip **21,9 %** (récord), 30,9 s, 1.633 vistas, 2 compartidos, 75 likes.
+
+### a) Gancho — MEJORA en los nuevos (21,9 % y 30,5 %), SIGUE alto en la media antigua
+Patrón de los de menos skip: protagonista u objeto grande desde el fotograma 1 + frase de choque/contradicción en voz desde 0,0 s.
+Hoy: «Los nazis la llamaban la espía más peligrosa… y tenía una pierna de madera», «Si tienes hipoteca variable… 90 € más»,
+«Tu nevera no fabrica frío», «Tus dedos no se arrugan porque chupen agua». Texto del gancho arriba en los 4.
+
+### b) Compartir/comentar — SIGUE (0,13 / 200)
+Comentarios estables en 1 por Reel con «Responde SÍ o NO». Hoy: el de ACTUALIDAD apela a quien tiene hipoteca
+(«envíaselo a ese amigo que acaba de firmar su hipoteca»): tema útil para mandar a alguien.
+
+### c) Seguidores — SIGUE estancado
+Hoy: serie Espías vs Hitler parte 6 y numeración #2 en CÓMO FUNCIONA y POR QUÉ PASA, con Pepe anunciando la siguiente («muy pronto», sin fecha).
+
+### d) Se quedan a mitad — MEJORA en PV22
+PV22 demuestra que 73 s pueden retener el 63 % si cada 5–6 s pasa algo nuevo. La prueba corta de hoy (PV31, 50 s) va en la sección C
+para no mezclar la variable duración con la sección D (la prueba de ayer fue D).
+
+### e) Secciones
+Aún no hay ningún B, C o D publicado (los primeros salen hoy: PV26 B, PV27 C, PV28 D). Sin datos para comparar.
+Se avisará al usuario cuando haya ≥ 5 videos de cada sección.
+
+### Qué se cambia hoy
+1. ACTUALIDAD no política (euríbor/hipotecas) para no repetir el tema electoral de PV26 el mismo día; neutral, con fuentes en pantalla.
+2. Prueba de duración rotando de sección (hoy C) para que la comparación duración vs sección sea limpia.
+3. Etiquetas siempre fuera de la zona de subtítulos aunque haya zoom (y_pantalla = (y − foco)·zoom + 960 > 700).

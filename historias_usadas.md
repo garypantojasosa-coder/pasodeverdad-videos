@@ -29,3 +29,4 @@
 - Virginia Hall «la dama que cojea» (espía con pierna de madera «Cuthbert», PV30 · Espías vs Hitler parte 6)
 - [B ACTUALIDAD] Euríbor de noviembre 2026 (~3,3 %): la hipoteca variable media sube ~90 €/mes (PV29)
 - [C CÓMO FUNCIONA #2] La nevera / frigorífico (saca el calor, PV31, prueba 50 s)
+- [D POR QUÉ PASA #2] Por qué se arrugan los dedos en el agua (sistema nervioso, PV32)
