@@ -66,9 +66,9 @@ def s2(img, c, lt):
     spread(img, lt, c.wf("sangre") - .3, belly, tg, n=34)
     tc = c.wf("cabeza"); tr = c.wf("rodillas"); tp = c.wf("pies")
     show_label(img, lt, c.wf("todo") - .1, "POR TODO EL CUERPO", 540, 880, size=90, rot=-2, t1=tc - .2)
-    show_label(img, lt, tc, "CABEZA", 830, hd[1] + 170, fg=(30, 30, 36), size=60, rot=3)
-    show_label(img, lt, tr, "RODILLAS", 800, 1640, fg=(30, 30, 36), size=60, rot=-3)
-    show_label(img, lt, tp, "DEDOS DE LOS PIES", 700, 1800, fg=(30, 30, 36), size=56, rot=2)
+    show_label(img, lt, tc, "CABEZA", 760, hd[1] + 170, fg=(30, 30, 36), size=50, rot=3)
+    show_label(img, lt, tr, "RODILLAS", 760, 1640, fg=(30, 30, 36), size=50, rot=-3)
+    show_label(img, lt, tp, "DEDOS DE LOS PIES", 640, 1800, fg=(30, 30, 36), size=46, rot=2)
     cam_keys(c, lt, [(0, 1.0, 540, 960), (tc, 1.7, 600, hd[1] + 220, "cut"), (tr, 1.7, 600, 1600, "move"), (tp, 1.7, 600, 1790, "move")])
 S2SFX = lambda c: [(c.wf("sangre") - .3, "whoosh_long", .5), (c.wf("cabeza"), "pop"), (c.wf("rodillas"), "pop"), (c.wf("pies"), "pop")]
 
@@ -88,7 +88,7 @@ def s4(img, c, lt):
     knob_draw(img, 760, 1350, 1 - k*.8, sc=1.0)
     put(img, pill_spr(), 760 + 150*math.cos(lt*2), 1130, sc=.55, rot=-10)
     show_label(img, lt, tv + .9, "LE BAJA EL VOLUMEN", 540, 1750, size=90, rot=-2)
-    cam_keys(c, lt, [(0, 1.35, 640, 1300), (tv + .3, 1.0, 540, 960, "move")])
+    cam_keys(c, lt, [(0, 1.25, 560, 1280), (tv + .3, 1.0, 540, 960, "move")])
 S4SFX = lambda c: [(0, "alarm", .4), (c.wf("volumen"), "whoosh"), (c.wf("volumen") + .6, "pop")]
 
 def s5(img, c, lt):
@@ -133,7 +133,7 @@ def s8(img, c, lt): pepe_finale(img, c, lt, card_title="POR QUÉ PASA #1", bubbl
 SHOTS = [dict(beat=i, draw=f, sfx=s, **({"cut": "none"} if i == 0 else {})) for i, (f, s) in enumerate(
     [(s0, S0SFX), (s1, S1SFX), (s2, S2SFX), (s3, S3SFX), (s4, S4SFX), (s5, S5SFX), (s6, S6SFX), (s7, S7SFX), (s8, FINSFX)])]
 MOOD = "quirky"
-TAIL = 4.5
+TAIL = 5.0
 HOOK = dict(lines=["¿CÓMO SABE LA PASTILLA", "DÓNDE TE DUELE?"], hl=["pastilla", "duele"], series="POR QUÉ PASA #1", top=True)
 HOOK_T = 1.6
 KEYWORDS = ["pastilla", "sabe.", "sangre", "todo", "alarma", "volumen", "duele", "setenta", "envíaselo"]

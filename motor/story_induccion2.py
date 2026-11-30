@@ -65,9 +65,9 @@ def s1(img, c, lt):
     tp = c.wf("pasa")
     if lt < tp - .2:
         top_hob(img, lt, red=clamp(lt/.6))
-        show_label(img, lt, c.wf("rojo"), "VITRO: SE PONE ROJA", 540, 900, size=86, rot=-2)
+        show_label(img, lt, c.wf("rojo"), "VITRO: SE PONE ROJA", 540, 1050, size=80, rot=-2)
         show_label(img, lt, c.wf("estufa"), "COMO UNA ESTUFA", 540, 1700, fg=(30, 30, 36), size=70, rot=2)
-        cam_keys(c, lt, [(0, 1.0, 540, 960), (c.wf("rojo"), 1.35, 540, 1320, "move")])
+        cam_keys(c, lt, [(0, 1.0, 540, 960), (c.wf("rojo"), 1.2, 540, 1250, "move")])
     else:   # vista lateral: el calor sube a la olla
         lt_glob[0] = lt
         kitchen(img, lt); glass(img, heat=.8)
@@ -83,8 +83,8 @@ def s2(img, c, lt):
     ti = c.wf("imán")
     top_hob(img, lt, coil_k=clamp((lt - ti + .4)/1.0))
     show_label(img, lt, .1, "INDUCCIÓN: NADA ROJO", 540, 900, fg=(30, 30, 36), size=86, rot=-2, t1=c.wf("imán") - .6)
-    show_label(img, lt, ti, "UN IMÁN ELÉCTRICO GIGANTE", 540, 1720, size=66, rot=2)
-    cam_keys(c, lt, [(0, 1.0, 540, 960), (ti - .4, 1.6, 540, 1320, "move")])
+    show_label(img, lt, ti, "UN IMÁN ELÉCTRICO GIGANTE", 540, 1720, size=54, rot=2)
+    cam_keys(c, lt, [(0, 1.0, 540, 960), (ti - .4, 1.35, 540, 1320, "move")])
 S2SFX = lambda c: [(.1, "pop"), (c.wf("imán") - .4, "zap"), (c.wf("imán"), "ding")]
 
 def s3(img, c, lt):
@@ -106,7 +106,7 @@ def s4(img, c, lt):
         lt_glob[0] = lt
         kitchen(img, lt); glass(img)
         pan(img, sc=1.25, heat=clamp(lt/1.5)*.9)
-        show_label(img, lt, c.wf("solo"), "SE CALIENTA SOLO", 540, 1000, size=90, rot=-2)
+        show_label(img, lt, c.wf("solo"), "SE CALIENTA SOLO", 540, 1180, size=80, rot=-2)
         cam_keys(c, lt, [(0, 1.3, 540, 1350)])
     else:
         img.alpha_composite(grad((170, 210, 240), (120, 170, 220)))
@@ -160,7 +160,7 @@ def s9(img, c, lt):
     if lt < tc - .3:
         top_pan(img, lt, x=440, y=1320, r=300)
         k = ease((lt - .4)/max(.4, tp - .4)); put(img, magnet(), 440, lerp(700, 1320, k), sc=.7)
-        show_label(img, lt, c.wf("imán") - .1, "IMÁN DE LA NEVERA", 540, 900, fg=(30, 30, 36), size=80, rot=-2)
+        show_label(img, lt, c.wf("imán") - .1, "IMÁN DE LA NEVERA", 540, 900, fg=(30, 30, 36), size=80, rot=-2, t1=tp - .3)
         if lt > tp: show_stamp(img, lt, tp, 540, 1720, "¡SIRVE!", (40, 150, 80))
         cam_keys(c, lt, [(0, 1.0, 540, 960), (tp - .1, 1.4, 440, 1320, "cut")])
     else:
@@ -174,11 +174,11 @@ def s10(img, c, lt):
     img.alpha_composite(grad((32, 44, 80), (16, 22, 44)))
     tg = c.wf("gas")
     show_label(img, lt, .05, "ENERGÍA QUE SE APROVECHA", 540, 880, fg=(30, 30, 36), size=80, rot=-2)
-    eff_bars(img, lt, [("INDUCCIÓN", 85, (40, 150, 80), c.wf("toda") - .2), ("GAS", 32, (230, 120, 40), tg)])
+    eff_bars(img, lt, [("INDUCCIÓN", 85, (40, 150, 80), c.wf("mayor") - .2), ("GAS", 32, (230, 120, 40), tg)])
     show_label(img, lt, c.wf("tercios"), "2/3 SE VAN AL AIRE", 700, 1600, size=66, rot=3)
     show_label(img, lt, .3, "FUENTE: ENERGY STAR (EE. UU.)", 540, 1790, fg=(60, 60, 70), size=38, rot=0)
     cam_keys(c, lt, [(0, 1.0, 540, 960), (tg, 1.0, 540, 960, "move")])
-S10SFX = lambda c: [(c.wf("toda") - .2, "roll:1.0", .5), (c.wf("gas"), "roll:0.8", .5), (c.wf("tercios"), "pop")]
+S10SFX = lambda c: [(c.wf("mayor") - .2, "roll:1.0", .5), (c.wf("gas"), "roll:0.8", .5), (c.wf("tercios"), "pop")]
 
 def s11(img, c, lt):
     img.alpha_composite(grad((250, 222, 140), (246, 190, 90)))

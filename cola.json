@@ -155,12 +155,13 @@
       "seccion": "B_actualidad",
       "caduca": "2026-12-02T01:30:00Z",
       "prueba_duracion": false,
-      "duracion_s": 74.8,
+      "duracion_s": 73.3,
       "serie": "ACTUALIDAD · ELECCIONES 29-N",
       "fuentes": "Escrutinio provisional del Ministerio del Interior (99 %) según El Español y OKDIARIO (30-11-2026, 00:05–00:22); Constitución Española arts. 68 y 99; Reglamento del Congreso (plazo de dos meses)",
-      "caption": "España ya ha votado… ¿por qué todavía no hay presidente? 🗳️\n\nCon el 99 % escrutado (datos provisionales del Ministerio del Interior): PP 132 escaños, PSOE 116, Vox 52, ERC 11 y Frente Amplio 10. La mayoría absoluta está en 176. Ahora toca: formar las Cortes (máximo 25 días, art. 68 de la Constitución), consultas del Rey e investidura (art. 99): 176 síes en la primera votación o más síes que noes 48 horas después. Si en dos meses nadie lo logra, se repiten las elecciones.\n\n📂 ACTUALIDAD · Las noticias, explicadas en un minuto.\n\nEnvíaselo a ese amigo que no entiende cómo se elige al presidente.\n\n¿Sabías que en España no se vota directamente al presidente? Responde SÍ o NO 👇\n\n#pasodeverdad #actualidad #elecciones29N #eleccionesgenerales #congreso #noticias #españa",
+      "caption": "España votó ayer… y hoy todavía no hay presidente 🗳️\n\nEl PP fue el más votado (132 diputados), el PSOE segundo (116) y Vox tercero (52). Para gobernar hacen falta 176 y nadie llega solo. Ahora toca votarlo en el Congreso… y si en dos meses nadie lo consigue, se repiten las elecciones.\n\n📂 ACTUALIDAD · Las noticias, en un minuto.\nDatos: escrutinio provisional del Ministerio del Interior (99 %) y Constitución, arts. 68 y 99.\n\nEnvíaselo a ese amigo que cree que vota al presidente.\n\n¿Sabías que no votas al presidente, sino a los diputados? Responde SÍ o NO 👇\n\n#pasodeverdad #actualidad #elecciones29N #eleccionesgenerales #congreso #noticias #españa",
       "media_id": null,
-      "publicado_utc": null
+      "publicado_utc": null,
+      "version": "v2 simple (ir al grano + cambios de plano), 30-11"
     },
     {
       "id": "PV13",
@@ -182,11 +183,12 @@
       "estado": "pendiente",
       "seccion": "C_comofunciona",
       "prueba_duracion": false,
-      "duracion_s": 73.3,
+      "duracion_s": 71.1,
       "serie": "CÓMO FUNCIONA #1",
-      "caption": "Tu placa de inducción no calienta nada… lo que se calienta es tu sartén 🍳\n\nDebajo del cristal hay una bobina de cobre que crea un campo magnético. Ese campo hace que dentro del metal de la sartén circulen corrientes eléctricas, y son ellas las que la calientan: la sartén es su propio fuego. Por eso, si quitas la olla, deja de calentar. Y el truco para saber si una sartén sirve: acércale un imán. Si se pega, vale.\n\n📂 CÓMO FUNCIONA #1 · Cosas de cada día, explicadas en un minuto.\n\nEnvíaselo a ese amigo que todavía busca la llama en la inducción.\n\n¿Lo sabías? Responde SÍ o NO 👇\n\n#pasodeverdad #comofunciona #induccion #cocina #ciencia #curiosidades #sabiasque",
+      "caption": "Tu placa de inducción no calienta… lo que se calienta es tu sartén 🍳\n\nDebajo del cristal hay una especie de imán eléctrico gigante que agita el metal de la sartén, y de tanto agitarse se calienta solo. Por eso, si la levantas, se acaba el calor. Y el truco: pon un imán de la nevera en el fondo. Si se pega, sirve.\n\n📂 CÓMO FUNCIONA #1 · Cosas de cada día, en un minuto.\n\nEnvíaselo a ese amigo que tiene sartenes que no sirven.\n\n¿Lo sabías? Responde SÍ o NO 👇\n\n#pasodeverdad #comofunciona #induccion #cocina #trucos #curiosidades #sabiasque",
       "media_id": null,
-      "publicado_utc": null
+      "publicado_utc": null,
+      "version": "v2 simple (ir al grano + cambios de plano), 30-11"
     },
     {
       "id": "PV25",
@@ -211,11 +213,12 @@
       "estado": "pendiente",
       "seccion": "D_porquepasa",
       "prueba_duracion": true,
-      "duracion_s": 50.5,
+      "duracion_s": 47.0,
       "serie": "POR QUÉ PASA #1",
-      "caption": "¿Cómo sabe la pastilla dónde te duele? 💊 Spoiler: no lo sabe.\n\nEl analgésico pasa a la sangre y viaja por todo el cuerpo. Donde hay una lesión, el cuerpo fabrica prostaglandinas, unas sustancias que hacen que los nervios avisen más fuerte. El ibuprofeno o la aspirina frenan su fabricación, y por eso lo notas sobre todo donde duele. Lo más curioso: la aspirina se vendía desde 1899 y hasta 1971 nadie supo cómo funcionaba (aquel hallazgo ganó el Nobel). Información general: ante cualquier duda, pregunta a tu médico o farmacéutico.\n\n📂 POR QUÉ PASA #1 · Curiosidades del día a día.\n\nEnvíaselo a ese amigo que se toma la pastilla y se frota la cabeza.\n\n¿Lo sabías? Responde SÍ o NO 👇\n\n#pasodeverdad #porquepasa #curiosidades #ciencia #cuerpohumano #sabiasque #salud",
+      "caption": "¿Cómo sabe la pastilla dónde te duele? 💊 No lo sabe.\n\nViaja por todo tu cuerpo. Donde algo duele, el cuerpo enciende una «alarma»… y la pastilla le baja el volumen. Por eso la notas ahí. Y lo más loco: la aspirina se vendió más de 70 años sin que nadie supiera cómo funcionaba.\n\nInformación general: ante cualquier duda, pregunta a tu médico o farmacéutico.\n\n📂 POR QUÉ PASA #1 · Curiosidades del día a día.\n\nEnvíaselo a ese amigo que se toma la pastilla y se frota la cabeza.\n\n¿Lo sabías? Responde SÍ o NO 👇\n\n#pasodeverdad #porquepasa #curiosidades #cuerpohumano #salud #sabiasque #ciencia",
       "media_id": null,
-      "publicado_utc": null
+      "publicado_utc": null,
+      "version": "v2 simple (ir al grano + cambios de plano), 30-11"
     },
     {
       "id": "PV23",

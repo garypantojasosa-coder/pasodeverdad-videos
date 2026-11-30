@@ -36,7 +36,7 @@ def s0(img, c, lt):
     u = clamp(lt/1.0); put(img, ballot(), 330, lerp(1080, 1250, u), sc=.9, alpha=1 - clamp((u - .9)/.1))
     put(img, chair(), 810, 1450, sc=.95, rot=math.sin(lt*2)*2)
     show_label(img, lt, tp, "SIN PRESIDENTE", 800, 1830, size=80, rot=3)
-    cam_keys(c, lt, [(0, 1.55, 330, 1200), (1.1, 1.0, 540, 960, "cut"), (tp - .1, 1.25, 800, 1520, "move")])
+    cam_keys(c, lt, [(0, 1.5, 810, 1400), (1.1, 1.0, 540, 960, "cut"), (tp - .1, 1.25, 800, 1520, "move")])
 S0SFX = lambda c: [(0, "whoosh", .5), (.9, "thud", .6), (1.1, "pop"), (c.wf("presidente"), "stamp")]
 
 def s1(img, c, lt):
@@ -118,10 +118,10 @@ def s8(img, c, lt):
     news_bg(img, lt, (120, 30, 40), (60, 14, 20))
     tp = c.wf("partidos"); tc = c.wf("candidato")
     for i in range(5):
-        if lt > tp + i*.12: put(img, ghost_spy(seed=i), 160 + i*190, 1640, sc=pop(lt, tp + i*.12)*.9)
+        if lt > tp + i*.12: put(img, ghost_spy(seed=i), 160 + i*190, 1620, sc=pop(lt, tp + i*.12)*1.2)
     put(img, crown(), 540, 1200, sc=pop(lt, .1), rot=math.sin(lt*2)*3)
     show_label(img, lt, tc, "PROPONE UN CANDIDATO", 540, 880, size=80, rot=-2)
-    cam_keys(c, lt, [(0, 1.6, 540, 1200), (tp, 1.5, 160, 1640, "cut"), (tp + .3, 1.5, 920, 1640, "move"), (tc, 1.0, 540, 960, "cut")])
+    cam_keys(c, lt, [(0, 1.5, 540, 1200), (tp, 1.3, 540, 1500, "cut"), (tc, 1.0, 540, 960, "cut")])
 S8SFX = lambda c: [(.1, "sparkle"), (c.wf("partidos"), "pop"), (c.wf("candidato"), "pop")]
 
 def s9(img, c, lt):
@@ -129,7 +129,7 @@ def s9(img, c, lt):
     t2 = c.wf("tiene")
     if lt < t2:
         put(img, tally("176", "—", "1.ª VOTACIÓN"), 540, 1350, sc=pop(lt, .1))
-        cam_keys(c, lt, [(0, 1.0, 540, 960), (c.wf("ciento"), 1.8, 400, 1400, "cut")])
+        cam_keys(c, lt, [(0, 1.0, 540, 960), (c.wf("ciento"), 1.25, 540, 1350, "cut")])
     else:
         put(img, tally("+", "−", "2 DÍAS DESPUÉS"), 540, 1350, sc=pop(lt, t2))
         show_label(img, lt, c.wf("más"), "MÁS SÍES QUE NOES", 540, 1720, size=70, rot=-2)
