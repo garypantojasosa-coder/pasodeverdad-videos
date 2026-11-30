@@ -22,3 +22,4 @@
 - Dusko Popov «Triciclo» (avisó de Pearl Harbor, PV21)
 - Harrison Okene (3 días en una burbuja de aire en un remolcador hundido, PV22)
 - Desmond Doss (sin arma, 75 hombres en Okinawa, PV23)
+- Eddie Chapman «Zigzag» (ladrón y agente doble, Cruz de Hierro, PV25 · Espías vs Hitler parte 5)

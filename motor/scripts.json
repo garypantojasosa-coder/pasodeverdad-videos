@@ -231,5 +231,81 @@
    "Envíaselo a ese amigo que dice que una copa lo arregla todo. ¿Suerte o aguante? Responde en los comentarios."
   ],
   "min_tempo": 0.94
+ },
+ "25_chapman": {
+  "title": "El ladrón que engañó a Hitler",
+  "target": 70.0,
+  "beats": [
+   "Los nazis le dieron la Cruz de Hierro… a un ladrón que trabajaba para Inglaterra.",
+   "Eddie Chapman reventaba cajas fuertes y en mil novecientos cuarenta estaba preso en Jersey.",
+   "Llegaron los alemanes, y él les ofreció espiar para ellos.",
+   "Lo entrenaron en Francia: explosivos, radio y paracaídas.",
+   "Lo lanzaron sobre Inglaterra en mil novecientos cuarenta y dos… y lo primero que hizo fue entregarse.",
+   "El servicio secreto británico lo convirtió en agente doble. Nombre en clave: Zigzag.",
+   "Su misión alemana era volar la fábrica de los aviones Mosquito.",
+   "Así que los británicos fingieron la explosión: lonas pintadas, máquinas de cartón y escombros. Salió hasta en el periódico.",
+   "Los alemanes hicieron fotos desde el aire… y se lo creyeron.",
+   "Y aquí viene lo increíble: volvió con ellos y le dieron la Cruz de Hierro y ciento diez mil marcos.",
+   "En mil novecientos cuarenta y cuatro les dijo que sus bombas volantes se pasaban de Londres. Las acortaron… y muchas se quedaron cortas.",
+   "Según el espionaje británico, fue el único británico con la Cruz de Hierro.",
+   "Envíaselo a ese amigo que siempre tiene un plan. ¿Te habrías fiado de él? Responde sí o no.",
+   "La parte seis, muy pronto. Sígueme."
+  ]
+ },
+ "26_elecciones": {
+  "title": "Y ahora, ¿qué pasa?",
+  "target": 71.5,
+  "beats": [
+   "Ayer votaron millones de españoles. Pero hoy todavía no hay nuevo presidente. ¿Por qué?",
+   "Con casi todo escrutado, el PP es el más votado: ciento treinta y dos escaños, cinco menos que en dos mil veintitrés.",
+   "El PSOE, ciento dieciséis, también cinco menos. Y Vox sube de treinta y tres a cincuenta y dos.",
+   "Detrás, ERC con once y Frente Amplio con diez.",
+   "La cifra clave es ciento setenta y seis: la mayoría absoluta.",
+   "PP y Vox, con UPN, suman ciento ochenta y seis. El resto de partidos, juntos, ciento sesenta y cuatro.",
+   "Pero los escaños no eligen solos al presidente.",
+   "Primero, en un máximo de veinticinco días, se forman el Congreso y el Senado.",
+   "Luego, el Rey habla con los partidos y propone un candidato.",
+   "Ese candidato necesita ciento setenta y seis síes. Si no los logra, dos días después le basta con más síes que noes.",
+   "Y si en dos meses nadie lo logra, se repiten las elecciones.",
+   "Y lo que mucha gente no sabe: en España no votas al presidente. Votas diputados, y ellos lo eligen.",
+   "Envíaselo a ese amigo que no entiende cómo se elige al presidente. ¿Lo sabías? Responde sí o no.",
+   "Sígueme para entender la actualidad."
+  ]
+ },
+ "27_induccion": {
+  "title": "Cómo funciona tu placa de inducción",
+  "target": 70.0,
+  "beats": [
+   "Tu placa de inducción no calienta nada. La que se calienta es tu sartén.",
+   "En una vitro normal, bajo el cristal hay resistencias que se ponen rojas, como un radiador.",
+   "Pero la inducción esconde otra cosa: una bobina de cobre.",
+   "Por ella pasa una corriente que cambia de sentido miles de veces por segundo y crea un campo magnético.",
+   "Ese campo atraviesa el cristal sin calentarlo y llega al fondo de la sartén.",
+   "Y aquí viene lo increíble: dentro del metal se forman corrientes eléctricas que dan vueltas.",
+   "Y al recorrer el metal, lo calientan: la sartén se convierte en su propio fuego.",
+   "El cristal solo se calienta porque la olla caliente está encima.",
+   "Por eso, si quitas la olla, la placa deja de calentar al momento.",
+   "Y por eso no sirve cualquier sartén: tiene que atraer a los imanes.",
+   "El truco: acerca un imán al fondo. Si se pega, sirve.",
+   "Además, aprovecha cerca del ochenta y cinco por ciento de la energía. El gas, solo un tercio.",
+   "Envíaselo a ese amigo que todavía busca la llama en la inducción. ¿Lo sabías? Responde sí o no.",
+   "Cómo funciona, número dos, muy pronto. Sígueme."
+  ]
+ },
+ "28_pastilla": {
+  "title": "Cómo sabe la pastilla dónde te duele",
+  "target": 46.0,
+  "min_tempo": 0.94,
+  "beats": [
+   "Te duele la cabeza y te tomas una pastilla. ¿Cómo sabe adónde ir?",
+   "La respuesta te va a sorprender: no lo sabe.",
+   "Pasa a la sangre y viaja por todo tu cuerpo: la cabeza, los pies, todo.",
+   "Donde hay una lesión, el cuerpo fabrica prostaglandinas: sustancias que hacen que los nervios avisen más.",
+   "El ibuprofeno o la aspirina frenan la fábrica de esas sustancias.",
+   "Por eso lo notas sobre todo donde duele: donde no hay dolor, hay poco que apagar.",
+   "Y aquí viene lo increíble: la aspirina se vendía desde mil ochocientos noventa y nueve… y hasta mil novecientos setenta y uno nadie supo cómo funcionaba. Ese hallazgo ganó un Nobel.",
+   "Envíaselo a ese amigo que se toma la pastilla y se frota la cabeza. ¿Lo sabías? Responde sí o no.",
+   "Sígueme para más porqués."
+  ]
  }
 }
