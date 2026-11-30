@@ -362,5 +362,75 @@
    "Envíaselo a ese amigo que se toma la pastilla y se frota la cabeza. ¿Lo sabías? Responde sí o no.",
    "Sígueme para más porqués."
   ]
+ },
+ "29_euribor": {
+  "title": "Tu hipoteca sube 90 euros",
+  "target": 70.0,
+  "beats": [
+   "Si tienes hipoteca variable, en diciembre puedes pagar noventa euros más cada mes.",
+   "Y no es culpa de tu banco. Es culpa del euríbor.",
+   "El euríbor es, más o menos, el precio al que los bancos se prestan dinero entre ellos. Y tu hipoteca variable va pegada a él.",
+   "Hace un año estaba en el dos coma dos por ciento. Este noviembre ha cerrado cerca del tres coma tres.",
+   "Eso es casi un cincuenta por ciento más en solo un año.",
+   "Con una hipoteca de ciento cincuenta mil euros a veinticinco años, la cuota pasa de unos setecientos veintiocho euros a unos ochocientos dieciocho.",
+   "Más de mil euros al año.",
+   "¿Y por qué sube? Porque los precios en Europa suben, y los mercados dan por hecho que el Banco Central Europeo subirá los tipos el diecisiete de diciembre.",
+   "Ojo: si tu hipoteca es fija, no te cambia nada. Y si es variable, lo notarás cuando toque tu revisión.",
+   "Y lo más loco: hace solo cinco años, el euríbor estaba en negativo.",
+   "Envíaselo a ese amigo que acaba de firmar su hipoteca. ¿Tienes hipoteca variable? Responde sí o no.",
+   "Sígueme y te cuento las noticias en un minuto."
+  ]
+ },
+ "30_hall": {
+  "title": "La espía de la pierna de madera",
+  "target": 70.0,
+  "beats": [
+   "Los nazis la llamaban la espía más peligrosa… y tenía una pierna de madera.",
+   "Se llamaba Virginia Hall. Era estadounidense y, en un accidente de caza, perdió media pierna izquierda.",
+   "A su pierna de madera le puso nombre: Cuthbert.",
+   "Quiso ser diplomática, pero se lo negaron por su pierna. Así que se hizo espía.",
+   "En Francia montó redes de la Resistencia, y los alemanes empezaron a buscar a la dama que cojea.",
+   "En pleno invierno de mil novecientos cuarenta y dos, huyó a pie por los Pirineos nevados hasta España. Con la pierna de madera.",
+   "Avisó a Londres: Cuthbert me está dando problemas. Y le contestaron: si Cuthbert te molesta, elimínalo. No sabían que era su pierna.",
+   "Pero lo más increíble: volvió. Se tiñó el pelo de gris, se disfrazó de anciana y hasta les vendió queso a los soldados alemanes.",
+   "Al acabar la guerra le dieron la Cruz por Servicio Distinguido. Fue la única mujer civil que la recibió en toda la guerra.",
+   "Envíaselo a ese amigo que se rinde a la primera. ¿Tú habrías vuelto? Responde sí o no.",
+   "Espías que engañaron a Hitler, parte seis. Sígueme, que la siete llega muy pronto."
+  ]
+ },
+ "31_nevera": {
+  "title": "Tu nevera no fabrica frío",
+  "target": 46.0,
+  "min_tempo": 0.94,
+  "beats": [
+   "Tu nevera no fabrica frío.",
+   "Lo que hace es sacar el calor de dentro y tirarlo fuera.",
+   "Por dentro corre un líquido especial. Al evaporarse, se lleva el calor de tu comida, igual que el sudor te refresca la piel.",
+   "Luego un motor, el compresor, lo aprieta y lo calienta todavía más.",
+   "Y por la rejilla de atrás suelta todo ese calor en tu cocina.",
+   "Por eso la parte de atrás de tu nevera está caliente. Tócala y verás.",
+   "Y vuelta a empezar, día y noche, para que dentro haya unos cuatro grados.",
+   "Lo más loco: tu nevera calienta tu cocina para enfriar tu comida.",
+   "Envíaselo a ese amigo que deja la nevera abierta. ¿Lo sabías? Responde sí o no.",
+   "Sígueme para más cómo funciona."
+  ]
+ },
+ "32_dedos": {
+  "title": "Por qué se arrugan los dedos en el agua",
+  "target": 70.0,
+  "beats": [
+   "Tus dedos no se arrugan porque chupen agua.",
+   "Durante años pensamos que la piel se empapaba como una esponja. Pero no.",
+   "Es tu sistema nervioso. Cuando llevas un rato en el agua, tus nervios dan una orden: encoger los vasos sanguíneos de las yemas.",
+   "La piel de encima se queda sin relleno, y se arruga. Como una pasa.",
+   "¿La prueba? Si el nervio de un dedo está dañado, ese dedo no se arruga.",
+   "Se sabe desde los años treinta, y los médicos lo usan para comprobar si un nervio funciona: meter la mano en agua templada.",
+   "¿Y para qué sirve? La teoría favorita: es como el dibujo de un neumático.",
+   "En dos mil trece, unos científicos pusieron a gente a coger canicas mojadas. Con los dedos arrugados, lo hacían más rápido.",
+   "Eso sí, otros estudios no lo han confirmado. La ciencia aún no se pone de acuerdo.",
+   "Y lo más loco: solo pasa en la piel sin pelo. Yemas, palmas y plantas de los pies.",
+   "Envíaselo a ese amigo que no sale de la ducha. ¿Lo sabías? Responde sí o no.",
+   "Sígueme para más porqués."
+  ]
  }
 }

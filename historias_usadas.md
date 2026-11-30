@@ -26,3 +26,4 @@
 - [B ACTUALIDAD] Elecciones generales 29-N 2026: resultados y pasos hasta la investidura (PV26)
 - [C CÓMO FUNCIONA #1] La placa de inducción (PV27)
 - [D POR QUÉ PASA #1] Cómo sabe la pastilla dónde te duele (analgésicos y prostaglandinas, PV28)
+- Virginia Hall «la dama que cojea» (espía con pierna de madera «Cuthbert», PV30 · Espías vs Hitler parte 6)
