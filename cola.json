@@ -202,6 +202,20 @@
       "seccion": "A_pasodeverdad"
     },
     {
+      "id": "PV27",
+      "titulo": "Cómo funciona tu placa de inducción",
+      "video": "videos/PV27_Como_funciona_tu_placa_de_induccion.mp4",
+      "portada": "portadas/PV27_portada.jpg",
+      "estado": "pendiente",
+      "seccion": "C_comofunciona",
+      "prueba_duracion": false,
+      "duracion_s": 73.3,
+      "serie": "CÓMO FUNCIONA #1",
+      "caption": "Tu placa de inducción no calienta nada… lo que se calienta es tu sartén 🍳\n\nDebajo del cristal hay una bobina de cobre que crea un campo magnético. Ese campo hace que dentro del metal de la sartén circulen corrientes eléctricas, y son ellas las que la calientan: la sartén es su propio fuego. Por eso, si quitas la olla, deja de calentar. Y el truco para saber si una sartén sirve: acércale un imán. Si se pega, vale.\n\n📂 CÓMO FUNCIONA #1 · Cosas de cada día, explicadas en un minuto.\n\nEnvíaselo a ese amigo que todavía busca la llama en la inducción.\n\n¿Lo sabías? Responde SÍ o NO 👇\n\n#pasodeverdad #comofunciona #induccion #cocina #ciencia #curiosidades #sabiasque",
+      "media_id": null,
+      "publicado_utc": null
+    },
+    {
       "id": "PV24",
       "titulo": "El panadero del Titanic",
       "video": "videos/PV24_El_panadero_del_Titanic.mp4",
@@ -212,6 +226,20 @@
       "serie": "SOBREVIVIÓ A LO IMPOSIBLE #3",
       "caption": "El Titanic se hundía… y este panadero se fue a tomar una copa 🥃\n\nCharles Joughin, jefe de panaderos del Titanic, mandó pan a los botes, se tomó un trago y tiró unas 50 tumbonas al mar. Bajó con la popa «como en un ascensor» y aguantó unas dos horas en el agua helada. Lo rescataron solo con los pies hinchados. Él lo achacaba al alcohol… los científicos no lo creen.\n\nEnvíaselo a ese amigo que dice que una copa lo arregla todo.\n\n¿Suerte o aguante? Responde en los comentarios 👇\n\n#pasodeverdad #historiasreales #titanic #supervivencia #charlesjoughin #historia #sabiasque #curiosidades",
       "seccion": "A_pasodeverdad"
+    },
+    {
+      "id": "PV28",
+      "titulo": "Cómo sabe la pastilla dónde te duele",
+      "video": "videos/PV28_Como_sabe_la_pastilla_donde_te_duele.mp4",
+      "portada": "portadas/PV28_portada.jpg",
+      "estado": "pendiente",
+      "seccion": "D_porquepasa",
+      "prueba_duracion": true,
+      "duracion_s": 50.5,
+      "serie": "POR QUÉ PASA #1",
+      "caption": "¿Cómo sabe la pastilla dónde te duele? 💊 Spoiler: no lo sabe.\n\nEl analgésico pasa a la sangre y viaja por todo el cuerpo. Donde hay una lesión, el cuerpo fabrica prostaglandinas, unas sustancias que hacen que los nervios avisen más fuerte. El ibuprofeno o la aspirina frenan su fabricación, y por eso lo notas sobre todo donde duele. Lo más curioso: la aspirina se vendía desde 1899 y hasta 1971 nadie supo cómo funcionaba (aquel hallazgo ganó el Nobel). Información general: ante cualquier duda, pregunta a tu médico o farmacéutico.\n\n📂 POR QUÉ PASA #1 · Curiosidades del día a día.\n\nEnvíaselo a ese amigo que se toma la pastilla y se frota la cabeza.\n\n¿Lo sabías? Responde SÍ o NO 👇\n\n#pasodeverdad #porquepasa #curiosidades #ciencia #cuerpohumano #sabiasque #salud",
+      "media_id": null,
+      "publicado_utc": null
     }
   ]
 }

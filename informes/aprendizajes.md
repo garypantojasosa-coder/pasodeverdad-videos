@@ -20,3 +20,7 @@
 - Gancho arriba sin banda oscura confirmado en su primera prueba: PV21 (Popov, 18:00) 21,5 % de skip (récord), 30,9 s de visionado en un video de 73 s, 4,6 likes/100 y 2 compartidos en 4 h. La duración larga no penaliza si el gancho y el tema (espías/Hitler + serie «Parte N») son fuertes. (29-11)
 - Inventos (microondas) y misterio sin personaje (epidemia de baile) con el cartel antiguo: ~150 vistas y 13–16 s, igual que la supervivencia «lenta». No usar estos temas en franjas fuertes. (29-11)
 - create_story vuelve a estar denegado por permisos (18:00 y 22:00 del 29-11); funcionó solo a las 10:00 y 14:00. (29-11)
+- Gancho arriba + personaje en acción desde el fotograma 1: PV21 21,6 % y PV22 27,8 % de skip en sus primeras horas, frente al 32,6 % medio de los antiguos. Mantenerlo en TODAS las secciones con una frase de contradicción («Tu placa no calienta nada», «No lo sabe»). (30-11)
+- Seguidores estancados (+1 en un día, 14 en total): el motivo para seguir tiene que ser explícito. Desde el 30-11 hay 4 secciones con rótulo propio (A PASÓ DE VERDAD, B ACTUALIDAD, C CÓMO FUNCIONA #N, D POR QUÉ PASA #N) y Pepe anuncia la siguiente; comparar por sección con el campo `seccion` de cola.json. (30-11)
+- El microondas (único «cómo funciona/invento» hasta ahora) fue de los peores (141 vistas, 12,7 s), pero con el cartel antiguo: vigilar si la sección C sufre lo mismo con el gancho nuevo antes de sacar conclusiones. (30-11)
+- No prometer «mañana» en las series si no hay garantía de producirlo: desde PV25 se dice «muy pronto». (30-11)

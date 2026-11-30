@@ -24,3 +24,5 @@
 - Desmond Doss (sin arma, 75 hombres en Okinawa, PV23)
 - Eddie Chapman «Zigzag» (ladrón y agente doble, Cruz de Hierro, PV25 · Espías vs Hitler parte 5)
 - [B ACTUALIDAD] Elecciones generales 29-N 2026: resultados y pasos hasta la investidura (PV26)
+- [C CÓMO FUNCIONA #1] La placa de inducción (PV27)
+- [D POR QUÉ PASA #1] Cómo sabe la pastilla dónde te duele (analgésicos y prostaglandinas, PV28)

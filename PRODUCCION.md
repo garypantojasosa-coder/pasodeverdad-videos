@@ -72,6 +72,15 @@ Ejemplo completo: `motor/story_spencer.py`.
   HÉROES DE VERDAD (#1 Doss → siguiente #2).
 - **Etiquetas** a y≥860 (los subtítulos de 2 líneas llegan a ~650 y el zoom de cámara sube lo de arriba).
 
+## 3e. Secciones (desde el 30-11, decidido por el usuario)
+- Cada tanda de 4 = una de cada: A «PASÓ DE VERDAD» (historia real), B «ACTUALIDAD» (noticia de hoy, verificada en ≥2 fuentes recientes,
+  neutralidad total en política, fuente en pantalla), C «CÓMO FUNCIONA #N» (objeto cotidiano), D «POR QUÉ PASA #N» (curiosidad diaria; salud solo general).
+- Rótulo de sección en `HOOK["series"]`, en la portada (6.º argumento de cover.py: `... PVNN_portada "CÓMO FUNCIONA #1"`) y en el caption («📂 SECCIÓN · …»).
+- cola.json: campo `seccion` (A_pasodeverdad, B_actualidad, C_comofunciona, D_porquepasa). La de ACTUALIDAD va la primera de los pendientes con `caduca` (+48 h);
+  si al empezar hay una de actualidad pendiente caducada, márcala `descartado`.
+- Helpers reutilizables: `from story_popov import phone_share, finger_at` (CTA de compartir), gráficos de barras/hemiciclo en `story_elecciones.py`.
+- Ojo: rellenos con alfa muy baja sobre fondos `grad()` salen opacos; evita halos/franjas semitransparentes grandes.
+
 ## 4. Animación (estilo papel recortado)
 - Escribe `motor/story_apellido.py` siguiendo los ejemplos `story_gage.py`, `story_garbo.py`, `story_hodges.py`:
   un plano por beat (`SHOTS`), personajes articulados (`chars.py`: `DEF_LOOK`, `mk`, `idle`, `walk`, `talk`, `draw_fig`),
