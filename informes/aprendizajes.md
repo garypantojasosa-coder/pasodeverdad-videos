@@ -31,3 +31,4 @@
 - Los videos con gancho nuevo también se guardan más (7 y 4 frente a ~2 de media). (30-11)
 - Efemérides (`no_antes_de`) se publican a las 10:00 de su día antes que la actualidad; la actualidad pasa a las 14:00 si no caduca ese día. (30-11)
 - Gancho de choque físico con personaje compensa el cartel central antiguo: PV13 (meteorito, efeméride 10:00) 24,1 % de skip y 1.614 vistas en 4 h. El remate con giro (pagó 500 $ por la piedra) dio 3,5 likes/100 frente a 2,5 del cierre con dato frío. (30-11)
+- ACTUALIDAD «útil» sin personaje (PV29 euríbor, 14:00): 58,4 % de skip y 6,7 s en 4 h, el peor arranque de la cuenta. Hasta ver PV26 (elecciones), no poner actualidad en franjas fuertes ni dos seguidas; si se repite, la sección B necesita gancho de historia/personaje o pasar a madrugada. (30-11)
