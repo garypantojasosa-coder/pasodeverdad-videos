@@ -27,3 +27,6 @@
 - PV22 Okene (73 s, gancho arriba + serie): 46,2 s de visionado medio (63 %) en sus primeras 8 h, récord absoluto (antes máx. 34 s). Con ritmo de plano cada 5–6 s, la duración de 1:10 no castiga. (30-11)
 - La prueba de duración corta rota de sección cada día (29-11 = A, 30-11 madrugada = D, 30-11 mañana = C) para no confundir duración con sección. (30-11)
 - ACTUALIDAD: si ya hay un video político pendiente, la siguiente pieza de actualidad elige otro tema (economía, precios, normas que afectan a todos) para no saturar. (30-11)
+- 29-11 completo: con el gancho nuevo PV21 (1.633 vistas, 21,9 % skip) y PV22 (1.277, 46,2 s = 63 %) multiplican por 10 a PV19/PV20 del mismo día (~150 vistas, cartel antiguo, misterio/invento). El día bajó un 22 % de vistas por las dos primeras franjas flojas: no gastar las 10:00/14:00 en temas sin personaje. (30-11)
+- Los videos con gancho nuevo también se guardan más (7 y 4 frente a ~2 de media). (30-11)
+- Efemérides (`no_antes_de`) se publican a las 10:00 de su día antes que la actualidad; la actualidad pasa a las 14:00 si no caduca ese día. (30-11)
