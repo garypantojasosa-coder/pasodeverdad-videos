@@ -147,6 +147,22 @@
       "seccion": "A_pasodeverdad"
     },
     {
+      "id": "PV29",
+      "titulo": "Tu hipoteca puede subir 90 € al mes",
+      "video": "videos/PV29_Tu_hipoteca_sube_90_euros.mp4",
+      "portada": "portadas/PV29_portada.jpg",
+      "estado": "pendiente",
+      "seccion": "B_actualidad",
+      "caduca": "2026-12-02T06:00:00Z",
+      "prueba_duracion": false,
+      "duracion_s": 70.8,
+      "serie": "ACTUALIDAD · EURÍBOR",
+      "fuentes": "euribor.com.es (27-11 y 26-11-2026), Rankia (27-11-2026), Infobae (29-11-2026); euríbor de noviembre 2021 −0,487 %: Banco de España",
+      "caption": "Si tienes hipoteca variable, en diciembre puedes pagar unos 90 € más al mes 🏠\n\nEl euríbor de noviembre ha cerrado cerca del 3,3 %, frente al 2,2 % de hace un año: casi un 50 % más. En una hipoteca de 150.000 € a 25 años (euríbor + 1), la cuota pasa de unos 728 € a unos 818 € en la revisión anual. Si tu hipoteca es fija, no te cambia nada.\n\n📂 ACTUALIDAD · Las noticias, en un minuto.\nDatos: euríbor medio de noviembre (provisional) y cálculo de euribor.com.es, Rankia e Infobae. Información general, no es asesoramiento financiero.\n\nEnvíaselo a ese amigo que acaba de firmar su hipoteca.\n\n¿Tienes hipoteca variable? Responde SÍ o NO 👇\n\n#pasodeverdad #actualidad #euribor #hipoteca #economia #noticias #españa",
+      "media_id": null,
+      "publicado_utc": null
+    },
+    {
       "id": "PV26",
       "titulo": "Y ahora, ¿qué pasa?",
       "video": "videos/PV26_Y_ahora_que_pasa.mp4",

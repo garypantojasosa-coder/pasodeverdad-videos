@@ -27,3 +27,4 @@
 - [C CÓMO FUNCIONA #1] La placa de inducción (PV27)
 - [D POR QUÉ PASA #1] Cómo sabe la pastilla dónde te duele (analgésicos y prostaglandinas, PV28)
 - Virginia Hall «la dama que cojea» (espía con pierna de madera «Cuthbert», PV30 · Espías vs Hitler parte 6)
+- [B ACTUALIDAD] Euríbor de noviembre 2026 (~3,3 %): la hipoteca variable media sube ~90 €/mes (PV29)
