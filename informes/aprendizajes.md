@@ -41,3 +41,5 @@
 - Los videos de 70+ s de curiosidad (inducción 24,7 s de 71 s = 35 %) retienen peor en % que las historias con personaje (Okene 63 %): para C/F apuntar a ≤60 s. (01-12)
 - create_comment y create_story siguen denegados por permisos en las ejecuciones automáticas (01-12, 10:00). (01-12)
 - Primera «¿PASÓ DE VERDAD?» (sección E, PV33 vuelo 914, 10:00): solo 154 vistas y 36 % de skip a las 8 h (dato en caché, por confirmar), aunque el visionado (22 s) es normal. El gancho en forma de pregunta sobre un bulo, sin personaje en peligro, no para el scroll como los de choque físico. Si mañana PV37 (Bermudas) repite, la sección E necesita un gancho afirmativo con protagonista («Este piloto despegó en 1955…») o ir a franja menos fuerte. (01-12)
+- Primer «PRUÉBALO AHORA» (PV34 punto ciego, 18:00): skip bajo (25,8 %) pero visionado corto (15,5 s de 58 s) y 1,4 likes/100 en 2 h: el reto engancha, pero el espectador se va al hacerlo. Poner el experimento al final, tras una historia o un dato de giro, para retener. (01-12)
+- create_comment sí funcionó a las 20:00 del 01-12 (primer comentario en PV35); create_story sigue denegado. (01-12)
