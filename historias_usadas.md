@@ -34,3 +34,7 @@
 - Punto ciego del ojo (PRUÉBALO AHORA, PV34)
 - Beck Weathers, Everest 1996 – Parte 1/3 (PV35; partes 2 y 3 pendientes)
 - Virginia Hall – nueva versión (PV36, sustituye a PV30)
+- Triángulo de las Bermudas (¿PASÓ DE VERDAD?, PV37: Gaddis 1964, Kusche, vuelo 19, Lloyd's)
+- Efecto Kohnstamm, el brazo que sube solo (PRUÉBALO AHORA, PV38)
+- Beck Weathers, Everest 1996 – Parte 2/3 (PV39: vuelve andando al campamento y lo dan por muerto en la tienda; falta la parte 3: helicóptero de Madan K. C. y lo que perdió)
+- M. E. Clifton James, el doble de Montgomery (Operación Copperhead, PV40 · Espías que engañaron a Hitler)

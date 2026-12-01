@@ -1,5 +1,5 @@
 import sys, os, subprocess
-from videos import *
+from videos2 import *
 import audiofx
 
 n = int(sys.argv[1])

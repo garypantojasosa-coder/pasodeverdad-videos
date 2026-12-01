@@ -3,3 +3,6 @@ motor/voice/
 motor/final/
 motor/covers/
 motor/__pycache__/
+motor/v2_papel/out/
+motor/v2_papel/audio/
+motor/v2_papel/__pycache__/
