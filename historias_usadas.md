@@ -30,3 +30,7 @@
 - [B ACTUALIDAD] Euríbor de noviembre 2026 (~3,3 %): la hipoteca variable media sube ~90 €/mes (PV29)
 - [C CÓMO FUNCIONA #2] La nevera / frigorífico (saca el calor, PV31, prueba 50 s)
 - [D POR QUÉ PASA #2] Por qué se arrugan los dedos en el agua (sistema nervioso, PV32)
+- Vuelo 914 de Pan Am (bulo del Weekly World News, sección ¿PASÓ DE VERDAD?, PV33)
+- Punto ciego del ojo (PRUÉBALO AHORA, PV34)
+- Beck Weathers, Everest 1996 – Parte 1/3 (PV35; partes 2 y 3 pendientes)
+- Virginia Hall – nueva versión (PV36, sustituye a PV30)
