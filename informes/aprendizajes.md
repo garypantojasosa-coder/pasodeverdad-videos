@@ -52,3 +52,5 @@
 - create_comment funcionó en la ejecución de las 10:00 del 02-12 (PV37); create_story sigue denegado. (02-12)
 - Sección E con el motor v2: PV37 (Bermudas, 10:00 del 02-12) retiene bien (27,6 % de skip, 29,4 s) pero a las 8 h solo 225 vistas, como PV33 (160). El problema de los bulos es la distribución, no la retención. (02-12)
 - create_comment y create_story denegados por permisos a las 18:00 del 02-12. (02-12)
+- PRUÉBALO AHORA que exige preparación antes del efecto (PV38, «empuja la pared 30 s», 18:00 del 02-12): 49,6 % de skip y 9,5 s a las 2 h, frente al 38,6 % de PV34 (punto ciego, efecto inmediato en pantalla). En la sección F el reto debe dar el resultado en segundos y abrir con un hecho chocante sobre el espectador («Tienes un agujero en cada ojo»), no con una instrucción. (02-12)
+- create_comment funcionó a las 20:00 del 02-12 (PV39); create_story sigue denegado. (02-12)
