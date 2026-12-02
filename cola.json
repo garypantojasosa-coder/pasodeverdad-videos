@@ -272,13 +272,15 @@
       "titulo": "¿El Triángulo de las Bermudas se traga barcos?",
       "video": "videos/PV37_Triangulo_Bermudas_paso_de_verdad.mp4",
       "portada": "portadas/PV37_portada.jpg",
-      "estado": "pendiente",
+      "estado": "publicado",
       "seccion": "E_pasodeverdad_bulo",
       "no_antes_de": "2026-12-02",
       "hora_objetivo": "10:00",
       "fuentes": "Wikipedia (Bermuda Triangle), G. Sloan/UNC Physics (resumen de Kusche 1975), History.com, NOAA",
       "caption": "¿El Triángulo de las Bermudas se traga barcos y aviones? 🌊 Lo comprobamos.\n\nEl nombre se lo inventó un escritor en 1964. Un bibliotecario, Larry Kusche, revisó los casos uno a uno: tormentas, accidentes… y hasta un barco que se hundió en el Pacífico. Los 5 aviones de 1945 se perdieron y se quedaron sin combustible. Y la aseguradora Lloyd's no cobra ni un euro más por cruzarlo.\n\nVeredicto: no pasó de verdad.\n\nEnvíaselo a ese amigo que le tiene miedo al triángulo.\n¿Tú te lo creías? Responde SÍ o NO 👇\n\n#pasodeverdad #historiasreales #triangulodelasbermudas #misterios #mitos #bulos #curiosidades #sabiasque",
-      "duracion_s": 71.6
+      "duracion_s": 71.6,
+      "media_id": "18126552823936362",
+      "publicado_utc": "2026-12-02T09:54:00Z"
     },
     {
       "id": "PV38",
