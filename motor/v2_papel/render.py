@@ -1,17 +1,21 @@
 import sys, os, subprocess
-from videos2 import *
+from videos3 import *
 import audiofx
 
 n = int(sys.argv[1])
 mode = sys.argv[2] if len(sys.argv) > 2 else "full"
 toks, dur, scenes, sfx, kind = VIDEOS[n]()
 subs = Subs(chunk_tokens(toks))
+ov = None
+if n in HOOK:
+    subs.chunks = [c for c in subs.chunks if c['s'] >= HOOK[n]['t'] - 0.1]
+    ov = hook_overlay(HOOK[n])
 os.makedirs("out", exist_ok=True)
 if mode == "stills":
     times = [float(x) for x in sys.argv[3].split(",")]
     ims = []
     for t in times:
-        f = render_still(scenes, subs, t, chip=CHIP[n])
+        f = render_still(scenes, subs, t, chip=CHIP[n], overlay=ov)
         ims.append(f.convert("RGB").resize((360, 640)))
     sheet = Image.new("RGB", (360 * len(ims), 640))
     for i, im in enumerate(ims):
@@ -22,7 +26,7 @@ if mode == "stills":
 # auto: whoosh en cada cambio de escena
 for s in scenes[1:]:
     sfx.append(("whoosh", s.t0))
-rc = render_video(f"v{n}", scenes, subs, dur, "out", chip=CHIP[n])
+rc = render_video(f"v{n}", scenes, subs, dur, "out", chip=CHIP[n], overlay=ov)
 assert rc == 0
 audiofx.mix(f"audio/v{n}.mp3", TEMPO[n], sfx, kind, dur, f"out/v{n}.wav")
 tmp = f"out/v{n}_final.tmp.mp4"

@@ -38,3 +38,7 @@
 - Efecto Kohnstamm, el brazo que sube solo (PRUÉBALO AHORA, PV38)
 - Beck Weathers, Everest 1996 – Parte 2/3 (PV39: vuelve andando al campamento y lo dan por muerto en la tienda; falta la parte 3: helicóptero de Madan K. C. y lo que perdió)
 - M. E. Clifton James, el doble de Montgomery (Operación Copperhead, PV40 · Espías que engañaron a Hitler)
+- «Einstein suspendió matemáticas» (¿PASÓ DE VERDAD?, PV41: Ripley's 1935, examen de la Politécnica de Zúrich a los 16, los 6 de Aarau)
+- Palmar largo, el tendón de repuesto (PRUÉBALO AHORA, PV42)
+- Beck Weathers, Everest 1996 – Parte 3/3 (PV43: helicóptero del teniente coronel Madan K. C., Makalu Gau primero, brazo, dedos y nariz nueva crecida en la frente). Serie cerrada.
+- Joséphine Baker, la estrella que espiaba a los nazis (PV44 · Espías que engañaron a Hitler: Jacques Abtey, tinta invisible en partituras, Panteón 2021)
