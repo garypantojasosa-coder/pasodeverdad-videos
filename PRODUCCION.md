@@ -120,3 +120,10 @@ Ejemplo completo: `motor/story_spencer.py`.
   Después, con SendUserMessage: título y descripción en bloques de código para copiar y pegar, y los enlaces
   de descarga directa `https://raw.githubusercontent.com/garypantojasosa-coder/pasodeverdad-videos/main/videos/<archivo>.mp4`
   y `.../portadas/<archivo>.jpg` (se abren en el navegador del móvil y se guardan con «Descargar»).
+
+## 3g. Titular-gancho en el motor v2 (desde el 03-12, tras el diagnóstico del 02-12)
+- El 01-12 (estreno del motor v2) las vistas cayeron ~80 % y el skip subió a 32–39 %: el fotograma 0 solo enseñaba 1–2 palabras del subtítulo.
+- En cada video define `HOOK[n] = dict(lines=[(texto, color), ...], t=T("frase siguiente") - 0.05)` dentro de `videoN()` (ver `motor/v2_papel/videos3.py`):
+  titular completo de 2–3 líneas arriba (y≈380–700) desde el fotograma 0 hasta que acaba la primera frase; render.py oculta los subtítulos mientras tanto.
+- La primera escena: protagonista grande + el objeto que cuenta la historia (examen suspenso, helicóptero, partitura…), sin etiquetas en y<720.
+- Base actual: `videos3.py` (v9–v12) + `props3.py` + `covers3.py`. `render.py` importa `videos3`.
