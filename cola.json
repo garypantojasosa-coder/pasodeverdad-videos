@@ -287,13 +287,15 @@
       "titulo": "Tu brazo va a subir solo (pruébalo)",
       "video": "videos/PV38_Pruebalo_brazo_sube_solo.mp4",
       "portada": "portadas/PV38_portada.jpg",
-      "estado": "pendiente",
+      "estado": "publicado",
       "seccion": "F_pruebaloahora",
       "no_antes_de": "2026-12-02",
       "hora_objetivo": "18:00",
       "fuentes": "Wikipedia (Kohnstamm's phenomenon), De Havas et al. 2017, Exp Brain Res (revisión del fenómeno Kohnstamm)",
       "caption": "Tu brazo va a subir solo… sin que tú quieras 🙆 (pruébalo)\n\nPonte al lado de una pared y empuja hacia fuera con el dorso de la mano unos 20–30 segundos, fuerte pero sin hacerte daño. Sepárate, relaja el brazo… y mira. Es el efecto Kohnstamm, descrito en 1915: tu sistema nervioso sigue mandando la orden un rato después de que tú pares.\n\nEnvíaselo a ese amigo que dice que él controla su cuerpo.\n¿A ti te ha subido? Responde SÍ o NO 👇\n\n#pasodeverdad #pruebaloahora #efectokohnstamm #cerebro #cuerpohumano #ciencia #curiosidades #sabiasque",
-      "duracion_s": 71.0
+      "duracion_s": 71.0,
+      "media_id": "18034377776688808",
+      "publicado_utc": "2026-12-02T17:54:00Z"
     },
     {
       "id": "PV39",

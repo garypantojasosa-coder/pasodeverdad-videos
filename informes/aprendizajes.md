@@ -50,3 +50,5 @@
 - Competencia 02-12: el formato «haz esta prueba / ¿qué tipo de X tienes?» (palmar largo, nariz, cejas, pie) domina las curiosidades del cuerpo; el espectador se compara y lo comparte con su familia. Buen filón para la sección F. (02-12)
 - 01-12 completo: 1.332 vistas en la cuenta (−71 % frente al 30-11) y 39 cuentas que interactúan; las 4 franjas cayeron a la vez con el motor v2. Con 14 días, 18:00 sigue siendo la mejor franja (1.438 vistas medias, 13 compartidos de 24). La sección E en franja fuerte (PV33, 158) y la serie cortada antes del giro (PV35, 129) son los peores; PRUÉBALO AHORA (543, 2 compartidos, 2 comentarios) el mejor. (02-12)
 - create_comment funcionó en la ejecución de las 10:00 del 02-12 (PV37); create_story sigue denegado. (02-12)
+- Sección E con el motor v2: PV37 (Bermudas, 10:00 del 02-12) retiene bien (27,6 % de skip, 29,4 s) pero a las 8 h solo 225 vistas, como PV33 (160). El problema de los bulos es la distribución, no la retención. (02-12)
+- create_comment y create_story denegados por permisos a las 18:00 del 02-12. (02-12)
