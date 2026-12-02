@@ -54,3 +54,4 @@
 - create_comment y create_story denegados por permisos a las 18:00 del 02-12. (02-12)
 - PRUÉBALO AHORA que exige preparación antes del efecto (PV38, «empuja la pared 30 s», 18:00 del 02-12): 49,6 % de skip y 9,5 s a las 2 h, frente al 38,6 % de PV34 (punto ciego, efecto inmediato en pantalla). En la sección F el reto debe dar el resultado en segundos y abrir con un hecho chocante sobre el espectador («Tienes un agujero en cada ojo»), no con una instrucción. (02-12)
 - create_comment funcionó a las 20:00 del 02-12 (PV39); create_story sigue denegado. (02-12)
+- 02-12: PV39 (serie Weathers P2, 20:00) logró 22,5 % de skip, el mejor del día, y aun así 172 vistas a las 2 h; el día entero ≈ 550 vistas en 3 Reels. Con el motor v2 la caída de distribución afecta a todos los formatos, no solo a los de mal gancho: la prueba del 03-12 (HOOK) es la que decide. (02-12)
