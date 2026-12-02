@@ -682,7 +682,7 @@ def video12():
         Element(SG, 860, 1880, t4 + 0.1, scale=1.0),
         Element(fit_text("JEFE DEL ESPIONAJE FRANCÉS", INK, 960, 84, 0), 540, 870, T("un jefe")),
         Element(fit_text("JACQUES ABTEY", RED, 700, 96, 0), 540, 990, T("yak abté")),
-        Element(label("¡SÍ!", 160, (40, 140, 70)), 860, 1080, T("dice que sí")),
+        Element(label("¡SÍ!", 150, (40, 140, 70)), 870, 1140, T("dice que sí")),
     ]))
     sfx += [("pop", T("mil novecientos")), ("pop", T("un jefe")), ("pop", T("yak abté")), ("ding", T("dice que sí"))]
     # 6 · fiestas en embajadas
