@@ -42,3 +42,5 @@
 - Palmar largo, el tendón de repuesto (PRUÉBALO AHORA, PV42)
 - Beck Weathers, Everest 1996 – Parte 3/3 (PV43: helicóptero del teniente coronel Madan K. C., Makalu Gau primero, brazo, dedos y nariz nueva crecida en la frente). Serie cerrada.
 - Joséphine Baker, la estrella que espiaba a los nazis (PV44 · Espías que engañaron a Hitler: Jacques Abtey, tinta invisible en partituras, Panteón 2021)
+- Lemmings y el documental de Disney de 1958 (¿PASÓ DE VERDAD?, PV45: Alberta, plataforma giratoria, los empujaron, era un río; CBC 1982)
+- Rejilla centelleante, «cuenta los puntos negros» (PRUÉBALO AHORA, PV46: Lingelbach 1994)
