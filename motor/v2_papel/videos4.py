@@ -676,8 +676,8 @@ def video16():
     # 11 · 500 km en bici
     t11 = T("pero hay")
     S.append(Scene(t10, t11, green, [
-        Element(bicycle(520), 0, 0, t10, pop=False, path=lambda lt: (-60 + lt * 150, 1880 - abs(math.sin(lt * 8)) * 6)),
-        Element(NA, 0, 0, t10, pop=False, path=lambda lt: (-30 + lt * 150, 1720), scale=0.75),
+        Element(bicycle(520), 0, 0, t10, pop=False, path=lambda lt: (170 + lt * 105, 1880 - abs(math.sin(lt * 8)) * 6)),
+        Element(NA, 0, 0, t10, pop=False, path=lambda lt: (200 + lt * 105, 1720), scale=0.75),
         Element(radio_set(), 820, 1380, T("por radio"), scale=0.75),
         Element(fit_text("SEGÚN CONTÓ ELLA…", WHITE, 900, 84), 540, 870, t10 + 0.05),
         Element(fit_text("500 KM EN 3 DÍAS", YELLOW, 960, 130), 540, 1010, T("quinientos")),

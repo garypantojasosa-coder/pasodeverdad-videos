@@ -44,3 +44,4 @@
 - Joséphine Baker, la estrella que espiaba a los nazis (PV44 · Espías que engañaron a Hitler: Jacques Abtey, tinta invisible en partituras, Panteón 2021)
 - Lemmings y el documental de Disney de 1958 (¿PASÓ DE VERDAD?, PV45: Alberta, plataforma giratoria, los empujaron, era un río; CBC 1982)
 - Rejilla centelleante, «cuenta los puntos negros» (PRUÉBALO AHORA, PV46: Lingelbach 1994)
+- Ernest Shackleton y el Endurance – Parte 1/3 (PV47: atrapado en el mar de Weddell en 1915, abandonan el barco el 27-10, se hunde el 21-11, acampan sobre el hielo; faltan parte 2 = botes hasta la isla Elefante y parte 3 = el James Caird y el rescate)
