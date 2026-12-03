@@ -60,6 +60,10 @@
 - Si PV42 (PRUÉBALO AHORA, 18:00 del 03-12) no llega a 300 vistas a las 12 h, la sección F pasa a las 20:00 y las 18:00 (la mejor franja en 14 días: 1.371 vistas medias, 11 compartidos) vuelven a ser para una historia de la sección A con protagonista en peligro. (03-12)
 - Espías que engañaron a Hitler: el gancho tiene que mostrar al protagonista arriesgando la vida (Hall, Garbo, Popov). Los engaños sin riesgo personal (PV40, el doble de Montgomery) bajan el visionado a 16 s frente a 25–33 s. Es provisional y se confirma el 04-12. (03-12)
 
+- 02-12 completo (12–24 h): la cuenta sube por primera vez desde el v2 (1.764 vistas, +32 %; 65 cuentas que interactúan, +67 %), pero los 4 Reels suman solo 950 y 0 compartidos. Lo mejor: serie con giro completo (Weathers P2 377, ×2,7 la P1). Confirmado a las 12 h: espías sin riesgo personal (PV40, 134 vistas a las 22:00) se hunden aunque la franja sea fuerte. (03-12)
+- Con 14 días, 22:00 iguala a 18:00 en vistas (1.170 frente a 1.168) y tiene el mejor visionado (28,1 s); las 18:00 siguen liderando en compartidos (11). (03-12)
+- PV41 (Einstein, 10:00 del 03-12) cuenta como el bulo (E) de esta semana. (03-12)
+
 ## 03-12-2026 · CAMBIO DE ESTRATEGIA (decidido con el usuario)
 - Desde el 01-12 la media cayó a ~540 vistas por Reel (antes ~1.200). La sección F «Pruébalo ahora» (~400 vistas, skip 43 %) y la E «¿Pasó de verdad?» bulos (~200) rinden mucho peor que las historias reales (A: ~1.100 vistas, mejor visionado).
 - REGLA: los 4 videos diarios vuelven a ser historias reales que parecen mentira (espías/engaños de guerra, supervivencia, casos increíbles). F queda retirada; E solo como prueba puntual (máx. 1 por semana) si un bulo es muy viral.
