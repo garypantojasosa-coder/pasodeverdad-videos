@@ -1,0 +1,243 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+svg{display:block}
+</style></head><body><div id="root"></div><script>
+const W=1080,H=1920,OUT='#1a1424';
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const eo=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function rnd(i){const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)}
+const DEFS=`<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+<filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="blur2"><feGaussianBlur stdDeviation="2.5"/></filter>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="SEED"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .45  0 0 0 0 .4  0 0 0 .09 0"/></filter>
+<radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#05020a" stop-opacity=".75"/></radialGradient>
+<linearGradient id="nightsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f2e"/><stop offset=".55" stop-color="#2a2160"/><stop offset="1" stop-color="#6b3f7a"/></linearGradient>
+<linearGradient id="nightsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2a5e"/><stop offset="1" stop-color="#070b22"/></linearGradient>
+<radialGradient id="moonG"><stop offset="0" stop-color="#fffbe6"/><stop offset=".7" stop-color="#f3e6b0"/><stop offset="1" stop-color="#d8c27e"/></radialGradient>
+<linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2a6b"/><stop offset=".35" stop-color="#c2507a"/><stop offset=".62" stop-color="#ff9a5a"/><stop offset=".75" stop-color="#ffd68a"/></linearGradient>
+<linearGradient id="dawnsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e07a6a"/><stop offset="1" stop-color="#4a3f8a"/></linearGradient>
+<linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c48a"/><stop offset="1" stop-color="#c98d5a"/></linearGradient>
+<radialGradient id="lamp" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#ffe7a3" stop-opacity=".85"/><stop offset=".6" stop-color="#ffb35a" stop-opacity=".25"/><stop offset="1" stop-color="#ff9a40" stop-opacity="0"/></radialGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2238"/><stop offset="1" stop-color="#1a1424"/></linearGradient>
+<linearGradient id="mapsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f4d7a"/><stop offset="1" stop-color="#123456"/></linearGradient>
+<pattern id="paper" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#f0e2c0"/><circle cx="2" cy="3" r=".7" fill="#d9c79f"/></pattern>
+</defs>`;
+
+/* ---------- characters ---------- */
+function fisherman(x,y,s,t,shock){ // shock 0..1
+  const arm=-20-shock*110, jump=-Math.abs(Math.sin(t*14))*18*shock, eye=8+shock*14, mouthH=6+shock*46;
+  const sh=Math.sin(t*40)*3*shock;
+  return `<g transform="translate(${x+sh},${y+jump}) scale(${s})">
+  <ellipse cx="0" cy="250" rx="110" ry="18" fill="#000" opacity=".25"/>
+  <path d="M-55 120 L-70 245 L-25 245 L-10 150 L10 150 L25 245 L70 245 L55 120Z" fill="#3a4f7a" stroke="${OUT}" stroke-width="8" stroke-linejoin="round"/>
+  <g transform="rotate(${arm} -62 0)"><path d="M-62 0 L-150 20 L-160 0 L-70 -30Z" fill="#e9eef7" stroke="${OUT}" stroke-width="8" stroke-linejoin="round"/><circle cx="-160" cy="10" r="20" fill="#e8a27a" stroke="${OUT}" stroke-width="7"/></g>
+  <g transform="rotate(${-arm} 62 0)"><path d="M62 0 L150 20 L160 0 L70 -30Z" fill="#e9eef7" stroke="${OUT}" stroke-width="8" stroke-linejoin="round"/><circle cx="160" cy="10" r="20" fill="#e8a27a" stroke="${OUT}" stroke-width="7"/></g>
+  <path d="M-70 -40 Q0 -60 70 -40 L60 130 L-60 130Z" fill="#e9eef7" stroke="${OUT}" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M-70 -40 Q0 -60 70 -40 L64 30 Q0 45 -64 30Z" fill="#4a8bc2" opacity=".55"/>
+  <path d="M-60 -10 L60 -10 M-62 25 L62 25 M-60 60 L60 60" stroke="#4a8bc2" stroke-width="10"/>
+  <circle cx="0" cy="-130" r="88" fill="#e8a27a" stroke="${OUT}" stroke-width="8"/>
+  <path d="M-80 -150 Q0 -260 85 -150 Q95 -135 70 -140 Q0 -170 -72 -138 Q-95 -132 -80 -150Z" fill="#2b2f4a" stroke="${OUT}" stroke-width="7"/>
+  <ellipse cx="-30" cy="-140" rx="${eye*1.6}" ry="${eye*2}" fill="#fff" stroke="${OUT}" stroke-width="6"/>
+  <ellipse cx="30" cy="-140" rx="${eye*1.6}" ry="${eye*2}" fill="#fff" stroke="${OUT}" stroke-width="6"/>
+  <circle cx="-30" cy="-138" r="${5+ (1-shock)*3}" fill="${OUT}"/><circle cx="30" cy="-138" r="${5+(1-shock)*3}" fill="${OUT}"/>
+  <path d="M-55 -${185+shock*20} Q-30 -${200+shock*25} -8 -${185+shock*20} M8 -${185+shock*20} Q30 -${200+shock*25} 55 -${185+shock*20}" stroke="${OUT}" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M-48 -95 Q-25 -112 0 -100 Q25 -112 48 -95 Q25 -88 0 -92 Q-25 -88 -48 -95Z" fill="#3b2a26" stroke="${OUT}" stroke-width="5"/>
+  <ellipse cx="0" cy="${-62+mouthH/3}" rx="${16+shock*10}" ry="${mouthH/2}" fill="#5a1a2a" stroke="${OUT}" stroke-width="6"/>
+  <circle cx="-62" cy="-108" r="12" fill="#ff7a7a" opacity=".5"/><circle cx="62" cy="-108" r="12" fill="#ff7a7a" opacity=".5"/>
+  </g>`;
+}
+function officer(x,y,s,t,shock){
+  const eye=10+shock*16, sw=shock>0.4?1:0;
+  const dropY=((t*1.6)%1)*90;
+  const brow=shock*26, mouth=shock;
+  return `<g transform="translate(${x},${y}) scale(${s})">
+  <path d="M-230 380 Q-220 120 -110 80 L110 80 Q220 120 230 380Z" fill="#5b6a6a" stroke="${OUT}" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M-60 80 L0 220 L60 80" fill="#3f4a4a" stroke="${OUT}" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M-30 80 L0 150 L30 80Z" fill="#e8ecef" stroke="${OUT}" stroke-width="6"/>
+  <circle cx="-150" cy="140" r="9" fill="#d9b44a" stroke="${OUT}" stroke-width="4"/><circle cx="150" cy="140" r="9" fill="#d9b44a" stroke="${OUT}" stroke-width="4"/>
+  <rect x="-48" y="20" width="96" height="70" fill="#f1c7a5" stroke="${OUT}" stroke-width="8"/>
+  <path d="M-110 -120 Q-115 60 0 80 Q115 60 110 -120 Q100 -190 0 -195 Q-100 -190 -110 -120Z" fill="#f4caa8" stroke="${OUT}" stroke-width="9"/>
+  <path d="M-110 -40 Q-150 -40 -135 0 Q-125 20 -108 10" fill="#f4caa8" stroke="${OUT}" stroke-width="7"/>
+  <path d="M110 -40 Q150 -40 135 0 Q125 20 108 10" fill="#f4caa8" stroke="${OUT}" stroke-width="7"/>
+  <path d="M-150 -150 Q0 -260 150 -150 Q160 -125 120 -128 L-120 -128 Q-160 -125 -150 -150Z" fill="#56635f" stroke="${OUT}" stroke-width="9"/>
+  <path d="M-125 -128 L125 -128 L118 -100 L-118 -100Z" fill="#2c2f33" stroke="${OUT}" stroke-width="8"/>
+  <path d="M-120 -100 Q0 -60 120 -100 L100 -95 Q0 -70 -100 -95Z" fill="#111" opacity=".85"/>
+  <ellipse cx="-45" cy="-40" rx="${eye*1.3}" ry="${eye*1.6}" fill="#fff" stroke="${OUT}" stroke-width="6"/>
+  <ellipse cx="45" cy="-40" rx="${eye*1.3}" ry="${eye*1.6}" fill="#fff" stroke="${OUT}" stroke-width="6"/>
+  <circle cx="-45" cy="${-34+shock*4}" r="${7-shock*2}" fill="${OUT}"/><circle cx="45" cy="${-34+shock*4}" r="${7-shock*2}" fill="${OUT}"/>
+  <circle cx="45" cy="-40" r="${eye*1.6+10}" fill="none" stroke="#d9b44a" stroke-width="6"/>
+  <path d="M${45+eye*1.6+8} -30 Q 90 40 70 120" stroke="#d9b44a" stroke-width="3" fill="none"/>
+  <path d="M-80 ${-78-brow} L-15 ${-70-brow*.6}" stroke="${OUT}" stroke-width="11" stroke-linecap="round"/>
+  <path d="M80 ${-78-brow} L15 ${-70-brow*.6}" stroke="${OUT}" stroke-width="11" stroke-linecap="round"/>
+  <path d="M-10 -30 Q-22 20 -5 25 Q10 28 14 18" fill="#e8b08c" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M-45 45 Q0 ${30-mouth*0} 45 45" stroke="#3a2a22" stroke-width="16" fill="none" stroke-linecap="round"/>
+  ${mouth>0.3?`<ellipse cx="0" cy="62" rx="${14+mouth*12}" ry="${8+mouth*22}" fill="#5a1a2a" stroke="${OUT}" stroke-width="6"/>`:`<path d="M-30 65 Q0 60 30 65" stroke="${OUT}" stroke-width="7" fill="none" stroke-linecap="round"/>`}
+  ${sw?`<path d="M120 ${-120+dropY} q14 26 0 34 q-14 -8 0 -34Z" fill="#9fd8ff" stroke="${OUT}" stroke-width="5"/><path d="M-130 ${-90+((t*1.6+.5)%1)*90} q12 22 0 30 q-12 -8 0 -30Z" fill="#9fd8ff" stroke="${OUT}" stroke-width="5"/>`:''}
+  </g>`;
+}
+
+/* ---------- scenes ---------- */
+function waves(y0,amp,freq,speed,t,fill,op,phase=0){
+  let d=`M0 ${H} L0 ${y0}`;
+  for(let x=0;x<=W+20;x+=20){d+=` L${x} ${y0+Math.sin(x*freq+t*speed+phase)*amp+Math.sin(x*freq*2.3-t*speed*.7)*amp*.4}`}
+  return `<path d="${d} L${W} ${H}Z" fill="${fill}" opacity="${op}"/>`;
+}
+function scene1(t,lt){ // night sea + submarine (0-3.6)
+  const z=1+lt*0.035; const rise=eo((lt-0.4)/1.4);
+  let s=`<rect width="${W}" height="${H}" fill="url(#nightsky)"/>`;
+  for(let i=0;i<90;i++){const x=rnd(i)*W,y=rnd(i+99)*800,r=1+rnd(i+7)*3.2,tw=.4+.6*Math.abs(Math.sin(t*2+i));s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" opacity="${tw}"/>`}
+  s+=`<circle cx="760" cy="420" r="210" fill="#fff3c4" opacity=".35" filter="url(#glow)"/><circle cx="760" cy="420" r="120" fill="url(#moonG)" stroke="${OUT}" stroke-width="8"/><circle cx="720" cy="390" r="22" fill="#d8c27e" opacity=".6"/><circle cx="800" cy="460" r="14" fill="#d8c27e" opacity=".6"/>`;
+  s+=`<path d="M0 980 Q200 930 380 970 Q560 1010 760 960 Q930 925 1080 965 L1080 1010 L0 1010Z" fill="#1a1a44" opacity=".9"/>`;
+  s+=`<rect y="1000" width="${W}" height="${H-1000}" fill="url(#nightsea)"/>`;
+  s+=`<path d="M690 1010 L830 1010 L900 1900 L620 1900Z" fill="#fff3c4" opacity=".14" filter="url(#soft)"/>`;
+  for(let i=0;i<14;i++){const y=1040+i*55,x=760+Math.sin(t*3+i)*30;s+=`<rect x="${x-70+i*6}" y="${y}" width="${140-i*4}" height="6" rx="3" fill="#fff6d0" opacity="${.5-i*.03}"/>`}
+  s+=waves(1080,10,.012,2,t,'#16225a',.9);
+  // submarine
+  const sy=1330-rise*190, sx=470+lt*25;
+  s+=`<g transform="translate(${sx},${sy}) rotate(${Math.sin(t*1.5)*1.5})">
+  <path d="M-380 0 Q-360 -70 -200 -80 L300 -80 Q420 -60 430 0 Q420 60 300 70 L-200 70 Q-360 60 -380 0Z" fill="#3b4250" stroke="${OUT}" stroke-width="10"/>
+  <path d="M-360 -10 Q-200 -70 300 -68 Q400 -55 420 -10" stroke="#6b7488" stroke-width="10" fill="none" opacity=".8"/>
+  <path d="M-60 -80 L-40 -210 L120 -210 L150 -80Z" fill="#454d5e" stroke="${OUT}" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="20" y="-300" width="12" height="95" fill="#454d5e" stroke="${OUT}" stroke-width="6"/>
+  <circle cx="0" cy="-150" r="14" fill="#ffd98a" stroke="${OUT}" stroke-width="5"/><circle cx="0" cy="-150" r="40" fill="#ffd98a" opacity=".35" filter="url(#soft)"/>
+  <text x="-250" y="10" font-family="Anton" font-size="46" fill="#8892a8">P219</text></g>`;
+  // splash
+  for(let i=0;i<26;i++){const a=rnd(i)*Math.PI,p=cl((lt-0.5)*1.2-rnd(i+3)*.3),r=p*220*(.5+rnd(i+5));if(p>0&&p<1)s+=`<circle cx="${sx+Math.cos(a)*r*1.6-50}" cy="${sy-60-Math.sin(a)*r+p*p*200}" r="${(1-p)*12+3}" fill="#cfe3ff" opacity="${1-p}"/>`}
+  s+=waves(1260,16,.009,2.6,t,'#0d1645',.95,1);
+  s+=waves(1420,22,.007,3.2,t,'#09103a',1,2);
+  // the body bundle being slid out
+  const out=eo((lt-1.9)/1.2);
+  if(lt>1.9){s+=`<g transform="translate(${sx-330-out*120},${sy-20+out*140}) rotate(${-15+out*40})"><rect x="-70" y="-28" width="140" height="56" rx="20" fill="#5a5f4a" stroke="${OUT}" stroke-width="7"/><path d="M-70 0 L70 0" stroke="#3a3d2e" stroke-width="6"/></g>`}
+  return `<g transform="translate(${W/2},${H/2}) scale(${z}) translate(${-W/2},${-H/2})">${s}</g>`;
+}
+function scene2(t,lt){ // dawn beach, body, fisherman (3.6-7.4)
+  const pan=ease(lt/3.8);
+  let s=`<rect width="${W}" height="${H}" fill="url(#dawn)"/>`;
+  s+=`<circle cx="540" cy="1000" r="260" fill="#ffd68a" opacity=".55" filter="url(#glow)"/><circle cx="540" cy="1010" r="130" fill="#fff0b8"/>`;
+  for(let i=0;i<5;i++){const x=((i*260+t*20)%1400)-160,y=420+i*70;s+=`<path d="M${x} ${y} q40 -40 90 -10 q40 -40 90 10 q30 30 -10 30 h-160 q-40 -5 -10 -30Z" fill="#ffb3a0" opacity=".55"/>`}
+  s+=`<path d="M0 1010 L1080 1010 L1080 1380 L0 1380Z" fill="url(#dawnsea)"/>`;
+  for(let i=0;i<10;i++){s+=`<rect x="${450-i*20+Math.sin(t*3+i)*20}" y="${1030+i*30}" width="${180+i*40}" height="7" rx="3" fill="#fff0b8" opacity="${.7-i*.06}"/>`}
+  s+=`<g transform="translate(${-pan*120},0)">`;
+  s+=`<path d="M-100 1300 Q300 1250 700 1300 Q1000 1330 1300 1290 L1300 1920 L-100 1920Z" fill="url(#sand)" stroke="${OUT}" stroke-width="8"/>`;
+  const fx=Math.sin(t*2.2)*30;
+  s+=`<path d="M-100 1300 Q300 ${1260+fx} 700 ${1300+fx*.5} Q1000 1330 1300 1290 L1300 1340 Q900 ${1370+fx} 500 ${1350+fx} Q200 1345 -100 1350Z" fill="#fff" opacity=".75"/>`;
+  // town silhouette
+  s+=`<path d="M780 1010 L780 960 L820 960 L820 930 L850 930 L850 970 L900 970 L900 900 L915 870 L930 900 L930 1010Z" fill="#7a3f6a" opacity=".8"/>`;
+  // body lying (uniform, face hidden by cap)
+  s+=`<g transform="translate(560,1560)">
+  <ellipse cx="0" cy="70" rx="300" ry="30" fill="#000" opacity=".2"/>
+  <path d="M-260 20 Q-250 -30 -150 -35 L180 -40 Q250 -35 260 10 Q250 55 180 55 L-150 60 Q-250 60 -260 20Z" fill="#5d6b45" stroke="${OUT}" stroke-width="9"/>
+  <path d="M-100 -35 L-100 58 M60 -40 L60 55" stroke="#45502f" stroke-width="7"/>
+  <circle cx="-30" cy="0" r="7" fill="#d9b44a"/><circle cx="-30" cy="28" r="7" fill="#d9b44a"/>
+  <path d="M260 -10 L340 -20 L350 40 L265 40Z" fill="#2c2f33" stroke="${OUT}" stroke-width="8"/>
+  <ellipse cx="-300" cy="10" rx="70" ry="58" fill="#3a3f2a" stroke="${OUT}" stroke-width="8"/>
+  <path d="M-360 -30 Q-300 -80 -240 -30" fill="#3a3f2a" stroke="${OUT}" stroke-width="8"/>
+  <path d="M120 50 Q140 110 180 120" stroke="#888" stroke-width="7" fill="none" stroke-dasharray="10 6"/>
+  </g>`;
+  // briefcase glowing
+  const g=.5+.5*Math.sin(t*6);
+  s+=`<g transform="translate(760,1700) rotate(-8)"><rect x="-120" y="-80" width="240" height="160" rx="16" fill="#ffe08a" opacity="${.25+g*.3}" filter="url(#glow)"/><rect x="-100" y="-62" width="200" height="130" rx="14" fill="#6b3b22" stroke="${OUT}" stroke-width="9"/><rect x="-35" y="-88" width="70" height="30" rx="10" fill="none" stroke="${OUT}" stroke-width="9"/><rect x="-100" y="-10" width="200" height="14" fill="#4e2a17"/><rect x="-14" y="-16" width="28" height="26" rx="4" fill="#d9b44a" stroke="${OUT}" stroke-width="5"/><text x="0" y="52" text-anchor="middle" font-family="Anton" font-size="30" fill="#ffd98a">TOP SECRET</text></g>`;
+  const runIn=eo((lt-0.3)/1.4), shock=eo((lt-1.5)/0.5);
+  s+=fisherman(1150-runIn*330,1190,1.05,t,shock);
+  if(shock>0){s+=`<g transform="translate(${880},${820}) scale(${back(shock)})"><path d="M0 -70 L18 -18 L72 -18 L28 14 L44 66 L0 34 L-44 66 L-28 14 L-72 -18 L-18 -18Z" fill="#fff36b" stroke="${OUT}" stroke-width="8"/><text x="0" y="22" text-anchor="middle" font-family="Anton" font-size="64" fill="${OUT}">!</text></g>`}
+  s+=`</g>`;
+  return s;
+}
+function scene3(t,lt){ // officer office (7.4-11.2)
+  const z=1+ease(lt/3.8)*.22;
+  let s=`<rect width="${W}" height="${H}" fill="url(#wall)"/>`;
+  for(let i=0;i<6;i++)s+=`<rect x="${i*190-20}" y="0" width="90" height="${H}" fill="#fff" opacity=".025"/>`;
+  s+=`<g transform="translate(150,330)"><rect width="300" height="380" fill="#3a2f2a" stroke="${OUT}" stroke-width="10"/><rect x="20" y="20" width="260" height="340" fill="#d8c59a"/><path d="M40 300 L120 120 L170 220 L210 170 L260 300Z" fill="#8a7a5a"/></g>`;
+  s+=`<path d="M780 0 L780 300" stroke="${OUT}" stroke-width="8"/><path d="M700 300 L860 300 L900 400 L660 400Z" fill="#2e5a3a" stroke="${OUT}" stroke-width="9"/>`;
+  s+=`<path d="M660 400 L900 400 L1400 1920 L200 1920Z" fill="url(#lamp)" opacity="${.85+.1*Math.sin(t*17)}"/>`;
+  s+=officer(540,1060,1.35,t,eo((lt-1.2)/0.6));
+  // desk
+  s+=`<path d="M-50 1500 L1130 1500 L1130 1920 L-50 1920Z" fill="#5a3a26" stroke="${OUT}" stroke-width="10"/><rect x="-50" y="1500" width="1180" height="26" fill="#7a5034"/>`;
+  // hands holding document
+  const up=eo(lt/0.8), shake=lt>1.2?Math.sin(t*50)*4:0;
+  s+=`<g transform="translate(${540+shake},${1680-up*130}) rotate(${-3+shake*.3})">
+  <rect x="-260" y="-200" width="520" height="360" fill="url(#paper)" stroke="${OUT}" stroke-width="9"/>
+  <text x="0" y="-120" text-anchor="middle" font-family="Anton" font-size="54" fill="#b0272a">ALTO SECRETO</text>
+  <rect x="-200" y="-90" width="400" height="10" fill="#8a7a62"/><rect x="-200" y="-60" width="330" height="10" fill="#8a7a62"/>
+  <text x="0" y="30" text-anchor="middle" font-family="Anton" font-size="80" fill="${OUT}">INVASIÓN:</text>
+  <text x="0" y="118" text-anchor="middle" font-family="Anton" font-size="80" fill="#b0272a">GRECIA</text>
+  <circle cx="-250" cy="40" r="44" fill="#f4caa8" stroke="${OUT}" stroke-width="8"/><circle cx="250" cy="40" r="44" fill="#f4caa8" stroke="${OUT}" stroke-width="8"/></g>`;
+  return `<g transform="translate(${W/2},860) scale(${z}) translate(${-W/2},-860)">${s}</g>`;
+}
+const P=(lon,lat)=>[(lon-6.5)*54,(46.8-lat)*54];
+const poly=pts=>'M'+pts.map(p=>P(p[0],p[1]).join(' ')).join(' L')+'Z';
+const EUROPE=[[-5,52],[-5,43],[3,43.2],[6,43.1],[7.5,43.8],[8.8,44.4],[10.2,43.9],[12.3,41.7],[14,40.8],[15.6,40],[15.7,38.2],[16.6,38.4],[17.1,39.4],[16.5,40.1],[17,40.5],[18.5,40.1],[17,41],[16,41.9],[14,42.6],[12.4,44.2],[12.3,45.3],[13.7,45.7],[15.2,44.3],[17.4,43],[19.4,41.8],[20.2,39.3],[21.1,38.4],[21.3,37.7],[21.7,36.8],[22.5,36.5],[23,37.4],[24,38.2],[22.6,38.9],[24,39.5],[23,40.4],[26,40.8],[26.3,41],[28,41],[33,41.2],[33,52]];
+const AFR=[[-5,35.8],[5,36.9],[10.3,37.3],[11.1,36.8],[10.4,35.8],[11.1,35.2],[10.1,34.3],[11.5,33.1],[15.2,32.3],[20,30.5],[20,32.6],[23,32.6],[25,31.6],[33,31.3],[33,25],[-5,25]];
+const SIC=[[12.4,38.1],[15.6,38.3],[15.1,36.7],[12.6,37.6]],SAR=[[8.4,41.1],[9.8,40.9],[9.6,39.1],[8.4,39],[8.2,40.6]],COR=[[8.6,43],[9.5,42.9],[9.4,41.4],[8.7,41.6]],CRE=[[23.5,35.6],[26.3,35.2],[24,35.1]];
+function arrow(a,b,p,col,w){ // curved arrow growing with p
+  const [x1,y1]=a,[x2,y2]=b,mx=(x1+x2)/2+(y2-y1)*.25,my=(y1+y2)/2-(x2-x1)*.25;
+  const pt=u=>[(1-u)*(1-u)*x1+2*(1-u)*u*mx+u*u*x2,(1-u)*(1-u)*y1+2*(1-u)*u*my+u*u*y2];
+  const n=30,pts=[];for(let i=0;i<=n*p;i++)pts.push(pt(i/n));if(pts.length<2)return'';
+  const e=pts[pts.length-1],q=pts[pts.length-2],ang=Math.atan2(e[1]-q[1],e[0]-q[0])*180/Math.PI;
+  const d='M'+pts.map(v=>v.join(' ')).join(' L');
+  return `<path d="${d}" stroke="${OUT}" stroke-width="${w+14}" fill="none" stroke-linecap="round"/><path d="${d}" stroke="${col}" stroke-width="${w}" fill="none" stroke-linecap="round"/>
+  <g transform="translate(${e[0]},${e[1]}) rotate(${ang})"><path d="M-10 -${w*1.6} L${w*2.2} 0 L-10 ${w*1.6}Z" fill="${col}" stroke="${OUT}" stroke-width="8" stroke-linejoin="round"/></g>`;
+}
+function scene4(t,lt){ // map (11.2-15)
+  let s=`<rect width="${W}" height="${H}" fill="#0e1a2e"/>`;
+  const m=`<g transform="translate(0,520)"><clipPath id="mc"><rect x="30" y="0" width="1020" height="740" rx="26"/></clipPath><g clip-path="url(#mc)"><rect x="0" y="0" width="1080" height="760" fill="url(#mapsea)"/>
+  ${[0,1,2,3,4,5,6].map(i=>`<path d="M0 ${i*110} H1080" stroke="#fff" opacity=".06" stroke-width="3"/>`).join('')}
+  <path d="${poly(EUROPE)}" fill="#d9c79a" stroke="${OUT}" stroke-width="7" stroke-linejoin="round"/>
+  <path d="${poly(AFR)}" fill="#d4b47a" stroke="${OUT}" stroke-width="7" stroke-linejoin="round"/>
+  ${[SAR,COR,CRE].map(p=>`<path d="${poly(p)}" fill="#d9c79a" stroke="${OUT}" stroke-width="6"/>`).join('')}
+  <path d="${poly(SIC)}" fill="${lt>2.3?'#7fd6ff':'#d9c79a'}" stroke="${OUT}" stroke-width="7"/>
+  ${(()=>{const [gx,gy]=P(22.5,39.6);return `<g transform="translate(${gx+70},${gy-70})"><rect x="-90" y="-44" width="180" height="62" rx="12" fill="#fff" stroke="${OUT}" stroke-width="6"/><text x="0" y="6" text-anchor="middle" font-family="Anton" font-size="44" fill="${OUT}">GRECIA</text></g>`})()}
+  ${(()=>{const [sx,sy]=P(13.4,37.2);return `<g transform="translate(${sx+20},${sy+95})"><rect x="-90" y="-44" width="180" height="62" rx="12" fill="${lt>2.3?'#7fd6ff':'#fff'}" stroke="${OUT}" stroke-width="6"/><text x="0" y="6" text-anchor="middle" font-family="Anton" font-size="44" fill="${OUT}">SICILIA</text></g>`})()}
+  ${arrow(P(13.5,46.6),P(21.6,39.6),ease((lt-0.2)/1.1),'#e2393b',26)}
+  ${arrow(P(17.5,46.6),P(22.4,37.9),ease((lt-0.5)/1.1),'#e2393b',22)}
+  ${arrow(P(9.6,35.0),P(13.6,37.3),eo((lt-1.9)/0.6),'#3aa0ff',34)}
+  ${lt>2.4?`<circle cx="${P(14,37.4)[0]}" cy="${P(14,37.4)[1]}" r="${30+eo((lt-2.4)/.5)*140}" fill="none" stroke="#fff" stroke-width="${12*(1-cl((lt-2.4)/.5))}" opacity="${1-cl((lt-2.4)/.6)}"/>`:''}
+  </g><rect x="30" y="0" width="1020" height="740" rx="26" fill="none" stroke="${OUT}" stroke-width="12"/></g>`;
+  const z=1+ease(lt/3.8)*.12;
+  s+=`<g transform="translate(540,900) scale(${z}) translate(-540,-900)">${m}</g>`;
+  // title punch
+  const tp=back((lt-2.5)/0.45);
+  if(lt>2.5){s+=`<g transform="translate(540,1520) scale(${tp}) rotate(-3)"><rect x="-470" y="-150" width="940" height="290" rx="22" fill="#ffd23f" stroke="${OUT}" stroke-width="12"/>
+  <text x="0" y="-30" text-anchor="middle" font-family="Anton" font-size="112" fill="${OUT}">UN MUERTO</text>
+  <text x="0" y="100" text-anchor="middle" font-family="Anton" font-size="112" fill="#c4202a">ENGAÑÓ A HITLER</text></g>`}
+  return s;
+}
+/* ---------- captions ---------- */
+const CAPS=[
+ [0.0,3.6,['1943.','Un submarino británico','suelta un CADÁVER','en el mar…'],[2]],
+ [3.6,7.4,['…con un maletín','lleno de planes','secretos FALSOS.'],[2]],
+ [7.4,11.2,['Los espías de Hitler','se lo CREYERON','todo.'],[1]],
+ [11.2,12.6,['Hitler mandó','sus tropas a GRECIA…'],[1]],
+ [12.6,13.65,['…y los aliados','entraron por SICILIA.'],[1]],
+];
+function caption(t){
+  const c=CAPS.find(c=>t>=c[0]&&t<c[1]);if(!c)return'';
+  const lt=t-c[0];let s='';
+  let yy=250;
+  c[2].forEach((line,i)=>{const hl=c[3].includes(i);let fs=hl?84:64;fs=Math.min(fs,960/(line.length*0.7));yy+=fs*1.15;const y=yy;
+   const ap=back((lt-i*0.3)/0.3);if(lt<i*0.3)return;
+   s+=`<g transform="translate(540,${y}) scale(${ap})"><text text-anchor="middle" font-family="Archivo Black" font-size="${fs}" stroke="${OUT}" stroke-width="${hl?22:18}" stroke-linejoin="round" fill="${OUT}">${line}</text><text text-anchor="middle" font-family="Archivo Black" font-size="${fs}" fill="${hl?'#ffd23f':'#fff'}">${line}</text></g>`});
+  return s;
+}
+/* ---------- transitions: iris ---------- */
+const CUTS=[3.6,7.4,11.2];
+function render(t,seed){
+  let body;
+  if(t<3.6)body=scene1(t,t);else if(t<7.4)body=scene2(t,t-3.6);else if(t<11.2)body=scene3(t,t-7.4);else body=scene4(t,t-11.2);
+  let tr='';
+  for(const c of CUTS){const d=t-c;if(d>-0.18&&d<0.22){const r=d<0?(-d/0.18)*1300:(d/0.22)*1300;tr=`<mask id="iris"><rect width="${W}" height="${H}" fill="#fff"/><circle cx="540" cy="900" r="${Math.max(0,r)}" fill="#000"/></mask><rect width="${W}" height="${H}" fill="#120c1c" mask="url(#iris)"/>`}}
+  // shake on punches
+  const sk=(t>13.7&&t<14.0)?Math.sin(t*90)*10:0;
+  const prog=t/15;
+  const chip=`<g transform="translate(40,60)"><rect width="300" height="74" rx="37" fill="#ffd23f" stroke="${OUT}" stroke-width="6"/><text x="150" y="51" text-anchor="middle" font-family="Anton" font-size="40" fill="${OUT}">PASÓ DE VERDAD</text></g>`;
+  document.getElementById('root').innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${DEFS.replace('SEED',seed)}
+  <g transform="translate(${sk},${sk*.6})">${body}</g>
+  <rect width="${W}" height="${H}" fill="url(#vig)"/>
+  <rect width="${W}" height="${H}" filter="url(#grain)"/>
+  ${tr}${caption(t)}${chip}
+  <rect x="0" y="${H-14}" width="${W*prog}" height="14" fill="#ffd23f"/></svg>`;
+}
+</script></body></html>
