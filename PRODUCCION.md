@@ -127,3 +127,8 @@ Ejemplo completo: `motor/story_spencer.py`.
   titular completo de 2–3 líneas arriba (y≈380–700) desde el fotograma 0 hasta que acaba la primera frase; render.py oculta los subtítulos mientras tanto.
 - La primera escena: protagonista grande + el objeto que cuenta la historia (examen suspenso, helicóptero, partitura…), sin etiquetas en y<720.
 - Base actual: `videos3.py` (v9–v12) + `props3.py` + `covers3.py`. `render.py` importa `videos3`.
+
+## 3h. Tanda del 04-12 (motor v2, `videos4.py`)
+- `render.py` importa ahora `videos4` (que incluye v1–v16). Objetos nuevos en `props4.py` (lemming, acantilado, cámara de cine, rejilla centelleante nítida `scint_grid`, barco Endurance, témpanos, exploradores polares, Nancy Wake, paracaídas, bici, radio…); portadas en `covers4.py`.
+- Las palabras con tiempos de `creative_transcribe_audio` vienen como `{"words": [...]}`: guarda solo la lista en `audio/wN.json`.
+- Series: SUPERVIVENCIA = Shackleton (parte 1 = PV47; faltan parte 2: botes hasta la isla Elefante, y parte 3: el James Caird, Georgia del Sur y el rescate de los 22 el 30-08-1916). ESPÍAS QUE ENGAÑARON A HITLER: siguiente libre (ya usados Garbo, Mincemeat, Ejército fantasma, Popov, Chapman, Virginia Hall, Clifton James, Joséphine Baker, Nancy Wake).
