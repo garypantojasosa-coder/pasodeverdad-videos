@@ -63,6 +63,7 @@
 - 02-12 completo (12–24 h): la cuenta sube por primera vez desde el v2 (1.764 vistas, +32 %; 65 cuentas que interactúan, +67 %), pero los 4 Reels suman solo 950 y 0 compartidos. Lo mejor: serie con giro completo (Weathers P2 377, ×2,7 la P1). Confirmado a las 12 h: espías sin riesgo personal (PV40, 134 vistas a las 22:00) se hunden aunque la franja sea fuerte. (03-12)
 - Con 14 días, 22:00 iguala a 18:00 en vistas (1.170 frente a 1.168) y tiene el mejor visionado (28,1 s); las 18:00 siguen liderando en compartidos (11). (03-12)
 - PV41 (Einstein, 10:00 del 03-12) cuenta como el bulo (E) de esta semana. (03-12)
+- PV41 a las 8 h: 250 vistas, 29,2 % de skip, 28,9 s; el mejor de los 3 bulos a la misma edad (PV33 160, PV37 225), pero ~4 veces menos que una historia A. Los bulos retienen pero no se distribuyen. (03-12, 18:00)
 
 ## 03-12-2026 · CAMBIO DE ESTRATEGIA (decidido con el usuario)
 - Desde el 01-12 la media cayó a ~540 vistas por Reel (antes ~1.200). La sección F «Pruébalo ahora» (~400 vistas, skip 43 %) y la E «¿Pasó de verdad?» bulos (~200) rinden mucho peor que las historias reales (A: ~1.100 vistas, mejor visionado).
