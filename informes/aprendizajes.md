@@ -79,3 +79,6 @@
 - Las 20:00 llevan 3 días flojas (145 / 537 / 151): solo funcionó la parte con giro completo. La serie de supervivencia sigue ahí hasta cerrar Shackleton (06-12); después, valorar mover las series a las 10:00 o 22:00.
 - Desde el 05-12 los videos son estilo toon (motor/v3_toon, campo `estilo: toon`), de 64–69 s. Comparar con los de papel a la misma edad antes de sacar conclusiones (mínimo 24 h).
 - Apify sin saldo (0,31 $) el 04-12: la competencia se hace con WebSearch hasta que se recargue.
+- 03-12 completo (cuenta): 1.451 vistas (−18 %), 43 cuentas que interactúan (−34 %). La subida del 02-12 no se sostiene. Desde el 01-12 la sección A media ~379 vistas: el fallo ya no es la sección sino el tema/gancho de cada pieza (solo Hall 1.217 y Weathers P2 537 pasan de 500). (04-12, 10:00)
+- 20:00 = peor franja activa con 14 días (278 vistas medias, 0 compartidos), pero solo ha tenido series. Shackleton P1 (04-12) es la prueba decisiva: <300 vistas a las 20 h → las series salen de las 20:00. (04-12, 10:00)
+- PV45 (lemmings, 10:00 del 04-12) es el último bulo (E) de la semana: si no supera a Einstein (341) a la misma edad, E queda congelada. (04-12, 10:00)
