@@ -83,3 +83,4 @@
 - 20:00 = peor franja activa con 14 días (278 vistas medias, 0 compartidos), pero solo ha tenido series. Shackleton P1 (04-12) es la prueba decisiva: <300 vistas a las 20 h → las series salen de las 20:00. (04-12, 10:00)
 - PV45 (lemmings, 10:00 del 04-12) es el último bulo (E) de la semana: si no supera a Einstein (341) a la misma edad, E queda congelada. (04-12, 10:00)
 - Bulos (E): PV45 lemmings logra el skip más bajo de la cuenta (17,9 %) y aun así 186 vistas a ~8 h. Retener no basta para que Instagram reparta un bulo: 4 de 4 se quedan en 160–380. (04-12, 18:00)
+- 04-12: el héroe sin peligro visible en el fotograma 0 (Doss, «fue a la guerra sin un arma», 18:00) arranca como los espías sin riesgo: 38 % de skip y 119 vistas a las 4 h, frente a Chapman (24 %, >1.000). La franja fuerte no salva un gancho sin amenaza inmediata. Provisional hasta 24 h. (04-12, 22:00)
