@@ -46,3 +46,7 @@
 - Rejilla centelleante, «cuenta los puntos negros» (PRUÉBALO AHORA, PV46: Lingelbach 1994)
 - Ernest Shackleton y el Endurance – Parte 1/3 (PV47: atrapado en el mar de Weddell en 1915, abandonan el barco el 27-10, se hunde el 21-11, acampan sobre el hielo; faltan parte 2 = botes hasta la isla Elefante y parte 3 = el James Caird y el rescate)
 - Nancy Wake, «la Ratita Blanca» (PV48 · Espías que engañaron a Hitler: recompensa de 5 millones de francos, Pirineos 1943, paracaídas abril 1944, bici de 500 km según su relato, su marido Henri Fiocca)
+- Anatoli Bugorski, la cabeza en el acelerador de partículas U-70 (PV49 · toon: Protvino 1978, destello «más brillante que mil soles», doctorado y vuelta al mismo acelerador)
+- Witold Pilecki, se dejó atrapar para entrar en Auschwitz (PV50 · toon · Espías que engañaron a Hitler: Tomasz Serafiński, prisionero 4859, informes, fuga por la panadería abril 1943; NO se contó su ejecución en 1948 → posible video aparte)
+- Ernest Shackleton y el Endurance – Parte 2/3 (PV51 · toon: campamentos sobre el hielo, Holness cae al agua en su saco, 3 botes, 6 días, isla Elefante a los 497 días; falta la parte 3 = James Caird, Georgia del Sur y rescate del 30-08-1916)
+- Krystyna Skarbek / Christine Granville (PV52 · toon · Espías que engañaron a Hitler: Digne agosto 1944, «sobrina de Montgomery», 3 horas con Max Waem, 2 millones de francos; Hungría 1941, se mordió la lengua para fingir tuberculosis)

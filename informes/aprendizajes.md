@@ -71,3 +71,11 @@
 - REGLA: los 4 videos diarios vuelven a ser historias reales que parecen mentira (espías/engaños de guerra, supervivencia, casos increíbles). F queda retirada; E solo como prueba puntual (máx. 1 por semana) si un bulo es muy viral.
 - Lo más fuerte del día va a las 18:00 y 22:00 (mejores franjas).
 - Cada día: comparar las vistas a la misma edad con los días anteriores, repetir lo que funcionó (tema, gancho, duración) y dejar de hacer lo que falló 2 días seguidos.
+
+## 04-12-2026
+- Espías SIN riesgo personal fallan 2 días seguidos en las 22:00 (PV40 doble de Montgomery 126, PV44 Joséphine Baker 118 a las 8 h): REGLA, se dejan de hacer. Todo gancho de espías muestra al protagonista jugándose la vida en el fotograma 0 (Chapman lanzado en paracaídas: 25,1 % de skip, el mejor arranque de la semana).
+- Las terceras partes que dependen de las anteriores se hunden (Weathers 3/3: 40,1 % de skip, 151 vistas). Cada parte de una serie se entiende sola: abre con el peligro presente y resume lo anterior en una frase; «Parte N» va en el chip y en el caption.
+- 03-12 vs 02-12 a la misma edad: +14 % (942 vs 825). La subida viene de recuperar las 18:00 con una historia A de espías con peligro (+123 %).
+- Las 20:00 llevan 3 días flojas (145 / 537 / 151): solo funcionó la parte con giro completo. La serie de supervivencia sigue ahí hasta cerrar Shackleton (06-12); después, valorar mover las series a las 10:00 o 22:00.
+- Desde el 05-12 los videos son estilo toon (motor/v3_toon, campo `estilo: toon`), de 64–69 s. Comparar con los de papel a la misma edad antes de sacar conclusiones (mínimo 24 h).
+- Apify sin saldo (0,31 $) el 04-12: la competencia se hace con WebSearch hasta que se recargue.

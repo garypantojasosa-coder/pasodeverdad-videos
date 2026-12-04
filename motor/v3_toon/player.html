@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#000;width:1080px;height:1920px;overflow:hidden}svg{display:block}
+</style></head><body><div id="root"></div><script>
+const q=new URLSearchParams(location.search);const D=q.get('d'),N=q.get('v');
+function load(src){return new Promise(r=>{const s=document.createElement('script');s.src=src;s.onload=r;document.body.appendChild(s)})}
+window.READY=false;
+(async()=>{await document.fonts.load('92px "Archivo Black"');await document.fonts.load('92px "Anton"');await load('lib.js');await load(D+'/data'+N+'.js');await load(D+'/v'+N+'.js');window.READY=true})();
+</script></body></html>

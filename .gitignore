@@ -7,3 +7,10 @@ motor/v2_papel/out/
 motor/v2_papel/audio/
 motor/v2_papel/__pycache__/
 motor/v2_papel/chk/
+motor/v3_toon/t*/frames*/
+motor/v3_toon/t*/voz/
+motor/v3_toon/t*/prev/
+motor/v3_toon/t*/*.jpg
+motor/v3_toon/out/
+motor/v3_toon/chk/
+motor/v3_toon/logs/
