@@ -75,5 +75,5 @@ const SCENES=[
    s+=OFF({x:950,y:1840,s:.85,flip:true,shock:.5,sweat:1,arms:[100,100],elbows:[60,60]});s+=sticker(540,820,'¡LA SOLTARON!',110,'#3ad66b',OUT,-4,(lt-.2)/.3);return s}},
  {at:TW('Envíaselo'),tr:'iris',cam:[[0,1,540,1000],[2.8,1.05,540,1000]],draw:(lt)=>{let s=sky('g_dawn')+rays(540,1100,'#fff',.15,16,T*.3);s+=phone(330,1160,.95,lt/.35);
    s+=person({x:800,y:1820,s:.85,skin:'#e8b28c',hair:'#2a2a2a',hs:'messy',coat:'#9b6bff',cs:'sweater',talk:true,smile:.8,arms:[130,20],elbows:[40,10]});s+=sticker(800,820,'PICO DE ORO',72,YEL,OUT,4,(lt-1.2)/.3);return s}},
- {at:TW('Tú',0),tr:'flash',cam:[[0,1,540,1000],[2.5,1.06,540,1000]],draw:(lt)=>{let s=sky('g_night')+`<circle cx="540" cy="1250" r="520" fill="url(#g_spot)"/>`+floor(1600);s+=KR({x:540,y:1840,s:1,smile:.8});s+=yesno(540,860,(lt-.7)/.3);return s}},
+ {at:TW('Tú',1),tr:'flash',cam:[[0,1,540,1000],[2.5,1.06,540,1000]],draw:(lt)=>{let s=sky('g_night')+`<circle cx="540" cy="1250" r="520" fill="url(#g_spot)"/>`+floor(1600);s+=KR({x:540,y:1840,s:1,smile:.8});s+=yesno(540,860,(lt-.7)/.3);return s}},
 ];
