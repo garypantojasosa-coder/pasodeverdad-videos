@@ -50,7 +50,7 @@ const SCENES=[
    s+=`<path d="M-100 1500 L1200 1470 L1200 1600 L-100 1640Z" fill="#3a3448"/>`;const x=700-eo(lt/2)*760;s+=truck(x,1600,1.05);
    s+=`<g transform="translate(${x-300},1440) scale(.38)">${head(Object.assign({},PIL,{x:0,smile:.8,eyes:'squint'}))}</g>`;return s}},
  {at:TW('Dos',0),tr:'iris',cam:[[0,1.05,540,1050],[3.5,1.18,540,1100]],draw:(lt)=>{let s=sky('g_storm')+fence(1100,300)+floor(1090,'g_floor');
-   s+=PRI({x:540,y:1840,s:1.15,sad:0,grit:1});s+=counter(540,780,'4859',220+Math.sin(T*6)*6,YEL);s+=sticker(540,920,'PRISIONERO',70,'#fff',OUT,-3,(lt-1.4)/.3);return s}},
+   s+=PRI({x:540,y:1840,s:1.15,sad:0,grit:1});s+=counter(540,930,'4859',220+Math.sin(T*6)*6,YEL);s+=sticker(540,1060,'PRISIONERO',70,'#fff',OUT,-3,(lt-1.4)/.3);return s}},
  {at:TW('Dentro',1),tr:'flash',cam:[[0,1,540,1050],[3,1.1,540,1100]],draw:(lt)=>{let s=barrack();s+=candle(540,1500);
    const pos=[[220,1800,-1],[400,1880,-1],[680,1880,1],[860,1800,1]];pos.forEach(([x,y,f],i)=>{s+=PRI({x,y,s:.6,flip:f<0,number:'',hs:'bald',hair:['#5a4a3a','#2a2a2a','#9a7a4a','#3a2a1a'][i],talk:Math.floor(T*2+i)%4===0,look:f>0?-.6:.6})});
    const p=eo((lt-.8)/1);for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){s+=`<path d="M${pos[i][0]} 1250 L${pos[j][0]} 1250" stroke="${YEL}" stroke-width="8" stroke-dasharray="20 14" opacity="${p}"/>`}
