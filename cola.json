@@ -475,14 +475,16 @@
    "titulo": "Fue a la guerra sin un arma",
    "video": "videos/PV23_Fue_a_la_guerra_sin_un_arma.mp4",
    "portada": "portadas/PV23_portada.jpg",
-   "estado": "pendiente",
+   "estado": "publicado",
    "prueba_duracion": false,
    "duracion_s": 73.3,
    "serie": "HÉROES DE VERDAD #1",
    "caption": "Fue a la guerra sin un arma… y salvó a 75 hombres 🎖️\n\nDesmond Doss se negaba a tocar un fusil por su fe. En el entrenamiento le tiraban botas mientras rezaba. En Okinawa, en 1945, se quedó solo en lo alto de un acantilado de 120 metros y fue bajando heridos uno a uno con una cuerda, rezando: «Señor, déjame salvar solo a uno más». Días después, herido por una granada, cedió su camilla a otro soldado. Fue el único objetor de conciencia que recibió la Medalla de Honor en la Segunda Guerra Mundial.\n\nEnvíaselo a ese amigo que nunca se rinde.\n\n¿Tú habrías bajado? Responde SÍ o NO 👇\n\n#pasodeverdad #historiasreales #desmonddoss #heroes #segundaguerramundial #okinawa #historia #sabiasque",
    "seccion": "A_pasodeverdad",
    "no_antes_de": "2026-12-04",
-   "hora_objetivo": "18:00"
+   "hora_objetivo": "18:00",
+   "media_id": "18122261233962238",
+   "publicado_utc": "2026-12-04T17:55:00Z"
   },
   {
    "id": "PV46",
