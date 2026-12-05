@@ -52,3 +52,5 @@
 - Krystyna Skarbek / Christine Granville (PV52 · toon · Espías que engañaron a Hitler: Digne agosto 1944, «sobrina de Montgomery», 3 horas con Max Waem, 2 millones de francos; Hungría 1941, se mordió la lengua para fingir tuberculosis)
 - Anna Bågenholm, 80 minutos bajo el hielo y 13,7 °C (PV53 · toon: Narvik 1999, bolsa de aire 40 min, corazón parado más de 2 h, máquina de circulación extracorpórea, hoy trabaja en el hospital de Tromsø)
 - Betty Pack «Cynthia» (PV54 · toon · Espías que engañaron a Hitler: códigos navales de Vichy, Charles Brousse, el vigilante, se desnudó al tercer intento, fotografiaron y devolvieron los libros, 1942)
+- Ernest Shackleton y el Endurance – Parte 3/3 (PV55 · toon: James Caird, 6 hombres, 1.300 km, Georgia del Sur por el lado equivocado, 36 h cruzando montañas con tornillos en las botas, Stromness, Yelcho y los 22 vivos el 30-08-1916). Serie cerrada.
+- Nicholas Alkemade (PV56 · toon: Lancaster en llamas, 24-03-1944, 18.000 pies sin paracaídas, pinos y nieve, Gestapo, certificado; NO se contaron sus accidentes posteriores en la fábrica química → posible video aparte)

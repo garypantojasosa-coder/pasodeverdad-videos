@@ -84,3 +84,10 @@
 - PV45 (lemmings, 10:00 del 04-12) es el último bulo (E) de la semana: si no supera a Einstein (341) a la misma edad, E queda congelada. (04-12, 10:00)
 - Bulos (E): PV45 lemmings logra el skip más bajo de la cuenta (17,9 %) y aun así 186 vistas a ~8 h. Retener no basta para que Instagram reparta un bulo: 4 de 4 se quedan en 160–380. (04-12, 18:00)
 - 04-12: el héroe sin peligro visible en el fotograma 0 (Doss, «fue a la guerra sin un arma», 18:00) arranca como los espías sin riesgo: 38 % de skip y 119 vistas a las 4 h, frente a Chapman (24 %, >1.000). La franja fuerte no salva un gancho sin amenaza inmediata. Provisional hasta 24 h. (04-12, 22:00)
+
+## 05-12-2026
+- Videos de 72–76 s fallan 2 días seguidos (Weathers 3/3 17,6 s, Doss 21,7 s, Shackleton 1/3 14,5 s de visionado): REGLA, máximo ~61 s. Desde el 06-12 se recortan los silencios de la voz (tighten.py) además de la voz ×1,06.
+- El 04-12 cae un 21 % frente al 03-12 a la misma edad (747 vs 942) y 0 compartidos. Solo 1 Reel desde el 01-12 pasa de 1.000 (Chapman, peligro en el fotograma 0). Media desde el 01-12: 383 vistas frente a 1.196 del 27 al 30-11.
+- Bulo (E) con el skip más bajo de la cuenta (lemmings 20,3 %) y aun así 309 vistas: confirmado por 5.ª vez que retener no basta si el tema es un bulo. Sin bulos hasta nueva prueba.
+- 20:00 con series: 4 de 5 días por debajo de 180 vistas. La serie de Shackleton se cierra el 06-12 y no se abre otra a las 20:00 hasta tener 24 h de datos del estilo toon (07-12).
+- Windsor (plan de prueba) no permite force_refresh: las lecturas de la mañana son de caché; comparar siempre con la lectura del día anterior a la misma hora.
