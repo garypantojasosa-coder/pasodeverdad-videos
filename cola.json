@@ -457,6 +457,36 @@
    "duracion_s": 64.5
   },
   {
+   "id": "PV53",
+   "titulo": "Su corazón se paró más de 2 horas… y sobrevivió",
+   "video": "videos/PV53_Bagenholm_hielo.mp4",
+   "portada": "portadas/PV53_portada.jpg",
+   "serie": "PASÓ DE VERDAD · CASOS INCREÍBLES",
+   "hora_objetivo": "10:00",
+   "caption": "Su corazón se paró más de 2 horas… y sobrevivió 🥶\n\nNoruega, 1999. La médica Anna Bågenholm cayó esquiando, el hielo se rompió y quedó atrapada boca abajo bajo el agua helada. Encontró una bolsa de aire y aguantó 40 minutos. La sacaron a los 80 minutos, sin pulso y con el cuerpo a 13,7 °C: nadie había sobrevivido tan frío. El frío protegió su cerebro, los médicos le calentaron la sangre con una máquina… y su corazón volvió a latir. Hoy trabaja en el hospital que la salvó.\n\n📂 PASÓ DE VERDAD · CASOS INCREÍBLES\n\nEnvíaselo a ese amigo que siempre dice que tiene frío.\n\n¿Tú volverías a esquiar? Responde SÍ o NO 👇\n\n#pasodeverdad #historiasreales #supervivencia #annabagenholm #hipotermia #medicina #sabiasque #casosincreibles",
+   "estado": "pendiente",
+   "seccion": "A_pasodeverdad",
+   "estilo": "toon",
+   "no_antes_de": "2026-12-06",
+   "duracion_s": 60.3,
+   "fuentes": "Wikipedia (Anna Bågenholm), ScienceAlert, The Lancet (2000) vía ScienceAlert"
+  },
+  {
+   "id": "PV54",
+   "titulo": "La pillaron robando códigos secretos… y se desnudó",
+   "video": "videos/PV54_Betty_Pack_codigos.mp4",
+   "portada": "portadas/PV54_portada.jpg",
+   "serie": "ESPÍAS QUE ENGAÑARON A HITLER",
+   "hora_objetivo": "18:00",
+   "caption": "La pillaron de noche robando códigos secretos… y se desnudó 🕵️‍♀️\n\nWashington, 1942. Londres necesitaba los códigos navales de la Francia de Vichy, aliada de Hitler. Betty Pack, nombre en clave «Cynthia», se ganó a un diplomático de la embajada, Charles Brousse, y cada noche entraban fingiendo ser amantes. Al tercer intento el vigilante sospechó… y ella se quitó la ropa. El vigilante pidió perdón muerto de vergüenza y se fue. Esa noche fotografiaron los códigos y los devolvieron a la caja fuerte. Nadie se enteró.\n\n📂 ESPÍAS QUE ENGAÑARON A HITLER\n\nEnvíaselo a ese amigo que siempre tiene una excusa para todo.\n\n¿Tú te habrías atrevido? Responde SÍ o NO 👇\n\n#pasodeverdad #historiasreales #espias #bettypack #segundaguerramundial #historia #sabiasque #mi6",
+   "estado": "pendiente",
+   "seccion": "A_pasodeverdad",
+   "estilo": "toon",
+   "no_antes_de": "2026-12-06",
+   "duracion_s": 59.0,
+   "fuentes": "HistoryNet (Amy Elizabeth Thorpe), Atlas Obscura, TIME (Espionage: A Blonde Bond)"
+  },
+  {
    "id": "PV45",
    "titulo": "¿Los lemmings se suicidan?",
    "video": "videos/PV45_Lemmings_paso_de_verdad.mp4",

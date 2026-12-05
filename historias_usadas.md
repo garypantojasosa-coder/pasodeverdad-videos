@@ -50,3 +50,5 @@
 - Witold Pilecki, se dejó atrapar para entrar en Auschwitz (PV50 · toon · Espías que engañaron a Hitler: Tomasz Serafiński, prisionero 4859, informes, fuga por la panadería abril 1943; NO se contó su ejecución en 1948 → posible video aparte)
 - Ernest Shackleton y el Endurance – Parte 2/3 (PV51 · toon: campamentos sobre el hielo, Holness cae al agua en su saco, 3 botes, 6 días, isla Elefante a los 497 días; falta la parte 3 = James Caird, Georgia del Sur y rescate del 30-08-1916)
 - Krystyna Skarbek / Christine Granville (PV52 · toon · Espías que engañaron a Hitler: Digne agosto 1944, «sobrina de Montgomery», 3 horas con Max Waem, 2 millones de francos; Hungría 1941, se mordió la lengua para fingir tuberculosis)
+- Anna Bågenholm, 80 minutos bajo el hielo y 13,7 °C (PV53 · toon: Narvik 1999, bolsa de aire 40 min, corazón parado más de 2 h, máquina de circulación extracorpórea, hoy trabaja en el hospital de Tromsø)
+- Betty Pack «Cynthia» (PV54 · toon · Espías que engañaron a Hitler: códigos navales de Vichy, Charles Brousse, el vigilante, se desnudó al tercer intento, fotografiaron y devolvieron los libros, 1942)
