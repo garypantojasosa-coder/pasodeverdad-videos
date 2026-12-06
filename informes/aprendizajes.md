@@ -103,3 +103,7 @@
 - REGLA: primeras partes de serie fallan 2 veces (Weathers 1/3 145, Shackleton 1/3 147); las partes 2 sí rinden (544, 355). Desde el 07-12 a las 20:00 va una supervivencia completa en un solo video.
 - Casos no bélicos a las 10:00 (Bugorski 162) por debajo de los bulos y de la guerra en esa franja: el 07-12 se prueba una curiosidad de guerra a las 10:00 (Jack Churchill).
 - Compartidos: 0 por 5.º día con el CTA al final. Desde el 07-12: CTA «Mándaselo a alguien que no se lo vaya a creer» justo tras el giro + pregunta final de dilema A/B. Medir compartidos y comentarios el 08-12.
+- 05-12 completo (cuenta, 10:00 del 06-12): 2.109 vistas (+22 %), 1.772 de alcance (+16 %), 79 cuentas que interactúan (+4 %): mejor día desde el 30-11 pero a menos de la mitad de la semana del 27–30-11. (06-12, 10:00)
+- Por franja desde el 01-12: 18:00 = 731 de media (única que despega); 22:00 = 360, 10:00 = 289, 20:00 = 274. Los espías «de despacho» a las 22:00 se quedan en 124–163 (4 de 4 tras Hall): fuera de las 22:00 y fuera la etiqueta «ESPÍAS QUE ENGAÑARON A HITLER». (06-12, 10:00)
+- Compartidos: 4 en 22 Reels desde el 01-12; los que más comparten son secciones útiles (C inducción 5, B elecciones 5). Desde el 06-12 el primer comentario es un dilema A/B de la historia, no SÍ/NO. (06-12, 10:00)
+- 06-12: la historia (create_story) con la portada fue denegada por permisos en la ejecución de las 10:00; el Reel y el primer comentario sí salieron. (06-12, 10:00)
