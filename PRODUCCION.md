@@ -138,3 +138,9 @@ Ejemplo completo: `motor/story_spencer.py`.
 - Cada tanda en una carpeta (`t0512/`): `guiones.json`, `wN.json` (palabras de creative_transcribe_audio), `repl.json` (cifras y nombres reales en pantalla), `vN.js` (escenas: `SCENES=[{at:TW('palabra',n), cam:[[lt,zoom,x,y]...], tr, draw(lt)}]`, `HOOK`, `KEY`, `CHIP`, `FINALE`, `SHAKES`).
 - Ojo con `TW('palabra', n)`: compara por prefijo y sin mayúsculas/tildes («Una» también encuentra «una redada»; «Se» encuentra «servicio»). Revisa el orden con la lista de palabras.
 - Flujo: `python3 prep.py t0512 N 1.06 2.6` → `python3 shot.py t0512 N preview t1 t2…` + `sheet.py` para revisar → `shot.py t0512 N part 0 2` y `part 1 2` (2 procesos, ~4 fps) → `python3 mix.py t0512 N <lab|war|ice|spy> out/PVNN.mp4` (música sintetizada −22 dB bajo la voz con ducking, efectos a −8 dB del pico de la voz, loudnorm a −14 LUFS en dos pasadas, x264 crf 23 con máx. 4 Mb/s ≈ 6–15 MB) → `cover.py`.
+
+## 3j. Tanda del 07-12 (`motor/v3_toon/t0712/`)
+- lib.js: nuevos `choice(x,y,'A','B',p)` (pregunta final de dilema A/B), `sword()`, `longbow(pull)`, `bagpipes()`, `notes()`, `barbed()`, `searchlight()`, `counterBox()`.
+- CTA nuevo: «Mándaselo a alguien que no se lo vaya a creer» justo tras el giro (no al final) + pregunta de dilema A/B como última frase.
+- Stickers en escenas con personajes en barca/de pie: ponerlos abajo (y≈1480–1650) para no tapar caras; nunca por debajo de ~1680 (choca con el chip).
+- Ojo con `TW`: «Nada» encuentra antes «nada.» de «Sin nada»; «entra» encuentra «entrar»; «Tú» encuentra «túnel» → usar `nth` o la palabra siguiente.

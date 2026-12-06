@@ -54,3 +54,7 @@
 - Betty Pack «Cynthia» (PV54 · toon · Espías que engañaron a Hitler: códigos navales de Vichy, Charles Brousse, el vigilante, se desnudó al tercer intento, fotografiaron y devolvieron los libros, 1942)
 - Ernest Shackleton y el Endurance – Parte 3/3 (PV55 · toon: James Caird, 6 hombres, 1.300 km, Georgia del Sur por el lado equivocado, 36 h cruzando montañas con tornillos en las botas, Stromness, Yelcho y los 22 vivos el 30-08-1916). Serie cerrada.
 - Nicholas Alkemade (PV56 · toon: Lancaster en llamas, 24-03-1944, 18.000 pies sin paracaídas, pinos y nieve, Gestapo, certificado; NO se contaron sus accidentes posteriores en la fábrica química → posible video aparte)
+- Jack Churchill «Jack el Loco» (PV57 · toon: espada y arco en la 2.ª GM, flechazo en Francia 1940, gaita en los desembarcos, 42 prisioneros en Italia 1943 con un cabo, fugas de 1944–45)
+- Jan Karski (PV58 · toon · Espías que engañaron a Hitler: gueto de Varsovia 2 veces, disfrazado de guardia en un campo de tránsito, Roosevelt 28-07-1943, «no puedo creerle» del juez Frankfurter, Justo entre las Naciones)
+- José Salvador Alvarenga (PV59 · toon · supervivencia: 438 días a la deriva, México 17-11-2012 → Islas Marshall 30-01-2014, Ezequiel Córdoba, 15 lunas, polígrafo)
+- Operación Gunnerside / agua pesada de Vemork (PV60 · toon · Espías que engañaron a Hitler: febrero 1943, barranco y acantilado, túnel, mecha de 30 s, ~500 kg, arma británica dejada a propósito, ni un disparo, huida a Suecia). Pendiente para otro día: Jan Baalsrud (Noruega 1943, supervivencia).

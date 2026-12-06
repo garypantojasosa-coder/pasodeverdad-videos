@@ -95,3 +95,11 @@
 - Bulos (E) mejoran semana a semana (165 → 292 → 379 → 440 a 24 h): Lemmings supera a Einstein (+29 %) a la misma edad. Sigue vigente «máx. 1 por semana»; decidir mañana si el hueco semanal vuelve a las 10:00 según rinda Bugorski (A, toon) en esa franja. (05-12, 10:00)
 - El «Envíaselo a ese amigo que…» al final ya no genera compartidos (0 en 3 días). Probar en la tanda del 07-12 el CTA en voz justo tras el giro y una pregunta final de dilema con dos opciones. (05-12, 10:00)
 - Primer toon (PV49 Bugorski, A con peligro, 10:00): skip 27,5 % pero 151 vistas y 19,8 s a las 8 h, por debajo de los bulos a la misma edad (186–250). El estilo toon no arregla por sí solo la distribución; confirmar a 24 h. (05-12, 18:00)
+
+## 06-12-2026
+- Primer día toon (05-12) a la misma edad: 1.908 vistas frente a 747 del 04-12 (+155 %), skip medio 29,6 % (papel 31–34 %). El salto lo da un solo Reel (Pilecki 1.267). El toon no hunde nada y mejora el skip: se mantiene.
+- REGLA (3 de 3 casos): lo que despega es 2.ª Guerra Mundial + protagonista que se mete a propósito en el peligro, dicho en la primera frase (Chapman, Hall, Pilecki: 1.200–1.400). Prioridad en 18:00 y 22:00, y también se prueba a las 10:00.
+- Espías cuya hazaña es hablar/negociar (Skarbek 16,4 s, Baker, Betty Pack por confirmar) retienen poco: elegir historias con acción física visible.
+- REGLA: primeras partes de serie fallan 2 veces (Weathers 1/3 145, Shackleton 1/3 147); las partes 2 sí rinden (544, 355). Desde el 07-12 a las 20:00 va una supervivencia completa en un solo video.
+- Casos no bélicos a las 10:00 (Bugorski 162) por debajo de los bulos y de la guerra en esa franja: el 07-12 se prueba una curiosidad de guerra a las 10:00 (Jack Churchill).
+- Compartidos: 0 por 5.º día con el CTA al final. Desde el 07-12: CTA «Mándaselo a alguien que no se lo vaya a creer» justo tras el giro + pregunta final de dilema A/B. Medir compartidos y comentarios el 08-12.
