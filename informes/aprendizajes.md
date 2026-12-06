@@ -109,3 +109,5 @@
 - 06-12: la historia (create_story) con la portada fue denegada por permisos en la ejecución de las 10:00; el Reel y el primer comentario sí salieron. (06-12, 10:00)
 - Shackleton 2/3 (20:00 del 05-12) pasó de 355 a 10 h a 1.238 a ~22 h: una parte 2 con giro completo puede crecer tarde y alcanzar a las 18:00. Antes de sacar las series de las 20:00 por su lectura de 8–10 h, mirarlas a 24 h. (06-12, 18:00)
 - 2.º caso no bélico a las 10:00 (Bågenholm) a 8 h: 148 vistas y 37,1 % de skip, igual o peor que Bugorski (151, 27,5 %). Confirmar a 24 h. (06-12, 18:00)
+- Gancho de giro personal/escandaloso en una espía (Betty Pack, «la pillaron… y se desnudó», 18:00): 16,9 % de skip a las 2 h, récord de la cuenta, y 25 s de visionado. Matiza la regla de «espías de despacho»: si el fotograma 0 muestra a la protagonista pillada in fraganti (riesgo inmediato), también para el scroll. Confirmar vistas a 24 h. (06-12, 20:00)
+- create_story funcionó a las 20:00 del 06-12 (PV55), junto con el primer comentario: el permiso sigue siendo intermitente. (06-12, 20:00)
