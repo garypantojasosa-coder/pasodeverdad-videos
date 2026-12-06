@@ -107,3 +107,5 @@
 - Por franja desde el 01-12: 18:00 = 731 de media (única que despega); 22:00 = 360, 10:00 = 289, 20:00 = 274. Los espías «de despacho» a las 22:00 se quedan en 124–163 (4 de 4 tras Hall): fuera de las 22:00 y fuera la etiqueta «ESPÍAS QUE ENGAÑARON A HITLER». (06-12, 10:00)
 - Compartidos: 4 en 22 Reels desde el 01-12; los que más comparten son secciones útiles (C inducción 5, B elecciones 5). Desde el 06-12 el primer comentario es un dilema A/B de la historia, no SÍ/NO. (06-12, 10:00)
 - 06-12: la historia (create_story) con la portada fue denegada por permisos en la ejecución de las 10:00; el Reel y el primer comentario sí salieron. (06-12, 10:00)
+- Shackleton 2/3 (20:00 del 05-12) pasó de 355 a 10 h a 1.238 a ~22 h: una parte 2 con giro completo puede crecer tarde y alcanzar a las 18:00. Antes de sacar las series de las 20:00 por su lectura de 8–10 h, mirarlas a 24 h. (06-12, 18:00)
+- 2.º caso no bélico a las 10:00 (Bågenholm) a 8 h: 148 vistas y 37,1 % de skip, igual o peor que Bugorski (151, 27,5 %). Confirmar a 24 h. (06-12, 18:00)
