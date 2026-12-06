@@ -111,3 +111,5 @@
 - 2.º caso no bélico a las 10:00 (Bågenholm) a 8 h: 148 vistas y 37,1 % de skip, igual o peor que Bugorski (151, 27,5 %). Confirmar a 24 h. (06-12, 18:00)
 - Gancho de giro personal/escandaloso en una espía (Betty Pack, «la pillaron… y se desnudó», 18:00): 16,9 % de skip a las 2 h, récord de la cuenta, y 25 s de visionado. Matiza la regla de «espías de despacho»: si el fotograma 0 muestra a la protagonista pillada in fraganti (riesgo inmediato), también para el scroll. Confirmar vistas a 24 h. (06-12, 20:00)
 - create_story funcionó a las 20:00 del 06-12 (PV55), junto con el primer comentario: el permiso sigue siendo intermitente. (06-12, 20:00)
+- Betty Pack (18:00) llega a 747 vistas a las 4 h con 18,1 % de skip: confirma que un gancho de «pillada in fraganti» en el fotograma 0 funciona también en espías sin acción física. El skip bajo sí predice distribución cuando el tema es guerra (no en bulos). (06-12, 22:00)
+- Windsor: la consulta de 14 días puede venir con horas de caché; una consulta con date_from/date_to de los 2 últimos días devolvió datos frescos (cache_age vacío). Usarla para el análisis rápido. (06-12, 22:00)
