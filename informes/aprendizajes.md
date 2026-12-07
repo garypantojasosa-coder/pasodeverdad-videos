@@ -113,3 +113,11 @@
 - create_story funcionó a las 20:00 del 06-12 (PV55), junto con el primer comentario: el permiso sigue siendo intermitente. (06-12, 20:00)
 - Betty Pack (18:00) llega a 747 vistas a las 4 h con 18,1 % de skip: confirma que un gancho de «pillada in fraganti» en el fotograma 0 funciona también en espías sin acción física. El skip bajo sí predice distribución cuando el tema es guerra (no en bulos). (06-12, 22:00)
 - Windsor: la consulta de 14 días puede venir con horas de caché; una consulta con date_from/date_to de los 2 últimos días devolvió datos frescos (cache_age vacío). Usarla para el análisis rápido. (06-12, 22:00)
+
+## 07-12-2026
+- 06-12 frente al 05-12 a la misma edad: 1.804 vs 1.908 (−5 %). Betty Pack (18:00) 1.312 con 20,9 % de skip; las otras 3 franjas 112–231.
+- REGLA (falla 2 días seguidos): ganchos de MAGNITUD o que acaban en «…y sobrevivió» (Bugorski, Bågenholm, Alkemade, Shackleton 3/3; antes Vulović y Prosperi): skip ~35 % y <250 vistas. Lo que despega tiene gancho de CONTRADICCIÓN con un giro que no se adivina (Betty Pack, Chapman, Pilecki, Popov, Gage: skip ~24 %, 1.280–1.700). Desde el 08-12 la frase 1 siempre es una contradicción.
+- REGLA confirmada: casos no bélicos a las 10:00 fuera (Bugorski 186, Bågenholm 149).
+- Las terceras partes de serie caen otra vez (Shackleton 3/3 231 vs 2/3 1.249). Si se retoma una serie, que sean 2 partes.
+- 22:00: 5 de 6 por debajo de 200 desde Hall. Se prueba el 08-12 con la segunda historia más fuerte del día (Stigler/Brown) y gancho de contradicción; si vuelve a quedar por debajo de 300 a 24 h, la franja de 22:00 pasa a una historia de 18:00-tipo (espía pillado in fraganti).
+- Compartidos: 0 en 8 Reels (05–06-12). El CTA nuevo se mide con la tanda del 07-12.
