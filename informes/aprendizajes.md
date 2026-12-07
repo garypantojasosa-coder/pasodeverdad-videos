@@ -127,3 +127,4 @@
 - create_story denegado otra vez a las 10:00 del 07-12; create_comment sí funcionó (PV57). (07-12, 10:00)
 - Curiosidad de guerra con gancho de contradicción a las 10:00 (Jack Churchill, «fue a la guerra con una espada y un arco»): 1.465 vistas a las 8 h, 27,5 % de skip, 1 compartido. Es el primer Reel de las 10:00 que despega: la franja no está muerta, fallaba el tema (casos no bélicos). Mantener guerra + contradicción a las 10:00. (07-12, 18:00)
 - CTA «Mándaselo a alguien que no se lo vaya a creer»: 1.er compartido tras 6 días a 0 (PV57). Confirmar con PV58–PV60. create_story funcionó a las 18:00 del 07-12 (PV58). (07-12, 18:00)
+- Karski (18:00 del 07-12), hazaña de testimonio («se lo contó a Roosevelt»): 149 vistas y 16,6 s a las 2 h con el mismo skip que Churchill (27,7 %). Un buen gancho no salva una historia cuyo clímax es hablar; 3.er caso tras Skarbek y Baker. Confirmar a 24 h. create_story funcionó a las 20:00 del 07-12 (PV59). (07-12, 20:00)
