@@ -125,3 +125,5 @@
 - Por franja desde el 01-12 (con el 06-12): 18:00 = 832 de media, 20:00 = 418, 22:00 = 328, 10:00 = 270. A historias = 500 de media (18 Reels), E bulos 322, F 401. (07-12, 10:00)
 - PV59 (Alvarenga, «…y sobrevivió») y PV60 (Gunnerside, cifra) son de la tanda anterior a la regla de contradicción: sirven de control frente a la tanda del 08-12. (07-12, 10:00)
 - create_story denegado otra vez a las 10:00 del 07-12; create_comment sí funcionó (PV57). (07-12, 10:00)
+- Curiosidad de guerra con gancho de contradicción a las 10:00 (Jack Churchill, «fue a la guerra con una espada y un arco»): 1.465 vistas a las 8 h, 27,5 % de skip, 1 compartido. Es el primer Reel de las 10:00 que despega: la franja no está muerta, fallaba el tema (casos no bélicos). Mantener guerra + contradicción a las 10:00. (07-12, 18:00)
+- CTA «Mándaselo a alguien que no se lo vaya a creer»: 1.er compartido tras 6 días a 0 (PV57). Confirmar con PV58–PV60. create_story funcionó a las 18:00 del 07-12 (PV58). (07-12, 18:00)
