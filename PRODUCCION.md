@@ -144,3 +144,11 @@ Ejemplo completo: `motor/story_spencer.py`.
 - CTA nuevo: «Mándaselo a alguien que no se lo vaya a creer» justo tras el giro (no al final) + pregunta de dilema A/B como última frase.
 - Stickers en escenas con personajes en barca/de pie: ponerlos abajo (y≈1480–1650) para no tapar caras; nunca por debajo de ~1680 (choca con el chip).
 - Ojo con `TW`: «Nada» encuentra antes «nada.» de «Sin nada»; «entra» encuentra «entrar»; «Tú» encuentra «túnel» → usar `nth` o la palabra siguiente.
+
+## 3k. Tanda del 08-12 (`motor/v3_toon/t0812/`)
+- REGLA nueva: la frase 1 es siempre una CONTRADICCIÓN cuyo final no se adivina («…y era un oso», «…vestidos de SS», «…para no morir», «…y lo escoltó hasta casa»). Nunca «…y sobrevivió» ni una cifra.
+- Estructura: gancho → historia → giro → CTA «Mándaselo a alguien que no se lo vaya a creer» → SEGUNDO giro → dilema A/B.
+- Voz: tighten.py + tempo 1,03 (con 1,06 quedaba en ~55 s; con 1,03 sale a 56–57,5 s).
+- repl.json: no fusionar frases largas en un solo token («20 de junio de 1942» no cabe en una línea de subtítulos); sustituir palabra a palabra.
+- `TW()` compara con el texto que dijo la voz (raw): usar la grafía fonética («Pilétski», «Vóitek») y añadirla también a KEY para que salga en amarillo.
+- Objetos nuevos en los vN.js: `bear()` (oso con gorra/uniforme, v61), `car()` coche de época de perfil con cabezas y conductor asomado, `barrier()` (v62), `reindeer()`, `sled()`, `knife()` (v63), `b17()` con estrella de EE. UU., `bf109()`, `cockpit()` (v64).

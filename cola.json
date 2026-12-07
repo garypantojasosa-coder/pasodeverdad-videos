@@ -513,6 +513,22 @@
    "gancho": "contradicción"
   },
   {
+   "id": "PV64",
+   "titulo": "Tenía el bombardero a tiro… y lo escoltó hasta casa",
+   "video": "videos/PV64_Stigler_Brown_escolta.mp4",
+   "portada": "portadas/PV64_portada.jpg",
+   "hora_objetivo": "22:00",
+   "caption": "Un piloto alemán tenía este bombardero a tiro… y lo escoltó hasta casa ✈️\n\n20 de diciembre de 1943. Charlie Brown, americano de 21 años, vuelve de bombardear Bremen con su B-17 «Ye Olde Pub» destrozado: un motor parado, la cola rota, un compañero muerto y varios heridos. Aparece a su lado Franz Stigler, un as alemán con 27 victorias. Le bastaba una ráfaga. Pero vio a los heridos por los agujeros del avión… y no disparó. Se pegó a su ala para que las baterías alemanas no le dispararan, le saludó sobre el mar y se dio la vuelta. En 1990, Brown recibió una carta: «Yo fui el que te escoltó». Fueron amigos hasta el final y murieron el mismo año, 2008.\n\n📂 PASÓ DE VERDAD · GUERRA\n\nMándaselo a alguien que no se lo vaya a creer.\n\n¿Tú qué habrías hecho: DISPARAR o DEJARLE IR? 👇\n\n#pasodeverdad #historiasreales #segundaguerramundial #aviacion #franzstigler #charliebrown #historia #sabiasque",
+   "fuentes": "Wikipedia (Charlie Brown and Franz Stigler incident), AeroCorner (Franz Stigler spared a dying B-17 in 1943)",
+   "duracion_s": 57.0,
+   "estado": "pendiente",
+   "seccion": "A_pasodeverdad",
+   "estilo": "toon",
+   "no_antes_de": "2026-12-08",
+   "cta": "Mándaselo a alguien que no se lo vaya a creer (tras el giro) + segundo giro + dilema A/B",
+   "gancho": "contradicción"
+  },
+  {
    "id": "PV57",
    "titulo": "Fue a la guerra con una espada y un arco",
    "video": "videos/PV57_Jack_Churchill_espada_arco.mp4",
