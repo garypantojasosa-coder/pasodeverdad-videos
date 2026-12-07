@@ -121,3 +121,7 @@
 - Las terceras partes de serie caen otra vez (Shackleton 3/3 231 vs 2/3 1.249). Si se retoma una serie, que sean 2 partes.
 - 22:00: 5 de 6 por debajo de 200 desde Hall. Se prueba el 08-12 con la segunda historia más fuerte del día (Stigler/Brown) y gancho de contradicción; si vuelve a quedar por debajo de 300 a 24 h, la franja de 22:00 pasa a una historia de 18:00-tipo (espía pillado in fraganti).
 - Compartidos: 0 en 8 Reels (05–06-12). El CTA nuevo se mide con la tanda del 07-12.
+- 06-12 completo (cuenta, 10:00 del 07-12): 2.749 vistas (+30 %), 2.288 de alcance (+29 %), 88 cuentas que interactúan (+11 %): 3.er día de subida seguido. La cuenta crece porque los Reels buenos (Pilecki, Shackleton 2/3, Betty Pack) siguen sumando 24–36 h; los Reels nuevos del día, −5 % a la misma edad. (07-12, 10:00)
+- Por franja desde el 01-12 (con el 06-12): 18:00 = 832 de media, 20:00 = 418, 22:00 = 328, 10:00 = 270. A historias = 500 de media (18 Reels), E bulos 322, F 401. (07-12, 10:00)
+- PV59 (Alvarenga, «…y sobrevivió») y PV60 (Gunnerside, cifra) son de la tanda anterior a la regla de contradicción: sirven de control frente a la tanda del 08-12. (07-12, 10:00)
+- create_story denegado otra vez a las 10:00 del 07-12; create_comment sí funcionó (PV57). (07-12, 10:00)
