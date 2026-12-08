@@ -137,3 +137,5 @@
 - Control del 07-12 confirma la regla de contradicción por 3.er día: «…y sobrevivió» (Alvarenga 130, 41 % de skip) y cifra (Gunnerside 126). (08-12, 10:00)
 - Por franja desde el 01-12 (7 Reels cada una): 18:00 = 790, 10:00 = 445, 20:00 = 386, 22:00 = 302. Sección A = 517 de media (22 Reels). (08-12, 10:00)
 - create_story denegado otra vez a las 10:00 (3.er día seguido en esta franja); create_comment funciona. (08-12, 10:00)
+- Karski (clímax de hablar, 18:00 del 07-12) crece de 518 a ~12 h a 1.200 a 24 h: las historias de 18:00 pueden seguir sumando todo el día. La regla de «clímax de hablar» se mantiene (queda bajo las de acción, 1.280–1.700), pero no juzgar las 18:00 antes de 24 h. (08-12, 18:00)
+- 2.º día seguido de guerra + personaje insólito a las 10:00: Wojtek 1.156 a 8 h (Churchill 1.465), 2,6× la media de la franja, aunque con más skip (31 %) y menos retención (30 %). create_story denegado a las 18:00 del 08-12; create_comment funciona. (08-12, 18:00)
