@@ -129,3 +129,11 @@
 - CTA «Mándaselo a alguien que no se lo vaya a creer»: 1.er compartido tras 6 días a 0 (PV57). Confirmar con PV58–PV60. create_story funcionó a las 18:00 del 07-12 (PV58). (07-12, 18:00)
 - Karski (18:00 del 07-12), hazaña de testimonio («se lo contó a Roosevelt»): 149 vistas y 16,6 s a las 2 h con el mismo skip que Churchill (27,7 %). Un buen gancho no salva una historia cuyo clímax es hablar; 3.er caso tras Skarbek y Baker. Confirmar a 24 h. create_story funcionó a las 20:00 del 07-12 (PV59). (07-12, 20:00)
 - Control del 07-12: Alvarenga («438 días… y sobrevivió», 20:00) 115 vistas y 37,1 % de skip a las 2 h, igual que los demás ganchos «…y sobrevivió»; Karski (18:00, hazaña de hablar) 182 a las 4 h vs 747 de Betty Pack. Ambas reglas (contradicción en la frase 1; acción física, no testimonio) se mantienen. A las 22:00 del 07-12 create_comment y create_story fueron denegados por permisos. (07-12, 22:00)
+
+## 08-12-2026
+- 07-12 completo (cuenta): 2.276 vistas (−17 %), 1.852 de alcance (−19 %), 62 cuentas que interactúan (−30 %): la cuenta baja cuando los buenos de días anteriores dejan de sumar. Los 4 Reels del día, en cambio, +25 % a la misma edad (2.261 vs 1.804), casi todo por Churchill. (08-12, 10:00)
+- REGLA (2 de 2 días): las 10:00 funcionan con guerra + personaje insólito + contradicción (Churchill 1.487, 41 % de retención, mejor de la franja). Los casos no bélicos siguen fuera. Media de las 10:00 sube de 270 a 445. (08-12, 10:00)
+- REGLA (4 casos): historia cuyo clímax es hablar/contar/negociar no despega aunque el gancho retenga (Karski 518 con 25,5 % de skip; Skarbek, Baker). El giro tiene que ser una acción que se vea. (08-12, 10:00)
+- Control del 07-12 confirma la regla de contradicción por 3.er día: «…y sobrevivió» (Alvarenga 130, 41 % de skip) y cifra (Gunnerside 126). (08-12, 10:00)
+- Por franja desde el 01-12 (7 Reels cada una): 18:00 = 790, 10:00 = 445, 20:00 = 386, 22:00 = 302. Sección A = 517 de media (22 Reels). (08-12, 10:00)
+- create_story denegado otra vez a las 10:00 (3.er día seguido en esta franja); create_comment funciona. (08-12, 10:00)
