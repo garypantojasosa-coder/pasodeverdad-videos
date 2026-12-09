@@ -61,7 +61,7 @@ const SCENES=[
  {at:TW('antes')-.3,tr:'slide',cam:[[0,1.0,540,1250],[3,1.1,540,1300]],draw:(lt)=>{let s=sky('g_night')+stars(40,900)+ruins(1550,'#2a2030',5)+snow(80,140,7)+floor(1620,'g_floor');
    const g=cl((lt-1)/1);
    s+=SZP({x:300,y:1880,s:.85,coat:g>.5?'#6a7068':'#5a5048',smile:g>.5?.5:0,sad:g<.5,arms:[20,20]})+HOS({x:800,y:1900,s:.9,flip:true,coat:'#5a6058',cs:'uniform',arms:[20,g<1?70:20],elbows:[10,10]});
-   if(g<1)s+=`<g transform="translate(${640-g*300},1500) scale(${1-g*.3})"><path d="M-80 -120 L80 -120 L110 160 L-110 160Z" fill="#6a7068" ${sw(7)}/></g>`;
+   if(g<1)s+=`<g transform="translate(${640-g*300},1650) scale(${1-g*.3})"><path d="M-80 -120 L80 -120 L110 160 L-110 160Z" fill="#6a7068" ${sw(7)}/></g>`;
    return s+sticker(540,820,'LE DEJA SU ABRIGO',96,YEL,OUT,-3,(lt-(TW('abrigo')-TW('antes')+.3))/.3)}},
  {at:TW('nunca')-.3,tr:'iris',cam:[[0,1.0,540,1250],[2,1.08,540,1280]],draw:(lt)=>{let s=sky('g_night')+ruins(1550,'#2a2030',8)+snow(80,140,9)+floor(1620,'g_floor');
    s+=`<g opacity="${1-cl(lt/2)*.5}">${HOS({x:700+lt*120,y:1880,s:.8,walk:T*8,arms:[20,20]})}</g>`+SZP({x:240,y:1880,s:.75,coat:'#6a7068',look:1,arms:[20,20]});

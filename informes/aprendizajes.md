@@ -141,3 +141,12 @@
 - 2.º día seguido de guerra + personaje insólito a las 10:00: Wojtek 1.156 a 8 h (Churchill 1.465), 2,6× la media de la franja, aunque con más skip (31 %) y menos retención (30 %). create_story denegado a las 18:00 del 08-12; create_comment funciona. (08-12, 18:00)
 - create_story: funciona a las 20:00 (06-12, 07-12, 08-12) y suele fallar a las 10:00 y 18:00; el permiso es intermitente, no un bloqueo. Windsor: si la consulta de 2 días viene con caché (cache_age > 0) y falta el último Reel, la consulta de solo hoy sí trae datos frescos (force_refresh no está en el plan de prueba). (08-12, 20:00)
 - Baalsrud (20:00 del 08-12, «se cortó los dedos de los pies») solo 16 vistas a 2 h con la mejor retención del día (38 %): primer Reel de la tanda con contradicción que no arranca en las primeras horas. Posible freno de distribución por tema gráfico (automutilación); confirmar a 24 h antes de convertirlo en regla. A las 22:00 del 08-12 create_comment y create_story denegados por permisos. (08-12, 22:00)
+
+## 09-12-2026
+- 08-12 completo (cuenta): 3.683 vistas (+62 %), 3.329 de alcance (+80 %), 130 cuentas que interactúan (+110 %): mejor día desde el 30-11. Los 4 Reels del día, +29 % a la misma edad (2.896 vs ~2.245).
+- La franja de 22:00 NO estaba muerta: Stigler/Brown 1.225 a 8 h (antes 5 de 6 por debajo de 200). REGLA: a las 22:00, «enemigo que hace lo contrario de lo esperado» con gancho de contradicción y giro emocional. Se repite el 10-12 con Hosenfeld/Szpilman.
+- REGLA (2 casos: Weathers 3/3, Baalsrud): ganchos gráficos de heridas, amputaciones o automutilación frenan la distribución aunque retengan (Baalsrud: 19,2 % de skip, récord, y 143 vistas). Fuera de la frase 1 y de la portada.
+- Repetir tema muy cerca (Auschwitz 3 días después de Pilecki, con «SS» en el gancho) rinde menos (Piechowski 352 a 12 h). Separar temas parecidos al menos una semana. Confirmar a 24 h.
+- Wojtek (10:00) confirma guerra + personaje insólito a las 10:00 (2.º día >1.100), pero 16,5 s de visionado: la parte central se hacía lenta. Desde el 10-12, una acción visible nueva cada ~3 s en el centro del video.
+- 09-12: la cola no tenía videos para hoy (la producción del 08-12 no se ejecutó); hoy salen reservas si el publicador las usa. La tanda nueva es para el 10-12.
+- Apify: el conector de esta sesión solo permite scrapear un video por URL, no buscar; competencia por WebSearch.
