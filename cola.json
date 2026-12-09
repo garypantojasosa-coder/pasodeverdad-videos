@@ -376,6 +376,22 @@
    "gancho": "contradicción"
   },
   {
+   "id": "PV66",
+   "titulo": "Escapó de un campo nazi… robándoles un bombardero",
+   "video": "videos/PV66_Deviataev_bombardero.mp4",
+   "portada": "portadas/PV66_portada.jpg",
+   "hora_objetivo": "18:00",
+   "caption": "Escapó de un campo nazi… robándoles un bombardero ✈️\n\nFebrero de 1945. Mijaíl Deviátaev, piloto de caza soviético, estaba preso en la isla de Usedom, en el Báltico, donde los nazis probaban sus cohetes. Nadie sabía que era piloto: se había cambiado el nombre por el de un soldado muerto. Mientras trabajaba en la pista, estudiaba a escondidas los restos de los aviones. Un mediodía, él y 9 presos más redujeron al guardia, uno se puso su uniforme y se subieron a un Heinkel He 111. No tenía baterías: las trajeron en un carro. Al primer intento el avión giró sin control; al segundo, despegó. Les persiguieron cazas alemanes y, al cruzar el frente, les dispararon sus propios compañeros. Pero aterrizó.\n\nSu país pensó que era un traidor. En 1957 le nombraron Héroe de la Unión Soviética: lo que vio en esa isla fue clave para los primeros cohetes espaciales.\n\n📂 PASÓ DE VERDAD · GUERRA\n\nMándaselo a alguien que no se lo vaya a creer.\n\n¿Tú qué habrías hecho: SUBIRTE AL AVIÓN o QUEDARTE? 👇\n\n#pasodeverdad #historiasreales #segundaguerramundial #fuga #deviataev #aviacion #historia #sabiasque",
+   "fuentes": "Wikipedia (Mikhail Devyatayev), HistoryNet (Devyatayev), Aircrew Remembered",
+   "duracion_s": 60.8,
+   "estado": "pendiente",
+   "seccion": "A_pasodeverdad",
+   "estilo": "toon",
+   "no_antes_de": "2026-12-10",
+   "cta": "Mándaselo a alguien que no se lo vaya a creer (tras el giro) + segundo giro + dilema A/B",
+   "gancho": "contradicción"
+  },
+  {
    "id": "PV42",
    "titulo": "¿Tienes este tendón? (pruébalo)",
    "video": "videos/PV42_Pruebalo_palmar_largo.mp4",
