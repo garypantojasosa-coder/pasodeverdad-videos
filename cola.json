@@ -392,6 +392,22 @@
    "gancho": "contradicción"
   },
   {
+   "id": "PV67",
+   "titulo": "Le ametrallaron la balsa… y se tiró al agua con los tiburones",
+   "video": "videos/PV67_Zamperini_balsa.mp4",
+   "portada": "portadas/PV67_portada.jpg",
+   "hora_objetivo": "20:00",
+   "caption": "Le ametrallaron la balsa… y para salvarse se tiró al agua con los tiburones 🦈\n\nMayo de 1943. Siete años antes, Louis Zamperini había corrido en las Olimpiadas de Berlín. Ahora su bombardero se estrella en mitad del Pacífico: 3 supervivientes, 2 balsas y nada de comida. Un día aparece un avión… pero es japonés, y les ametralla. Zamperini se tira al agua y aparta a los tiburones a golpes en el morro mientras el avión vuelve una y otra vez. Ni una bala les toca. 47 días a la deriva y unos 3.000 km… hasta que ven tierra. Y era territorio enemigo.\n\nEn casa le dieron por muerto y el presidente envió el pésame a su familia. Pero estaba vivo. Y en 1998, con 81 años, volvió a Japón a correr con la antorcha olímpica junto al campo donde estuvo preso.\n\n📂 SUPERVIVENCIA · GUERRA\n\nMándaselo a alguien que no se lo vaya a creer.\n\n¿Tú qué habrías hecho: SALTAR AL AGUA o QUEDARTE EN LA BALSA? 👇\n\n#pasodeverdad #historiasreales #supervivencia #zamperini #unbroken #segundaguerramundial #historia #sabiasque",
+   "fuentes": "History.com (8 things about Louis Zamperini), The Week (extracto de Unbroken), Explorersweb, Stars and Stripes (26-01-1998, antorcha en Naoetsu)",
+   "duracion_s": 60.4,
+   "estado": "pendiente",
+   "seccion": "A_pasodeverdad",
+   "estilo": "toon",
+   "no_antes_de": "2026-12-10",
+   "cta": "Mándaselo a alguien que no se lo vaya a creer (tras el giro) + segundo giro + dilema A/B",
+   "gancho": "contradicción"
+  },
+  {
    "id": "PV42",
    "titulo": "¿Tienes este tendón? (pruébalo)",
    "video": "videos/PV42_Pruebalo_palmar_largo.mp4",
