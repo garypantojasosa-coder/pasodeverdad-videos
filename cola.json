@@ -360,6 +360,22 @@
    "hora_objetivo": "18:00"
   },
   {
+   "id": "PV65",
+   "titulo": "Quiso bombardear Japón con murciélagos… y quemó su propia base",
+   "video": "videos/PV65_Murcielagos_bomba.mp4",
+   "portada": "portadas/PV65_portada.jpg",
+   "hora_objetivo": "10:00",
+   "caption": "Estados Unidos quiso bombardear Japón con murciélagos… y quemó su propia base 🦇🔥\n\n7 de diciembre de 1941. Un dentista, Lytle Adams, visita unas cuevas de Nuevo México llenas de millones de murciélagos y oye en la radio el ataque a Pearl Harbor. Su idea: pegar a cada murciélago una bombita incendiaria, meter unos mil en una bomba y soltarlos sobre las casas de madera de Japón. El presidente Roosevelt lo aprobó. En mayo de 1943, en la base de Carlsbad, unos murciélagos armados se escaparon… y se escondieron en los edificios de su propia base, que ardió. Gastaron unos 2 millones de dólares y ni un solo murciélago llegó nunca a Japón.\n\n📂 PASÓ DE VERDAD · GUERRA\n\nMándaselo a alguien que no se lo vaya a creer.\n\n¿Tú qué habrías hecho: APROBARLO o REÍRTE? 👇\n\n#pasodeverdad #historiasreales #segundaguerramundial #murcielagos #proyectoxray #historia #sabiasque #curiosidades",
+   "fuentes": "Wikipedia (Bat bomb), Task & Purpose (bat bombs burned base), U.S. Army (Bats over Tokyo), AFTC Test History",
+   "duracion_s": 59.8,
+   "estado": "pendiente",
+   "seccion": "A_pasodeverdad",
+   "estilo": "toon",
+   "no_antes_de": "2026-12-10",
+   "cta": "Mándaselo a alguien que no se lo vaya a creer (tras el giro) + segundo giro + dilema A/B",
+   "gancho": "contradicción"
+  },
+  {
    "id": "PV42",
    "titulo": "¿Tienes este tendón? (pruébalo)",
    "video": "videos/PV42_Pruebalo_palmar_largo.mp4",

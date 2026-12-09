@@ -41,6 +41,7 @@ const DEFS=`<defs>
 <linearGradient id="g_wallw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a4a3a"/><stop offset="1" stop-color="#2e241c"/></linearGradient>
 <linearGradient id="g_hosp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe6e0"/><stop offset="1" stop-color="#8fb3ab"/></linearGradient>
 <linearGradient id="g_floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3040"/><stop offset="1" stop-color="#1a1424"/></linearGradient>
+<linearGradient id="g_sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b878"/><stop offset="1" stop-color="#b07a4a"/></linearGradient>
 <linearGradient id="g_wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#5a3a22"/></linearGradient>
 <linearGradient id="g_beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7ff7ff" stop-opacity="0"/><stop offset=".5" stop-color="#e8ffff"/><stop offset="1" stop-color="#7ff7ff" stop-opacity="0"/></linearGradient>
 <radialGradient id="g_lamp" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#ffe7a3" stop-opacity=".8"/><stop offset=".6" stop-color="#ffb35a" stop-opacity=".22"/><stop offset="1" stop-color="#ff9a40" stop-opacity="0"/></radialGradient>
