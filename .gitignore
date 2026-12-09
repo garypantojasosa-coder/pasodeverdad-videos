@@ -14,3 +14,4 @@ motor/v3_toon/t*/*.jpg
 motor/v3_toon/out/
 motor/v3_toon/chk/
 motor/v3_toon/logs/
+motor/v3_toon/chk*/
