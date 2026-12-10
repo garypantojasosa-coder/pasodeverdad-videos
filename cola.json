@@ -408,6 +408,22 @@
    "gancho": "contradicción (enemigo que hace lo contrario, supervivencia en el mar)"
   },
   {
+   "id": "PV72",
+   "titulo": "Soldados americanos y alemanes lucharon juntos… contra las SS",
+   "video": "videos/PV72_Castillo_Itter.mp4",
+   "portada": "portadas/PV72_portada.jpg",
+   "hora_objetivo": "22:00",
+   "caption": "En 1945, soldados americanos y alemanes lucharon juntos… contra las SS 🏰\n\n5 de mayo de 1945, castillo de Itter, en los Alpes austriacos. Allí los nazis tenían presos a franceses muy importantes: dos ex primeros ministros, generales, la hermana de De Gaulle y un campeón de tenis. Los guardias huyen y las SS vienen a por ellos. Un oficial alemán que ya no obedece a los nazis, el mayor Sepp Gangl, va a buscar a los americanos. Llega el teniente Jack Lee con un tanque Sherman y un puñado de soldados. Al amanecer, más de 100 soldados de las SS atacan: americanos, alemanes y los propios presos disparan desde las murallas. Les destrozan el tanque, se quedan sin balas… y el campeón de tenis salta la muralla y corre entre los enemigos a pedir ayuda.\n\nLa ayuda llegó a tiempo. Pero Gangl murió protegiendo a uno de los presos. Hoy es un héroe en Austria. La guerra en Europa terminó 3 días después.\n\n📂 PASÓ DE VERDAD · GUERRA\n\nMándaselo a alguien que no se lo vaya a creer.\n\n¿Tú qué habrías hecho: DEFENDER EL CASTILLO o HUIR? 👇\n\n#pasodeverdad #historiasreales #segundaguerramundial #castillodeitter #austria #historia #sabiasque #heroes",
+   "fuentes": "Wikipedia (Battle of Castle Itter; Josef Gangl), Encyclopaedia Britannica (Battle for Castle Itter), Task & Purpose",
+   "duracion_s": 62.7,
+   "estado": "pendiente",
+   "seccion": "A_pasodeverdad",
+   "estilo": "toon",
+   "no_antes_de": "2026-12-11",
+   "cta": "Mándaselo a alguien que no se lo vaya a creer (tras el giro) + segundo giro (Gangl muere protegiendo a un preso) + dilema A/B",
+   "gancho": "contradicción (enemigos que luchan juntos)"
+  },
+  {
    "id": "PV65",
    "titulo": "Quiso bombardear Japón con murciélagos… y quemó su propia base",
    "video": "videos/PV65_Murcielagos_bomba.mp4",
