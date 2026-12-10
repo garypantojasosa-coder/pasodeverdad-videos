@@ -392,6 +392,22 @@
    "gancho": "contradicción (fuga con engaño visible)"
   },
   {
+   "id": "PV71",
+   "titulo": "Un submarino alemán hundió este barco… y después rescató a los náufragos",
+   "video": "videos/PV71_Laconia.mp4",
+   "portada": "portadas/PV71_portada.jpg",
+   "hora_objetivo": "20:00",
+   "caption": "Un submarino alemán hundió este barco… y después rescató a los náufragos 🚢\n\nSeptiembre de 1942, en mitad del Atlántico. El capitán Werner Hartenstein torpedea el Laconia, un barco británico. Entre los náufragos oye gritos en italiano: a bordo iban casi 2.000 prisioneros italianos, sus propios aliados, y también mujeres y niños. Sale a la superficie y empieza a rescatar: unas 200 personas en la cubierta y 4 botes remolcados detrás. Manda un mensaje sin cifrar, en inglés, prometiendo no atacar a quien venga a ayudar, y cuelga la bandera de la Cruz Roja. Otros submarinos se unen. Al cuarto día aparece un bombardero americano… y ataca igualmente.\n\nLlegaron barcos franceses y más de 1.000 personas se salvaron. Pero desde ese día el almirante Dönitz prohibió a sus submarinos rescatar a nadie nunca más (la «Orden Laconia»).\n\n📂 SUPERVIVENCIA · GUERRA\n\nMándaselo a alguien que no se lo vaya a creer.\n\n¿Tú qué habrías hecho: RESCATARLOS o IRTE? 👇\n\n#pasodeverdad #historiasreales #segundaguerramundial #laconia #submarino #supervivencia #historia #sabiasque",
+   "fuentes": "Wikipedia (Laconia incident; Werner Hartenstein), uboat.net (The Laconia Incident), History.com (The Laconia is sunk)",
+   "duracion_s": 61.2,
+   "estado": "pendiente",
+   "seccion": "A_pasodeverdad",
+   "estilo": "toon",
+   "no_antes_de": "2026-12-11",
+   "cta": "Mándaselo a alguien que no se lo vaya a creer (tras el giro) + segundo giro (Orden Laconia) + dilema A/B",
+   "gancho": "contradicción (enemigo que hace lo contrario, supervivencia en el mar)"
+  },
+  {
    "id": "PV65",
    "titulo": "Quiso bombardear Japón con murciélagos… y quemó su propia base",
    "video": "videos/PV65_Murcielagos_bomba.mp4",
