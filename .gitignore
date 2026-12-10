@@ -15,3 +15,8 @@ motor/v3_toon/out/
 motor/v3_toon/chk/
 motor/v3_toon/logs/
 motor/v3_toon/chk*/
+motor/v4_explicador/t*/frames*/
+motor/v4_explicador/t*/voz/
+motor/v4_explicador/t*/prev/
+motor/v4_explicador/t*/*.jpg
+motor/v4_explicador/__pycache__/

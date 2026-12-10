@@ -18,3 +18,11 @@ Se usa en 2 de los 4 videos diarios (sección `G_curiosidad`, `estilo: explicado
 
 ## Cierre
 - Giro final (dato que nadie espera) + «Mándaselo a alguien que tampoco lo sabía» + pregunta corta («¿Lo sabías? SÍ o NO»).
+
+## Motor (hecho el 10-12-2026, primera tanda PV73 y PV74)
+- `lib.js` + `player.html`: render(t) en SVG 1080x1920. Cada video: `DIR/vN.js` con `SCENES=[{at,label,big,hi,dark,draw(p,lt),z,cx,cy}]`, `HOOK={end}`, `CHIP`, `SHAKES`.
+  Ayudas de dibujo: D (trazo que se dibuja), C, R, arrow, check, cross, doc, share, btn, rain, ring, tx, mono.
+- Flujo: voz (ElevenLabs) → `creative_transcribe_audio` → `DIR/wN.json` → `python3 tighten.py DIR N` → `DIR/repl.json` → `python3 prep.py DIR N 1.06 1.6`
+  → `python3 shot.py DIR N preview t1 t2…` (revisar con `sheet.py`) → render en paralelo `shot.py DIR N part k 4` → `python3 mix.py DIR N lab salida.mp4`
+  → portada `python3 cover.py DIR N 0 'L1|L2|L3' PALABRA salida.jpg DY` (DY baja el dibujo para que no lo tape el título).
+- OJO con TW(): busca por prefijo y sin signos, así que «¿Tú», «Y», «En» encuentran palabras anteriores; ancla las escenas en palabras únicas.
