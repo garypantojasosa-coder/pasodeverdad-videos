@@ -164,3 +164,4 @@
 - La tanda del 08-12 a edad final suma 3.884 (+78 % frente al 01-12): repetir su mezcla (10:00 curiosidad de guerra, 18:00 fuga con engaño, 22:00 enemigo que hace lo contrario).
 - Apify sin saldo (0,31 $) el 10-12: competencia por WebSearch.
 - TW(): «¿Tú» encuentra antes «túneles»; para la pregunta final usar TW('habrías')-.45. «Americanos» y «presos» repetidos: contar el nth con la lista de palabras.
+- 10-12 (10:00): confirmado con datos sin caché que el día sin Reel (09-12) cae a 885 vistas (−77 %), 38 cuentas que interactúan (−72 %): el peor día desde el 26-11. Por franja desde el 01-12 a edad final: 18:00 = 937, 10:00 = 539, 22:00 = 423, 20:00 = 362; sección A = 615 de media (26 Reels). create_comment y create_story funcionaron los dos a las 10:00 del 10-12 (PV65), primera story a las 10:00 desde el 05-12. (10-12, 10:00)
