@@ -1,5 +1,10 @@
 # Producción diaria — PASÓ DE VERDAD
 
+> **CAMBIO DEL 09-12-2026 (decidido por el usuario; manda sobre lo de abajo):** cada día se producen **2 curiosidades cotidianas
+> en estilo EXPLICADOR blanco y negro** (`motor/v4_explicador/LEEME.md`, sección `G_curiosidad`, `estilo: explicador`) y **2 historias
+> reales en estilo toon** (`motor/v3_toon`). Reparto: 10:00 curiosidad · 18:00 historia · 20:00 curiosidad · 22:00 historia
+> (las historias van a las dos franjas más fuertes). Comparar las dos secciones a la misma edad.
+
 Objetivo: **4 videos nuevos al día** (se publican 4: 10, 14, 18 y 22 h), listos en la cola de Instagram (`cola.json`) antes de las 10:00 (hora de Canarias),
 y enviados al usuario con portada, título y descripción para que los suba a TikTok y otras redes.
 Calidad por encima de todo: cada video debe poder hacerse viral.
