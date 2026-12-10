@@ -156,3 +156,11 @@
 - Un segundo giro que une a dos personas al final (carta de Stigler en 1990, informe de Pilecki en el coche de Piechowski) da los mejores likes/100 del día (3,4 y 4,3) y los 2 únicos compartidos. Usarlo como cierre siempre que la historia lo tenga. (09-12, 10:00)
 - 09-12: primera franja de las 10:00 sin publicar por falta de tanda (la producción del 08-12 no se ejecutó). La cola necesita un colchón: al menos 1 video A (toon) pendiente sin fecha además de la tanda del día siguiente. (09-12, 10:00)
 - Piechowski (18:00 del 08-12) pasa de 634 vistas a 16 h a 1.273 a 24 h y llega a 10 guardados (récord de la cuenta en 14 días): fuga con engaño visible + segundo giro que une a dos personas es el formato más guardado. Las 18:00 siempre se juzgan a 24 h. (09-12, 18:00)
+
+## 10-12-2026
+- Sin Reel nuevo la cuenta se hunde: 09-12 = 884 vistas (−77 % frente al 08-12). Los Reels viejos no sostienen la cuenta. REGLA: nunca un día sin publicar; si falla la producción, publicar una reserva A.
+- Toon frente a papel (16 Reels cada uno, edad final): 729 frente a 401 vistas de media (+82 %). El toon es bimodal (1.180–1.500 o 120–300): decide el tema/gancho, no el dibujo.
+- REGLA (falla 3 noches): supervivencia «pura» a las 20:00 (Alvarenga 137, Shackleton 3/3 292, Baalsrud 176). Desde el 11-12 las 20:00 llevan supervivencia con un giro de «enemigo que hace lo contrario» (Laconia) o una fuga con engaño.
+- La tanda del 08-12 a edad final suma 3.884 (+78 % frente al 01-12): repetir su mezcla (10:00 curiosidad de guerra, 18:00 fuga con engaño, 22:00 enemigo que hace lo contrario).
+- Apify sin saldo (0,31 $) el 10-12: competencia por WebSearch.
+- TW(): «¿Tú» encuentra antes «túneles»; para la pregunta final usar TW('habrías')-.45. «Americanos» y «presos» repetidos: contar el nth con la lista de palabras.
