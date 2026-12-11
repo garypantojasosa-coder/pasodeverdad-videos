@@ -360,6 +360,38 @@
       "hora_objetivo": "18:00"
     },
     {
+      "id": "PV75",
+      "titulo": "¿Para qué sirve el agujerito junto a la cámara de tu móvil?",
+      "video": "videos/PV75_Agujerito_movil.mp4",
+      "portada": "portadas/PV75_portada.jpg",
+      "hora_objetivo": "10:00",
+      "caption": "Ese agujerito junto a la cámara de tu móvil no es un fallo… es una oreja 📱\n\nEs un micrófono. Y no es el único: un iPhone tiene 4 (dos abajo, uno arriba y este, detrás). El de detrás es el que recoge el sonido de lo que grabas en vídeo. Y en muchos móviles, durante las llamadas, trabaja en equipo con el de abajo: uno oye sobre todo tu voz y el otro el ruido de la calle, y el móvil compara los dos para quitar el ruido. Por eso, si la funda lo tapa, tus vídeos se oyen peor.\n\n📂 PASÓ DE VERDAD · CURIOSIDADES\n\nMándaselo a alguien que pensaba que era un fallo.\n\n¿Lo sabías? Responde SÍ o NO 👇\n\n#pasodeverdad #curiosidades #movil #iphone #sabiasque #tecnologia #trucos",
+      "fuentes": "SlashGear (What is the tiny hole next to the iPhone camera, 2025), soporte oficial de Xiaomi (micrófono de cancelación de ruido junto a la cámara trasera)",
+      "duracion_s": 44.1,
+      "estado": "pendiente",
+      "seccion": "G_curiosidad",
+      "estilo": "explicador",
+      "no_antes_de": "2026-12-12",
+      "cta": "Mándaselo a alguien que pensaba que era un fallo + pregunta SÍ/NO",
+      "gancho": "contradicción con el objeto en la mano (no es un fallo… es una oreja)"
+    },
+    {
+      "id": "PV77",
+      "titulo": "¿Para qué sirven los puntitos negros del parabrisas?",
+      "video": "videos/PV77_Puntitos_parabrisas.mp4",
+      "portada": "portadas/PV77_portada.jpg",
+      "hora_objetivo": "20:00",
+      "caption": "Estos puntitos negros de tu parabrisas no son de adorno… ayudan a sujetar el cristal 🚗\n\nLa franja negra del borde es pintura cerámica horneada en el vidrio (se llama «frit»). El parabrisas va pegado al coche con un adhesivo muy fuerte que el sol estropea: la franja le hace sombra y, como es rugosa, el pegamento agarra mejor. ¿Y los puntitos? El negro se calienta mucho más que el cristal; si la franja cortara de golpe, el vidrio se calentaría de forma desigual y podría deformarse o rajarse. Los puntos hacen el cambio poco a poco. Y los de detrás del retrovisor tapan el sol justo donde no llegan los parasoles.\n\n📂 PASÓ DE VERDAD · CURIOSIDADES\n\nMándaselo a alguien que pensaba que eran de adorno.\n\n¿Lo sabías? Responde SÍ o NO 👇\n\n#pasodeverdad #curiosidades #coches #parabrisas #sabiasque #motor #trucos",
+      "fuentes": "Jalopnik (What those little dots on your windshield are, con nota de un ingeniero de Pittsburgh Glass Works), Hackaday (Tech in plain sight: windshield frit, 2024)",
+      "duracion_s": 50.9,
+      "estado": "pendiente",
+      "seccion": "G_curiosidad",
+      "estilo": "explicador",
+      "no_antes_de": "2026-12-12",
+      "cta": "Mándaselo a alguien que pensaba que eran de adorno + pregunta SÍ/NO",
+      "gancho": "contradicción con objeto cotidiano (no son de adorno… sujetan el cristal)"
+    },
+    {
       "id": "PV69",
       "titulo": "Un submarino de Hitler se hundió… por culpa de un váter",
       "video": "videos/PV69_Submarino_vater.mp4",
