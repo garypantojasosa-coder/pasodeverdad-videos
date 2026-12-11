@@ -157,3 +157,9 @@ Ejemplo completo: `motor/story_spencer.py`.
 - repl.json: no fusionar frases largas en un solo token («20 de junio de 1942» no cabe en una línea de subtítulos); sustituir palabra a palabra.
 - `TW()` compara con el texto que dijo la voz (raw): usar la grafía fonética («Pilétski», «Vóitek») y añadirla también a KEY para que salga en amarillo.
 - Objetos nuevos en los vN.js: `bear()` (oso con gorra/uniforme, v61), `car()` coche de época de perfil con cabezas y conductor asomado, `barrier()` (v62), `reindeer()`, `sled()`, `knife()` (v63), `b17()` con estrella de EE. UU., `bf109()`, `cockpit()` (v64).
+
+## 3l. Tanda del 12-12 (`motor/v4_explicador/t1212/`, `motor/v3_toon/t1212/`)
+- Explicador: PV75 (agujerito del móvil) y PV77 (puntitos del parabrisas). Objetos nuevos en los vN.js: `phoneBack/phoneFront/micDot/arcsIn/wave(voice|noise|mix)/eraser/truck` (v75), `shield` (parabrisas con banda y puntos), `section` (corte cristal-pegamento-chapa), `strip`, `graph(step|ramp)`, `crack`, `visors` (v77).
+- Zoom al detalle en el gancho: `clipTop:600–620` y el detalle centrado en y≈1050 (si no, el dibujo pisa el titular).
+- Toon: `UST()` (sello en coordenadas de pantalla vía `UIBUF`) en v76/v78; `colditz()`, `gate()`, `stage()`, `trainNight()`, `swissFlag()`, `cellDoor()`, `docs()` (v76); `forest()`, `cabin()`, `interior()`, `xtree()`, `soupPot()`, `woodpile()`, `mapSheet()` (v78).
+- En repl.json no pongas la puntuación en el destino (prep.py ya la copia: «cuatro.»→«4.»), y no juntes nombre y apellido en un solo token si es largo (el zoom de la palabra actual lo hace pisar la siguiente).
