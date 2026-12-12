@@ -360,6 +360,22 @@
       "hora_objetivo": "18:00"
     },
     {
+      "id": "PV79",
+      "titulo": "¿Para qué son las rayitas del borde de tus monedas?",
+      "video": "videos/PV79_Rayitas_monedas.mp4",
+      "portada": "portadas/PV79_portada.jpg",
+      "hora_objetivo": "10:00",
+      "caption": "Las rayitas del borde de tus monedas no son para agarrarlas mejor… son una trampa para ladrones 🪙\n\nHace siglos las monedas eran de plata y oro de verdad, y había quien limaba un poquito el borde de cada una para quedarse el metal. La solución: rayitas en el canto. Si faltaban, alguien la había limado. En Inglaterra, quien persiguió a esos «recortadores» fue Isaac Newton, que dirigía la Casa de la Moneda. Hoy las monedas ya no son de plata… pero cada euro tiene un borde distinto (la de 20 céntimos, 7 muescas; la de 1 euro, rayas con 3 tramos lisos) para que una persona ciega sepa cuál es solo con tocarla.\n\n📂 PASÓ DE VERDAD · CURIOSIDADES\n\nMándaselo a alguien que siempre paga con monedas.\n\n¿Lo sabías? Responde SÍ o NO 👇\n\n#pasodeverdad #curiosidades #monedas #euro #sabiasque #isaacnewton #historia",
+      "fuentes": "BCE (Euro para personas con discapacidad visual: bordes de cada moneda), Perth Mint (How Isaac Newton helped shape our coins), Universidad de Oxford (Newton and the Mint)",
+      "duracion_s": 50.8,
+      "estado": "pendiente",
+      "seccion": "G_curiosidad",
+      "estilo": "explicador",
+      "no_antes_de": "2026-12-13",
+      "cta": "Mándaselo a alguien que siempre paga con monedas + pregunta SÍ/NO",
+      "gancho": "contradicción con objeto en la mano + respuesta en 2 capas (ladrones → Newton → giro: personas ciegas)"
+    },
+    {
       "id": "PV75",
       "titulo": "¿Para qué sirve el agujerito junto a la cámara de tu móvil?",
       "video": "videos/PV75_Agujerito_movil.mp4",
