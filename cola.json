@@ -376,6 +376,22 @@
       "gancho": "contradicción con objeto en la mano + respuesta en 2 capas (ladrones → Newton → giro: personas ciegas)"
     },
     {
+      "id": "PV81",
+      "titulo": "¿Para qué es la rejilla de la puerta de tu microondas?",
+      "video": "videos/PV81_Rejilla_microondas.mp4",
+      "portada": "portadas/PV81_portada.jpg",
+      "hora_objetivo": "20:00",
+      "caption": "La rejilla de la puerta de tu microondas no está para que veas la comida… es un escudo 🛡️\n\nEl microondas calienta con unas ondas que hacen vibrar el agua de la comida. Esas ondas miden unos 12 centímetros, y los agujeros de la rejilla apenas 1 o 2 milímetros: las ondas no caben, rebotan y se quedan dentro. La luz es muchísimo más pequeña y pasa sin problema, por eso puedes mirar sin que salgan las ondas. Y lo curioso: trabajan casi en la misma frecuencia que el wifi de 2,4 GHz, por eso a veces el wifi va más lento mientras calientas la leche.\n\n📂 PASÓ DE VERDAD · CURIOSIDADES\n\nMándaselo a alguien que se queda mirando el microondas.\n\n¿Lo sabías? Responde SÍ o NO 👇\n\n#pasodeverdad #curiosidades #microondas #wifi #sabiasque #ciencia #cocina",
+      "fuentes": "Mental Floss (The mesh grating on your microwave is a safety feature), Tasting Table (The reason your microwave door has a mesh grating), Gizmodo y SlashGear (interferencias del microondas con el wifi de 2,4 GHz)",
+      "duracion_s": 43.5,
+      "estado": "pendiente",
+      "seccion": "G_curiosidad",
+      "estilo": "explicador",
+      "no_antes_de": "2026-12-13",
+      "cta": "Mándaselo a alguien que se queda mirando el microondas + pregunta SÍ/NO",
+      "gancho": "contradicción con objeto cotidiano en el fotograma 0 (no es para mirar… es un escudo) + giro final del wifi"
+    },
+    {
       "id": "PV75",
       "titulo": "¿Para qué sirve el agujerito junto a la cámara de tu móvil?",
       "video": "videos/PV75_Agujerito_movil.mp4",
