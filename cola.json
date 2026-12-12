@@ -409,6 +409,23 @@
       "gancho": "contradicción con objeto cotidiano en el fotograma 0 (no es para mirar… es un escudo) + giro final del wifi"
     },
     {
+      "id": "PV82",
+      "titulo": "Este piloto bombardeó Estados Unidos… y 20 años después les regaló su espada",
+      "video": "videos/PV82_Fujita_espada.mp4",
+      "portada": "portadas/PV82_portada.jpg",
+      "hora_objetivo": "22:00",
+      "caption": "Este piloto japonés bombardeó Estados Unidos… y 20 años después volvió para regalarles su espada ⚔️\n\nSeptiembre de 1942. El submarino japonés I-25 sale a la superficie frente a Oregón y en su cubierta montan un pequeño hidroavión. Lo pilota Nobuo Fujita, con una misión: lanzar bombas incendiarias para quemar los bosques. Es el único piloto enemigo que bombardeó el territorio continental de Estados Unidos en toda la guerra. Pero la noche antes había llovido: el fuego apenas prendió y los guardas forestales lo apagaron. En 1962, el pueblo de Brookings le invitó, aunque no todos le querían allí. Fujita llegó con la espada de su familia, de 400 años, y se la regaló al pueblo. Volvió más veces, plantó un árbol donde cayó su bomba… y hoy parte de sus cenizas descansan en ese bosque.\n\n📂 PASÓ DE VERDAD · GUERRA\n\nMándaselo a alguien que no se lo vaya a creer.\n\n¿Tú le habrías perdonado? Responde SÍ o NO 👇\n\n#pasodeverdad #historiasreales #segundaguerramundial #japon #oregon #historia #sabiasque",
+      "fuentes": "Wikipedia (Nobuo Fujita; Lookout Air Raids), Mental Floss (How the man who bombed Oregon became an honorary citizen), Stars and Stripes (2023), CBS News (When Japan attacked Oregon)",
+      "duracion_s": 55.3,
+      "estado": "pendiente",
+      "seccion": "A_pasodeverdad",
+      "estilo": "toon",
+      "serie": "ENEMIGOS QUE HICIERON LO CONTRARIO",
+      "no_antes_de": "2026-12-13",
+      "cta": "Mándaselo a alguien que no se lo vaya a creer (tras el giro) + dilema SÍ, PERDONO / NO",
+      "gancho": "protagonista + contradicción en la frase 1 (nunca la fecha) — enemigo que hace lo contrario"
+    },
+    {
       "id": "PV75",
       "titulo": "¿Para qué sirve el agujerito junto a la cámara de tu móvil?",
       "video": "videos/PV75_Agujerito_movil.mp4",
