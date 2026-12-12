@@ -163,3 +163,8 @@ Ejemplo completo: `motor/story_spencer.py`.
 - Zoom al detalle en el gancho: `clipTop:600–620` y el detalle centrado en y≈1050 (si no, el dibujo pisa el titular).
 - Toon: `UST()` (sello en coordenadas de pantalla vía `UIBUF`) en v76/v78; `colditz()`, `gate()`, `stage()`, `trainNight()`, `swissFlag()`, `cellDoor()`, `docs()` (v76); `forest()`, `cabin()`, `interior()`, `xtree()`, `soupPot()`, `woodpile()`, `mapSheet()` (v78).
 - En repl.json no pongas la puntuación en el destino (prep.py ya la copia: «cuatro.»→«4.»), y no juntes nombre y apellido en un solo token si es largo (el zoom de la palabra actual lo hace pisar la siguiente).
+
+## 3m. Tanda del 13-12 (`motor/v4_explicador/t1312/`, `motor/v3_toon/t1312/`)
+- Explicador «en capas» (tras 2 fallos del formato pregunta→respuesta): gancho con contradicción en letras grandes en el fotograma 0, primera respuesta en el gancho, dato fuerte guardado para el 60–70 % con aviso en voz («Pero aquí viene lo mejor») y una persona/consecuencia visible en el centro. PV79 monedas, PV81 microondas.
+- Antes de renderizar, previsualiza TODAS las escenas en una hoja (`sheet.py`): si un `TW()` encuentra una palabra anterior (prefijo), esa escena tapa a todas las siguientes.
+- Explicador a tempo 1,06 + tighten; toon a 1,03 + tighten (56 s). Con 2 CPU, el render de un video tarda ~4–6 min con 2 procesos.
