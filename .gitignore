@@ -22,3 +22,4 @@ motor/v4_explicador/t*/*.jpg
 motor/v4_explicador/__pycache__/
 motor/v3_toon/t*/*.mp4
 motor/v4_explicador/t*/*.mp4
+motor/v4_explicador/out/

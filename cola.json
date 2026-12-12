@@ -376,6 +376,23 @@
       "gancho": "contradicción con objeto en la mano + respuesta en 2 capas (ladrones → Newton → giro: personas ciegas)"
     },
     {
+      "id": "PV80",
+      "titulo": "Se escaparon de la cárcel más segura del mundo… y dejaron en la cama cabezas falsas",
+      "video": "videos/PV80_Alcatraz_cabezas.mp4",
+      "portada": "portadas/PV80_portada.jpg",
+      "hora_objetivo": "18:00",
+      "caption": "Se escaparon de la cárcel más segura del mundo… y dejaron en la cama cabezas falsas 🛏️\n\n1962. Alcatraz, una isla rodeada de agua helada y corrientes de la que oficialmente nadie había logrado escapar. Frank Morris y los hermanos John y Clarence Anglin agujerearon la rejilla de ventilación de sus celdas con un taladro hecho con el motor de una aspiradora y taparon los agujeros con cartón. Fabricaron cabezas con yeso, pintura y pelo de verdad, y con más de 50 chubasqueros cosieron una balsa. La noche del 11 de junio dejaron las cabezas en la cama, subieron al tejado, bajaron al agua… y desaparecieron. Por la mañana, un guardia tocó una cabeza y rodó al suelo. Nunca los encontraron: el caso sigue abierto.\n\n📂 PASÓ DE VERDAD · FUGAS\n\nMándaselo a alguien que no se lo vaya a creer.\n\n¿Tú qué crees: llegaron a tierra o no? 👇\n\n#pasodeverdad #historiasreales #alcatraz #fuga #misterio #historia #sabiasque",
+      "fuentes": "FBI (Famous cases: Alcatraz Escape), History.com (Escape from Alcatraz, June 11, 1962), National Park Service (Alcatraz escapes)",
+      "duracion_s": 56.4,
+      "estado": "pendiente",
+      "seccion": "A_pasodeverdad",
+      "estilo": "toon",
+      "serie": "FUGAS IMPOSIBLES",
+      "no_antes_de": "2026-12-13",
+      "cta": "Mándaselo a alguien que no se lo vaya a creer (tras el giro) + dilema LLEGARON / SE AHOGARON",
+      "gancho": "contradicción con objeto visible en el fotograma 0 (cabezas falsas en la cama) — fuga con engaño visible"
+    },
+    {
       "id": "PV81",
       "titulo": "¿Para qué es la rejilla de la puerta de tu microondas?",
       "video": "videos/PV81_Rejilla_microondas.mp4",
