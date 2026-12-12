@@ -23,3 +23,4 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 
 ## Registro de cambios
 - 12-12-2026: plan creado. Pasamos de 4 a 3 videos al día y se añaden YouTube y Facebook. Prueba del 12-12 publicada con éxito en YouTube (jLq1vDCSWQw) y Facebook.
+- 12-12-2026: el usuario eligió la voz **Brian** (Microsoft Edge, en-US-BrianMultilingualNeural, gratis) en lugar de Marcos. Script: motor/voz/voz_brian.py (voz procesada a −14 LUFS + tiempos de cada palabra para los subtítulos). Marcos (ElevenLabs) queda solo como respaldo si el servicio de Edge falla.
