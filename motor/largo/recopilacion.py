@@ -49,11 +49,11 @@ g = f"{work}/intro.txt"; open(g, "w").write(plan["intro_guion"])
 run(["python3", f"{ROOT}/motor/voz/voz_brian.py", g, f"{work}/intro.mp3", f"{work}/intro.json"])
 idur = dur(f"{work}/intro.mp3") + 0.6
 im = Image.new("RGBA", (1280, 720)); d = ImageDraw.Draw(im)
-L = plan["titulo_intro"]; y = 360 - len(L) * 52
+L = plan["titulo_intro"]; y = 360 - len(L) * 66
 for i, l in enumerate(L):
     s = 118
     while d.textlength(l, font=font(s)) > 1180: s -= 4
-    d.text((640, y), l, font=font(s), fill=(255, 210, 63) if i % 2 else (255, 253, 246), anchor="mt", stroke_width=9, stroke_fill=(26, 20, 36)); y += s * 1.0
+    d.text((640, y), l, font=font(s), fill=(255, 210, 63) if i % 2 else (255, 253, 246), anchor="mt", stroke_width=9, stroke_fill=(26, 20, 36)); y += s * 1.22
 im.save(f"{work}/intro.png")
 first = os.path.join(ROOT, plan["capitulos"][0]["video"])
 fc = (f"[0:v]scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,boxblur=30:2,eq=brightness=-0.3,"
