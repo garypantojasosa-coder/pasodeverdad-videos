@@ -1,0 +1,13 @@
+{"titulo_intro": ["9 FUGAS Y ENGAÑOS", "IMPOSIBLES CONTRA", "LOS NAZIS"],
+ "intro_guion": "Nueve personas engañaron a los nazis... y salieron vivas para contarlo. Espías dobles, disfraces, túneles, y hasta un bombardero robado. Todas son historias reales. Empezamos.",
+ "capitulos": [
+  {"id":"PV21","video":"videos/PV21_El_espia_que_aviso_de_Pearl_Harbor.mp4","titulo":"EL ESPÍA QUE AVISÓ DE PEARL HARBOR"},
+  {"id":"PV25","video":"videos/PV25_El_ladron_que_engano_a_Hitler.mp4","titulo":"EL LADRÓN QUE ENGAÑÓ A HITLER"},
+  {"id":"PV54","video":"videos/PV54_Betty_Pack_codigos.mp4","titulo":"LA ESPÍA DE LOS CÓDIGOS SECRETOS"},
+  {"id":"PV76","video":"videos/PV76_Neave_Colditz.mp4","titulo":"LA FUGA DEL CASTILLO DE COLDITZ"},
+  {"id":"PV70","video":"videos/PV70_Potro_de_madera.mp4","titulo":"EL CABALLO DE MADERA"},
+  {"id":"PV50","video":"videos/PV50_Pilecki_Auschwitz.mp4","titulo":"SE DEJÓ ATRAPAR PARA ENTRAR EN AUSCHWITZ"},
+  {"id":"PV62","video":"videos/PV62_Piechowski_fuga_Auschwitz.mp4","titulo":"FUGA DE AUSCHWITZ VESTIDOS DE SS"},
+  {"id":"PV66","video":"videos/PV66_Deviataev_bombardero.mp4","titulo":"ESCAPÓ ROBANDO UN BOMBARDERO"},
+  {"id":"PV58","video":"videos/PV58_Jan_Karski_guardia.mp4","titulo":"DISFRAZADO DE GUARDIA EN UN CAMPO NAZI"}
+ ]}
