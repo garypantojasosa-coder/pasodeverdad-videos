@@ -1,0 +1,51 @@
+{
+ "duracion": 560.5,
+ "capitulos": [
+  {
+   "id": "PV21",
+   "titulo": "EL ESPÍA QUE AVISÓ DE PEARL HARBOR",
+   "inicio": 14.0
+  },
+  {
+   "id": "PV25",
+   "titulo": "EL LADRÓN QUE ENGAÑÓ A HITLER",
+   "inicio": 85.4
+  },
+  {
+   "id": "PV54",
+   "titulo": "LA ESPÍA DE LOS CÓDIGOS SECRETOS",
+   "inicio": 156.7
+  },
+  {
+   "id": "PV76",
+   "titulo": "LA FUGA DEL CASTILLO DE COLDITZ",
+   "inicio": 213.7
+  },
+  {
+   "id": "PV70",
+   "titulo": "EL CABALLO DE MADERA",
+   "inicio": 268.7
+  },
+  {
+   "id": "PV50",
+   "titulo": "SE DEJÓ ATRAPAR PARA ENTRAR EN AUSCHWITZ",
+   "inicio": 328.1
+  },
+  {
+   "id": "PV62",
+   "titulo": "FUGA DE AUSCHWITZ VESTIDOS DE SS",
+   "inicio": 390.67
+  },
+  {
+   "id": "PV66",
+   "titulo": "ESCAPÓ ROBANDO UN BOMBARDERO",
+   "inicio": 445.33
+  },
+  {
+   "id": "PV58",
+   "titulo": "DISFRAZADO DE GUARDIA EN UN CAMPO NAZI",
+   "inicio": 504.13
+  }
+ ],
+ "mb": 79.7
+}

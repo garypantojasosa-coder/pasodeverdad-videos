@@ -19,8 +19,18 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 - Formatos en prueba (uno de cada al día, días 1–4): historia_corta, que_pasaria_si, tu_cerebro. Desde el día 5, el ganador ocupa 2 de 3 huecos; el que pierda 2 días seguidos se sustituye.
 - Métrica principal: compartidos por cada 1.000 vistas. Después retención y skip rate.
 - YouTube extra: hasta 7 Shorts más al día con videos antiguos nunca subidos a YouTube, si los datos de YouTube lo justifican.
-- Créditos de voz: ~17.500 caracteres hasta el 25-12-2026 → máx. 1.300 al día.
+- Voz: Brian (gratis, sin límite). ElevenLabs solo de respaldo.
 
 ## Registro de cambios
 - 12-12-2026: plan creado. Pasamos de 4 a 3 videos al día y se añaden YouTube y Facebook. Prueba del 12-12 publicada con éxito en YouTube (jLq1vDCSWQw) y Facebook.
 - 12-12-2026: el usuario eligió la voz **Brian** (Microsoft Edge, en-US-BrianMultilingualNeural, gratis) en lugar de Marcos. Script: motor/voz/voz_brian.py (voz procesada a −14 LUFS + tiempos de cada palabra para los subtítulos). Marcos (ElevenLabs) queda solo como respaldo si el servicio de Edge falla.
+- 13-12-2026: primera tanda con las reglas nuevas (PV83 historia_corta, PV84 que_pasaria_si, PV85 tu_cerebro; 31–32 s, bucle, CTA a una persona concreta), para el 14-12. Orden en la cola = orden de publicación: 13:00 PV84, 18:00 PV83, 21:30 PV85 (el más compartible).
+- 13-12-2026: dato clave de 14 días: curiosidades de objeto/cuerpo = 2,57 compartidos por 1.000 vistas; historias de guerra = 0,39 (6,6× menos), aunque las historias tienen más vistas (733 frente a 500) y más guardados. Hipótesis: tu_cerebro y que_pasaria_si ganarán en compartidos; historia_corta en vistas. Se decide con los datos del 14 al 17-12.
+- 13-12-2026: YouTube Shorts extra = 0 hoy. Los 2 Shorts del 12-12 tienen 1–2 vistas y el canal 0 suscriptores; la condición del usuario (YouTube funcionando mejor que Instagram) no se cumple. Revisar el 15-12 cuando haya datos de Analytics.
+- 13-12-2026: primer video largo (recopilación «9 fugas y engaños imposibles contra los nazis», 16:9, ~9,5 min) programado para el 14-12 a las 16:00. Registro en largos.json.
+- 13-12-2026: Facebook arranca: 659 impresiones el 12-12 (antes ~1). PV78 Vincken, el peor en Instagram (147), fue el mejor en Facebook (338): el público de Facebook responde mejor a las historias emotivas largas. Vigilar.
+
+## Marcador de formatos (compartidos por 1.000 vistas / retención) — se rellena desde el 15-12
+| Día | historia_corta | que_pasaria_si | tu_cerebro |
+|---|---|---|---|
+| 14-12 | PV83 | PV84 | PV85 |
