@@ -1,0 +1,13 @@
+{"titulo_intro": ["9 HISTORIAS DE LA", "SEGUNDA GUERRA MUNDIAL", "QUE PARECEN MENTIRA"],
+ "intro_guion": "Un oficial alemán que salvó a un pianista judío. Un soldado que fue a la guerra con espada y arco. Y un submarino hundido... por un váter. Nueve historias de la Segunda Guerra Mundial que parecen mentira. Todas son reales. Empezamos.",
+ "capitulos": [
+  {"id":"PV68","video":"videos/PV68_Hosenfeld_pianista.mp4","titulo":"EL OFICIAL ALEMÁN QUE SALVÓ AL PIANISTA"},
+  {"id":"PV57","video":"videos/PV57_Jack_Churchill_espada_arco.mp4","titulo":"A LA GUERRA CON ESPADA Y ARCO"},
+  {"id":"PV64","video":"videos/PV64_Stigler_Brown_escolta.mp4","titulo":"EL PILOTO QUE NO QUISO DISPARAR"},
+  {"id":"PV72","video":"videos/PV72_Castillo_Itter.mp4","titulo":"AMERICANOS Y ALEMANES, JUNTOS EN UN CASTILLO"},
+  {"id":"PV61","video":"videos/PV61_Wojtek_oso_soldado.mp4","titulo":"WOJTEK, EL OSO SOLDADO"},
+  {"id":"PV78","video":"videos/PV78_Nochebuena_Vincken.mp4","titulo":"LA TREGUA DE NOCHEBUENA EN UNA CABAÑA"},
+  {"id":"PV56","video":"videos/PV56_Alkemade_sin_paracaidas.mp4","titulo":"CAYÓ 5.500 METROS SIN PARACAÍDAS"},
+  {"id":"PV69","video":"videos/PV69_Submarino_vater.mp4","titulo":"EL SUBMARINO HUNDIDO POR UN VÁTER"},
+  {"id":"PV71","video":"videos/PV71_Laconia.mp4","titulo":"EL SUBMARINO QUE RESCATÓ A SUS VÍCTIMAS"}
+ ]}

@@ -30,7 +30,14 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 - 13-12-2026: primer video largo (recopilación «9 fugas y engaños imposibles contra los nazis», 16:9, ~9,5 min) programado para el 14-12 a las 16:00. Registro en largos.json.
 - 13-12-2026: Facebook arranca: 659 impresiones el 12-12 (antes ~1). PV78 Vincken, el peor en Instagram (147), fue el mejor en Facebook (338): el público de Facebook responde mejor a las historias emotivas largas. Vigilar.
 
+- 14-12-2026: Windsor inestable (Facebook sin datos, YouTube Analytics hasta el 11-12, Instagram con métricas a 0 en varios posts). Instagram 13-12: 2.818 vistas (−19 %), 0 compartidos en los 3 Reels del plan antiguo. Alcatraz (fuga, 18:00) 1.294 vistas pero 30 % de retención en 56 s.
+- 14-12-2026: tanda del 15-12 (PV86 que_pasaria_si 13:00, PV87 tu_cerebro 18:00, PV88 historia_corta 21:30), 27,6–30,4 s. Se ROTAN las franjas respecto al 14-12 para separar el efecto del formato del de la hora. CTA a grupos («a tu grupo de amigos») en tu_cerebro.
+- 14-12-2026: YouTube Shorts extra = 0 otra vez: no hay datos de YouTube posteriores al 11-12 y el canal sigue sin vistas medibles; no se cumple la condición. Revisar el 15-12.
+- 14-12-2026: segundo largo («9 historias de la Segunda Guerra Mundial que parecen mentira»: Hosenfeld, Churchill, Stigler, Itter, Wojtek, Vincken, Alkemade, U-1206, Laconia) programado para el 15-12 a las 16:00.
+- 14-12-2026: idea para el 16-12 (competencia): probar un tu_cerebro de 15–20 s con poca voz; los videos de <15 s son los que más se comparten por vista en TikTok.
+
 ## Marcador de formatos (compartidos por 1.000 vistas / retención) — se rellena desde el 15-12
 | Día | historia_corta | que_pasaria_si | tu_cerebro |
 |---|---|---|---|
-| 14-12 | PV83 | PV84 | PV85 |
+| 14-12 | PV83 (18:00) | PV84 (13:00) | PV85 (21:30) |
+| 15-12 | PV88 (21:30) | PV86 (13:00) | PV87 (18:00) |

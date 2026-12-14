@@ -1,0 +1,51 @@
+{
+ "duracion": 524.9,
+ "capitulos": [
+  {
+   "id": "PV68",
+   "titulo": "EL OFICIAL ALEMÁN QUE SALVÓ AL PIANISTA",
+   "inicio": 16.53
+  },
+  {
+   "id": "PV57",
+   "titulo": "A LA GUERRA CON ESPADA Y ARCO",
+   "inicio": 72.93
+  },
+  {
+   "id": "PV64",
+   "titulo": "EL PILOTO QUE NO QUISO DISPARAR",
+   "inicio": 126.77
+  },
+  {
+   "id": "PV72",
+   "titulo": "AMERICANOS Y ALEMANES, JUNTOS EN UN CASTILLO",
+   "inicio": 181.77
+  },
+  {
+   "id": "PV61",
+   "titulo": "WOJTEK, EL OSO SOLDADO",
+   "inicio": 242.47
+  },
+  {
+   "id": "PV78",
+   "titulo": "LA TREGUA DE NOCHEBUENA EN UNA CABAÑA",
+   "inicio": 296.47
+  },
+  {
+   "id": "PV56",
+   "titulo": "CAYÓ 5.500 METROS SIN PARACAÍDAS",
+   "inicio": 352.93
+  },
+  {
+   "id": "PV69",
+   "titulo": "EL SUBMARINO HUNDIDO POR UN VÁTER",
+   "inicio": 410.13
+  },
+  {
+   "id": "PV71",
+   "titulo": "EL SUBMARINO QUE RESCATÓ A SUS VÍCTIMAS",
+   "inicio": 465.7
+  }
+ ],
+ "mb": 74.7
+}
