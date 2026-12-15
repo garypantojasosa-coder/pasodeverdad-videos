@@ -220,3 +220,10 @@
 - PV84 (que_pasaria_si, 32 s) publicado a las 13:00 del 14-12 en las tres redes sin fallos (IG 18088250195377699, YT YNaDx_rkAVw, FB 1503753669483152_122111294481569748) + comentario + historia. Primer short del plan nuevo. (14-12, 13:00)
 - PV84 (que_pasaria_si, 32 s, 13:00) a 5 h: 181 vistas en Instagram con 47 % de skip (media ~31 %) y 40 % de retención; 245 impresiones en Facebook. La pregunta hipotética en el fotograma 0 no frena el scroll como la contradicción con persona («Este hombre…»). Provisional hasta 24 h y Facebook. PV83 (Lustig) publicado a las 18:00 en las tres redes sin fallos + comentario abierto + historia. (14-12, 18:00)
 - PV84 (que_pasaria_si) a ~8,5 h: 295 impresiones en Facebook, sigue sin despegar en ninguna red (Instagram sin datos nuevos por caché de Windsor de 3,5 h). PV85 (tu_cerebro, cosquillas) publicado a las 21:30 en las tres redes sin fallos + comentario abierto + historia: los 3 formatos ya tienen su primer short para el marcador del 15-12. (14-12, 21:30)
+
+## 15-12-2026
+- 14-12 (primer día de shorts de 31 s con Brian): Instagram 1.101 vistas (−62 %), Facebook 4.401 impresiones (−59 %), 0 compartidos. PV84 226 / PV83 149 / PV85 173 vistas en IG; 339 / 31 / 371 impresiones en FB. Acortar de 56 a 31 s NO sube la retención en % (29–42 %): el abandono está en los primeros segundos. No juzgar la duración sin aislar voz y gancho.
+- Motor v3: el iris negro que lib.js mete al entrar en `finale()` rompe el bucle; con `var LOOPFIN=true;` en el vN.js desaparece. shot.py salta los fotogramas que ya existen: para rehacer un tramo basta con borrar esos jpg y volver a lanzar `part 0 1`.
+- Motor v3: con muchos personajes pequeños, `person()` escalado a 0,06–0,14 sobre un arco (`crowdOnGlobe` en t1612/v89.js) da sensación de multitud sin bajar mucho la velocidad de render.
+- Brian a +6 %: 108 palabras ≈ 36,4 s tras tighten 0,3 (PV90); 78–82 palabras ≈ 26,5–28 s.
+

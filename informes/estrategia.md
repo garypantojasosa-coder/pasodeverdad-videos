@@ -35,9 +35,14 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 - 14-12-2026: YouTube Shorts extra = 0 otra vez: no hay datos de YouTube posteriores al 11-12 y el canal sigue sin vistas medibles; no se cumple la condición. Revisar el 15-12.
 - 14-12-2026: segundo largo («9 historias de la Segunda Guerra Mundial que parecen mentira»: Hosenfeld, Churchill, Stigler, Itter, Wojtek, Vincken, Alkemade, U-1206, Laconia) programado para el 15-12 a las 16:00.
 - 14-12-2026: idea para el 16-12 (competencia): probar un tu_cerebro de 15–20 s con poca voz; los videos de <15 s son los que más se comparten por vista en TikTok.
+- 15-12-2026: **primer día del plan nuevo, malo en todo**: Instagram 1.101 vistas el 14-12 (−62 %), Facebook 4.401 impresiones (−59 %). Los 3 shorts de 31 s: 149–226 vistas en IG, 31–371 en FB y 0 compartidos (los de 56 s del 13-12: 556–1.321 en IG y 3.385–5.714 en FB). La retención en % no sube al acortar (29–42 %): la gente se va en los primeros segundos. Cambiaron a la vez duración, voz y gancho: no se puede separar aún.
+- 15-12-2026: tanda del 16-12: PV89 que_pasaria_si (13:00, 27 s), PV90 historia_corta de fuga a 37 s (18:00, la franja de las fugas), PV91 tu_cerebro (21:30, 28 s). Fotograma 0 con acción y persona en los tres; bucle sin iris negro al final.
+- 15-12-2026: YouTube Shorts extra = 0 (sin vistas medibles en YouTube). Tercer largo: «Sobrevivieron a lo imposible» (9 capítulos de supervivencia, incluye Shackleton 1–3), programado para el 16-12 a las 16:00.
+- 15-12-2026: si el 15-12 (PV86–88) repite cifras bajas, proponer al usuario una prueba A/B de voz (un short con Marcos) y volver a ~45–55 s en Facebook.
 
 ## Marcador de formatos (compartidos por 1.000 vistas / retención) — se rellena desde el 15-12
 | Día | historia_corta | que_pasaria_si | tu_cerebro |
 |---|---|---|---|
-| 14-12 | PV83 (18:00) | PV84 (13:00) | PV85 (21:30) |
+| 14-12 | PV83 (18:00): IG 149 · 0 comp. · 38 % · FB 31 | PV84 (13:00): IG 226 · 0 comp. · 42 % · FB 339 | PV85 (21:30): IG 173 · 0 comp. · 29 % · FB 371 |
 | 15-12 | PV88 (21:30) | PV86 (13:00) | PV87 (18:00) |
+| 16-12 | PV90 (18:00, 37 s) | PV89 (13:00) | PV91 (21:30) |
