@@ -34,3 +34,16 @@
 ## Pendiente de decisión (mañana, con los datos del 15-12)
 - Si PV86–88 también se quedan por debajo de ~300 vistas en Instagram: proponer al usuario probar **un** short con la voz de Marcos (ElevenLabs) frente a Brian para aislar el efecto de la voz, y volver a 45–55 s en Facebook si allí sigue hundido.
 - YouTube Shorts extra: 0 hoy (YouTube sigue sin vistas medibles; no se cumple la condición del usuario).
+
+## 18:00 (análisis rápido, datos de Windsor en caché)
+| Short | Edad | IG vistas | IG skip 3 s | IG visionado medio | IG compartidos | FB reproducciones | FB visionado |
+|---|---|---|---|---|---|---|---|
+| PV86 Tierra deja de girar (que_pasaria_si, 13:00, 30 s) | ~5 h | 138 | 38,5 % | 14,5 s (48 %) | 0 | 316 | 10,7 s |
+| *Ref. PV84 agujero en la Tierra (14-12, 13:00, 32 s)* | ~5 h | 181 | 47 % | 13,4 s (42 %) | 0 | 245 imp. | — |
+| *PV84 a ~29 h* | | 247 | 45,2 % | 13,0 s | 0 | 343 | 10,9 s |
+
+- PV86 mejora el arranque (skip 38,5 % frente a 45–47 % de los shorts del 14-12) y la retención en % (48 %, la mejor de un short nuevo), pero va por debajo en vistas a la misma edad (138 frente a 181) y 0 compartidos. Sigue lejos del ~31 % de skip del plan antiguo.
+- Facebook: PV86 316 reproducciones a 5 h, ya cerca de lo que hizo PV84 en un día (343). Monedas (13-12, 51 s) 5.719 y Alcatraz 5.151: los de ~55 s siguen ×15 en Facebook.
+- Compartidos de la semana en IG: 0 en los 5 shorts nuevos (0 por 1.000).
+- YouTube: sin cambio, 1–3 vistas por video en 7 días.
+- **Publicado PV87** (tu_cerebro, «dos narices», 27,6 s) a las 17:56 UTC en las tres redes sin fallos: IG 18122510450041297, YT 4q6YracYiFc, FB 1503753669483152_122111902941569748. Primer comentario abierto + historia publicados.

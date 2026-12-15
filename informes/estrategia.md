@@ -45,5 +45,5 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | Día | historia_corta | que_pasaria_si | tu_cerebro |
 |---|---|---|---|
 | 14-12 | PV83 (18:00): IG 149 · 0 comp. · 38 % · FB 31 | PV84 (13:00): IG 226 · 0 comp. · 42 % · FB 339 | PV85 (21:30): IG 173 · 0 comp. · 29 % · FB 371 |
-| 15-12 | PV88 (21:30) | PV86 (13:00, publicado 12:55 UTC) | PV87 (18:00) |
+| 15-12 | PV88 (21:30) | PV86 (13:00): IG 138 a 5 h · 0 comp. · 48 % · skip 38,5 % · FB 316 | PV87 (18:00, publicado 17:56 UTC) |
 | 16-12 | PV90 (18:00, 37 s) | PV89 (13:00) | PV91 (21:30) |
