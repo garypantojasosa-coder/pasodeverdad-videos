@@ -1,0 +1,18 @@
+function car(x,y,s,o={}){const sp=o.speed||0;let g=`<g transform="translate(${x},${y}) scale(${(o.flip?-1:1)*s},${s})">`;
+  g+=`<ellipse cx="0" cy="10" rx="440" ry="30" fill="#000" opacity=".3"/>`;
+  if(sp>0)for(let i=0;i<6;i++){const u=((T*3+i/6)%1);g+=`<path d="M${-470-u*300} ${-60-i*30} h-${120+u*80}" stroke="#fff" stroke-width="10" opacity="${.5*(1-u)}" stroke-linecap="round"/>`}
+  g+=`<path d="M-430 -60 Q-430 -130 -360 -140 L-180 -150 L-120 -290 Q-100 -320 -60 -320 L170 -320 Q220 -320 240 -280 L300 -160 L400 -150 Q450 -140 450 -80 L450 -40 L-430 -40Z" fill="${o.col||'#2a2a30'}" ${sw(10)}/>`;
+  g+=`<path d="M-100 -280 L-40 -280 L-40 -170 L-160 -170Z" fill="#9fc4e8" ${sw(6)}/><path d="M-10 -290 L150 -290 Q190 -290 205 -260 L250 -170 L-10 -170Z" fill="#9fc4e8" ${sw(6)}/>`;
+  if(o.heads)o.heads.forEach(([hx,ho])=>{g+=`<g transform="translate(${hx},-170) scale(.34)"><g transform="translate(0,560)">${head(ho)}</g></g>`});
+  g+=`<path d="M-100 -280 L-40 -280 L-40 -170 L-160 -170Z M-10 -290 L150 -290 Q190 -290 205 -260 L250 -170 L-10 -170Z" fill="none" ${sw(7)}/>`;
+  g+=`<path d="M-440 -40 Q-430 -140 -280 -120 Q-200 -110 -190 -40Z M180 -40 Q190 -130 320 -120 Q450 -110 460 -40Z" fill="${o.col2||'#1a1a20'}" ${sw(8)}/>`;
+  g+=`<rect x="-120" y="-160" width="10" height="110" fill="${OUT}"/><circle cx="440" cy="-100" r="26" fill="#fff6c8" ${sw(6)}/>`+(o.lights?`<path d="M460 -100 L1100 -260 L1100 60Z" fill="#fff6c8" opacity=".25"/>`:'');
+  [-300,330].forEach(wx=>{g+=`<g transform="translate(${wx},-20) rotate(${T*sp*400})"><circle r="78" fill="#1a1414" ${sw(8)}/><circle r="38" fill="#9a9aa0" ${sw(6)}/><path d="M-38 0 H38 M0 -38 V38" ${sw(5)}/></g>`});
+  if(o.lean)g+=`<g transform="translate(-40,-260) scale(.5)"><g transform="translate(0,560)">${head(o.lean)}</g></g>`;
+  return g+'</g>'}
+function cell(o={}){let s=`<rect x="-200" y="-200" width="1500" height="2400" fill="${o.night?'#3a4250':'#8a929e'}"/>`;
+  for(let r=0;r<14;r++)for(let c=0;c<6;c++)s+=`<rect x="${-60+c*220+(r%2)*110}" y="${r*140}" width="210" height="130" fill="none" stroke="${o.night?'#2e3440':'#7a828e'}" stroke-width="5"/>`;
+  s+=`<rect x="-200" y="1640" width="1500" height="600" fill="${o.night?'#262a32':'#5a606a'}" ${sw(8)}/>`;
+  if(o.light)s+=`<circle cx="${o.light[0]}" cy="${o.light[1]}" r="420" fill="#ffe8a8" opacity=".22" filter="url(#glow2)"/>`;
+  return s}
+function bars(x0,x1,y0,y1,step=110,col='#3a3e46'){let s='';for(let x=x0;x<=x1;x+=step)s+=`<rect x="${x-12}" y="${y0}" width="24" height="${y1-y0}" fill="${col}" ${sw(6)}/>`;return s+`<rect x="${x0-30}" y="${y0}" width="${x1-x0+60}" height="34" fill="${col}" ${sw(6)}/><rect x="${x0-30}" y="${(y0+y1)/2}" width="${x1-x0+60}" height="26" fill="${col}" ${sw(6)}/>`}

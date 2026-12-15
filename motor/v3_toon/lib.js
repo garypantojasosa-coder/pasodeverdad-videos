@@ -271,7 +271,7 @@ function render(t,seed){
   if(t>=VEND){body=finale(t-VEND,DUR-VEND)}
   else{let i=SCENES.length-1;while(i>0&&t<SCENES[i].at)i--;const sc=SCENES[i];const end=i+1<SCENES.length?SCENES[i+1].at:VEND;const lt=t-sc.at,d=end-sc.at;
     const c=camAt(sc,lt,d);UIBUF=[];UIMODE=true;const dr=sc.draw(lt,t,d);UIMODE=false;body=`<g transform="translate(${W/2},${H/2}) scale(${c[1]}) translate(${-c[2]},${-c[3]})">${dr}</g>`+UIBUF.join('');}
-  const cuts=SCENES.slice(1).map((s,i)=>[s.at,s.tr||['iris','flash','slide','iris','zoom'][i%5]]).concat([[VEND,'iris']]);
+  const cuts=SCENES.slice(1).map((s,i)=>[s.at,s.tr||['iris','flash','slide','iris','zoom'][i%5]]).concat((typeof LOOPFIN!=='undefined'&&LOOPFIN)?[]:[[VEND,'iris']]);
   for(const [c,kind] of cuts){const dd=t-c;
     if(kind==='iris'&&dd>-.16&&dd<.2){const r=dd<0?(-dd/.16)*1300:(dd/.2)*1300;tr=`<mask id="iris"><rect width="${W}" height="${H}" fill="#fff"/><circle cx="540" cy="1000" r="${Math.max(0,r)}" fill="#000"/></mask><rect width="${W}" height="${H}" fill="#120c1c" mask="url(#iris)"/>`}
     if(kind==='flash'&&dd>=0&&dd<.22){tr=`<rect width="${W}" height="${H}" fill="#fff" opacity="${1-dd/.22}"/>`}
