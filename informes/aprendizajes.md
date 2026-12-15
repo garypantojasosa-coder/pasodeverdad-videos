@@ -227,3 +227,4 @@
 - Motor v3: con muchos personajes pequeños, `person()` escalado a 0,06–0,14 sobre un arco (`crowdOnGlobe` en t1612/v89.js) da sensación de multitud sin bajar mucho la velocidad de render.
 - Brian a +6 %: 108 palabras ≈ 36,4 s tras tighten 0,3 (PV90); 78–82 palabras ≈ 26,5–28 s.
 
+- 14-12 cerrado (13:00 del 15-12): IG 1.113 vistas (−61 %), 21 cuentas que interactúan (−79 %); FB 4.435 impresiones (−59 %) pero +6 seguidores (43). **El skip a 3 s pasó de ~31 % (shorts de 50–56 s, Marcos, persona + contradicción) a 40–47 % (31 s, Brian, pregunta/reto)**: el problema es el arranque, no la duración. tu_cerebro cosquillas 47 % de skip y 30 % de retención; que_pasaria_si 45 %; Lustig 40 %. YouTube: 0 vistas en los 3 Shorts. PV86 (que_pasaria_si) publicado a las 13:00 en las tres redes sin fallos, con pregunta abierta en lugar de SÍ/NO. (15-12, 13:00)

@@ -39,10 +39,11 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 - 15-12-2026: tanda del 16-12: PV89 que_pasaria_si (13:00, 27 s), PV90 historia_corta de fuga a 37 s (18:00, la franja de las fugas), PV91 tu_cerebro (21:30, 28 s). Fotograma 0 con acción y persona en los tres; bucle sin iris negro al final.
 - 15-12-2026: YouTube Shorts extra = 0 (sin vistas medibles en YouTube). Tercer largo: «Sobrevivieron a lo imposible» (9 capítulos de supervivencia, incluye Shackleton 1–3), programado para el 16-12 a las 16:00.
 - 15-12-2026: si el 15-12 (PV86–88) repite cifras bajas, proponer al usuario una prueba A/B de voz (un short con Marcos) y volver a ~45–55 s en Facebook.
+- 15-12-2026 (13:00): el skip a 3 s de los shorts nuevos (40–47 %) frente a ~31 % del plan antiguo es la causa directa de la caída. Tanda del 17-12: voz desde el fotograma 0, persona + contradicción; si PV86–88 repiten skip > 40 %, un short con Marcos a 45–50 s.
 
 ## Marcador de formatos (compartidos por 1.000 vistas / retención) — se rellena desde el 15-12
 | Día | historia_corta | que_pasaria_si | tu_cerebro |
 |---|---|---|---|
 | 14-12 | PV83 (18:00): IG 149 · 0 comp. · 38 % · FB 31 | PV84 (13:00): IG 226 · 0 comp. · 42 % · FB 339 | PV85 (21:30): IG 173 · 0 comp. · 29 % · FB 371 |
-| 15-12 | PV88 (21:30) | PV86 (13:00) | PV87 (18:00) |
+| 15-12 | PV88 (21:30) | PV86 (13:00, publicado 12:55 UTC) | PV87 (18:00) |
 | 16-12 | PV90 (18:00, 37 s) | PV89 (13:00) | PV91 (21:30) |
