@@ -1,0 +1,13 @@
+{"titulo_intro": ["SOBREVIVIERON", "A LO IMPOSIBLE", "7 HISTORIAS REALES"],
+ "intro_guion": "Cuatrocientos treinta y ocho días a la deriva en el océano. Ochenta minutos bajo el hielo. Y un barco atrapado en la Antártida... con veintiocho hombres dentro. Siete personas que sobrevivieron a lo imposible. Todas son historias reales. Empezamos.",
+ "capitulos": [
+  {"id":"PV59","video":"videos/PV59_Alvarenga_438_dias.mp4","titulo":"438 DÍAS A LA DERIVA EN EL OCÉANO"},
+  {"id":"PV67","video":"videos/PV67_Zamperini_balsa.mp4","titulo":"EL ATLETA OLÍMPICO EN UNA BALSA CON TIBURONES"},
+  {"id":"PV53","video":"videos/PV53_Bagenholm_hielo.mp4","titulo":"80 MINUTOS BAJO EL HIELO"},
+  {"id":"PV63","video":"videos/PV63_Baalsrud_dedos_navaja.mp4","titulo":"SE CORTÓ LOS DEDOS PARA NO MORIR"},
+  {"id":"PV49","video":"videos/PV49_Bugorski_acelerador.mp4","titulo":"METIÓ LA CABEZA EN UN ACELERADOR DE PARTÍCULAS"},
+  {"id":"PV24","video":"videos/PV24_El_panadero_del_Titanic.mp4","titulo":"EL PANADERO QUE SOBREVIVIÓ AL TITANIC"},
+  {"id":"PV47","video":"videos/PV47_Shackleton_parte1.mp4","titulo":"SHACKLETON (1): ATRAPADOS EN EL HIELO"},
+  {"id":"PV51","video":"videos/PV51_Shackleton_parte2.mp4","titulo":"SHACKLETON (2): A LA DERIVA SOBRE EL HIELO"},
+  {"id":"PV55","video":"videos/PV55_Shackleton_parte3.mp4","titulo":"SHACKLETON (3): EL RESCATE IMPOSIBLE"}
+ ]}

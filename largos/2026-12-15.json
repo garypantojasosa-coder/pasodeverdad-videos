@@ -1,0 +1,51 @@
+{
+ "duracion": 559.9,
+ "capitulos": [
+  {
+   "id": "PV59",
+   "titulo": "438 DÍAS A LA DERIVA EN EL OCÉANO",
+   "inicio": 17.21
+  },
+  {
+   "id": "PV67",
+   "titulo": "EL ATLETA OLÍMPICO EN UNA BALSA CON TIBURONES",
+   "inicio": 76.11
+  },
+  {
+   "id": "PV53",
+   "titulo": "80 MINUTOS BAJO EL HIELO",
+   "inicio": 134.51
+  },
+  {
+   "id": "PV63",
+   "titulo": "SE CORTÓ LOS DEDOS PARA NO MORIR",
+   "inicio": 192.85
+  },
+  {
+   "id": "PV49",
+   "titulo": "METIÓ LA CABEZA EN UN ACELERADOR DE PARTÍCULAS",
+   "inicio": 248.35
+  },
+  {
+   "id": "PV24",
+   "titulo": "EL PANADERO QUE SOBREVIVIÓ AL TITANIC",
+   "inicio": 312.05
+  },
+  {
+   "id": "PV47",
+   "titulo": "SHACKLETON (1): ATRAPADOS EN EL HIELO",
+   "inicio": 360.65
+  },
+  {
+   "id": "PV51",
+   "titulo": "SHACKLETON (2): A LA DERIVA SOBRE EL HIELO",
+   "inicio": 434.47
+  },
+  {
+   "id": "PV55",
+   "titulo": "SHACKLETON (3): EL RESCATE IMPOSIBLE",
+   "inicio": 501.27
+  }
+ ],
+ "mb": 79.6
+}
