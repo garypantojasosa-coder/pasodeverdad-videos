@@ -1,0 +1,51 @@
+{
+ "duracion": 493.9,
+ "capitulos": [
+  {
+   "id": "PV80",
+   "titulo": "LA FUGA DE ALCATRAZ CON CABEZAS FALSAS",
+   "inicio": 15.72
+  },
+  {
+   "id": "PV17",
+   "titulo": "EL EJÉRCITO DE TANQUES DE GOMA",
+   "inicio": 70.12
+  },
+  {
+   "id": "PV15",
+   "titulo": "EL MUERTO QUE ENGAÑÓ A HITLER",
+   "inicio": 124.36
+  },
+  {
+   "id": "PV12",
+   "titulo": "EL ESPÍA QUE INVENTÓ 27 ESPÍAS",
+   "inicio": 177.36
+  },
+  {
+   "id": "PV83",
+   "titulo": "EL HOMBRE QUE VENDIÓ LA TORRE EIFFEL",
+   "inicio": 233.92
+  },
+  {
+   "id": "PV40",
+   "titulo": "EL ACTOR QUE SE HIZO PASAR POR MONTGOMERY",
+   "inicio": 263.19
+  },
+  {
+   "id": "PV36",
+   "titulo": "LA ESPÍA DE LA PIERNA DE MADERA",
+   "inicio": 333.35
+  },
+  {
+   "id": "PV44",
+   "titulo": "LA ESTRELLA QUE ESPIABA A LOS NAZIS",
+   "inicio": 398.18
+  },
+  {
+   "id": "PV88",
+   "titulo": "SE ENVIÓ A SÍ MISMO EN UNA CAJA",
+   "inicio": 467.09
+  }
+ ],
+ "mb": 70.2
+}
