@@ -237,3 +237,6 @@
 - Facebook: −68 % el 15-12 (1.427 impresiones). Reels de 28–32 s: 230–570 impresiones; los de 50–56 s del 13-12: 3.400–5.700.
 - Motor v3: con Brian, 82–92 palabras ≈ 29,7–31,8 s y 111 palabras ≈ 37,5 s tras tighten 0,3. Anclar escenas con `A(i)=WORDS[i].s` por índice evita los fallos de TW() por prefijo. Ojo: un helper `viewer(x,y,s,o)` que no pasa x,y,s a person() dibuja la persona fuera de cuadro.
 - Motor v3: stickers en y≥1740 pisan el chip de la marca: usar y≤1700.
+- 15-12 cerrado (13:00 del 16-12): IG 1.819 vistas (+63 %), 5 compartidos en 1.772 vistas de Reels (2,8 por 1.000), todos de PV87. Por formato (IG+FB): tu_cerebro 2.118 · que_pasaria_si 732 · historia_corta 365. FB 1.471 impresiones (−67 %) pero +6 seguidores (49). YouTube: PV87 es el único Short con vistas (5).
+- **Comentarios**: la pregunta final que pide el RESULTADO de la prueba con dos opciones («¿UNA o DOS?», PV87) da 2 comentarios; las abiertas («¿Desde qué ciudad…?», «¿A qué ciudad te mandarías…?») se quedan en el nuestro. Aplicado a PV91 y PV92.
+- PV89 (que_pasaria_si, 27 s) publicado a las 13:00 del 16-12 en las tres redes sin fallos (IG 17962668729290915, YT vca-n_ALHrM, FB 1503753669483152_122112319467569748) + comentario + historia. (16-12, 13:00)
