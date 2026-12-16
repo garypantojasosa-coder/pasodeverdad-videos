@@ -40,10 +40,16 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 - 15-12-2026: YouTube Shorts extra = 0 (sin vistas medibles en YouTube). Tercer largo: «Sobrevivieron a lo imposible» (9 capítulos de supervivencia, incluye Shackleton 1–3), programado para el 16-12 a las 16:00.
 - 15-12-2026: si el 15-12 (PV86–88) repite cifras bajas, proponer al usuario una prueba A/B de voz (un short con Marcos) y volver a ~45–55 s en Facebook.
 - 15-12-2026 (13:00): el skip a 3 s de los shorts nuevos (40–47 %) frente a ~31 % del plan antiguo es la causa directa de la caída. Tanda del 17-12: voz desde el fotograma 0, persona + contradicción; si PV86–88 repiten skip > 40 %, un short con Marcos a 45–50 s.
+- 16-12-2026: **tu_cerebro va ganando** (PV87 dos narices: 1.487 vistas, 5 compartidos = 3,4 por 1.000, 56 % de retención; los otros 5 shorts nuevos 0 compartidos). historia_corta pierde 2 días seguidos (PV83 149, PV88 132 con 52 % de skip). IG 15-12: 1.815 vistas (+63 %), 5 compartidos; FB 1.427 impresiones (−68 %).
+- 16-12-2026: **CAMBIO DE FRANJA**: el short más prometedor va a las **18:00** (no a las 21:30): 10 de 12 Reels publicados a las ~18:00 desde el 03-12 pasaron de 1.200 vistas; a las 13:00/21:30 casi todo se queda en 130–250. Tanda del 17-12: PV93 que_pasaria_si (mito de la moneda, 13:00, 32 s), PV92 tu_cerebro (efecto Stroop, 18:00, 30 s), PV94 historia_corta (Demara, 21:30, 37,5 s).
+- 16-12-2026: regla para el 18-12 (día 5): si PV90/PV94 no mejoran, historia_corta sale y tu_cerebro ocupa 2 de 3 huecos (18:00 + otro); el tercer hueco, un formato nuevo de reto/mito («¿PASÓ DE VERDAD?» de mitos que todos creen) o que_pasaria_si si PV89/PV93 comparten.
+- 16-12-2026: YouTube Shorts extra = 0 (los Shorts siguen en 0 vistas). Cuarto largo: «Engaños tan geniales que parecen mentira» (9 capítulos: Alcatraz, tanques de goma, Mincemeat, Garbo, Lustig, doble de Montgomery, Virginia Hall, Joséphine Baker, Reg Spiers), programado para el 17-12 a las 16:00.
+- 16-12-2026: Facebook: los Reels de 28–32 s se quedan en 230–570 impresiones (los de 50–56 s: 3.400–5.700). Si sigue igual el 17-12, probar una versión extendida de 45–55 s solo para Facebook.
 
 ## Marcador de formatos (compartidos por 1.000 vistas / retención) — se rellena desde el 15-12
 | Día | historia_corta | que_pasaria_si | tu_cerebro |
 |---|---|---|---|
 | 14-12 | PV83 (18:00): IG 149 · 0 comp. · 38 % · FB 31 | PV84 (13:00): IG 226 · 0 comp. · 42 % · FB 339 | PV85 (21:30): IG 173 · 0 comp. · 29 % · FB 371 |
-| 15-12 | PV88 (21:30, publicado 21:25 UTC) | PV86 (13:00): IG 145 a 8,5 h · 0 comp. · 47 % · skip 38,2 % · FB 357 | **PV87 (18:00): IG 1.458 a 3,5 h · 5 comp. (3,4/1.000) · 57 % · skip 31,0 % · FB 267** |
+| 15-12 | PV88 (21:30): IG 132 · 0 comp. · 28 % · skip 51,7 % · FB 229 | PV86 (13:00): IG 145 a 8,5 h · 0 comp. · 47 % · skip 38,2 % · FB 357 | **PV87 (18:00): IG 1.458 a 3,5 h · 5 comp. (3,4/1.000) · 57 % · skip 31,0 % · FB 267** |
 | 16-12 | PV90 (18:00, 37 s) | PV89 (13:00) | PV91 (21:30) |
+| 17-12 | PV94 (21:30, 37,5 s) | PV93 (13:00, 32 s) | PV92 (18:00, 30 s) |

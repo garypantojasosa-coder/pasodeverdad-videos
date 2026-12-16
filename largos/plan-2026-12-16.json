@@ -1,0 +1,55 @@
+{
+ "titulo_intro": [
+  "LOS ENGAÑOS",
+  "MÁS GENIALES",
+  "DE LA HISTORIA"
+ ],
+ "intro_guion": "Cabezas falsas en la cama de Alcatraz. Tanques de goma que asustaron a Hitler. Y un hombre que vendió la torre Eiffel... sin ser suya. Nueve engaños tan geniales que parecen mentira. Todos son historias reales. Empezamos.",
+ "capitulos": [
+  {
+   "id": "PV80",
+   "video": "videos/PV80_Alcatraz_cabezas.mp4",
+   "titulo": "LA FUGA DE ALCATRAZ CON CABEZAS FALSAS"
+  },
+  {
+   "id": "PV17",
+   "video": "videos/PV17_El_ejercito_de_tanques_de_goma.mp4",
+   "titulo": "EL EJÉRCITO DE TANQUES DE GOMA"
+  },
+  {
+   "id": "PV15",
+   "video": "videos/PV15_El_muerto_que_engano_a_Hitler.mp4",
+   "titulo": "EL MUERTO QUE ENGAÑÓ A HITLER"
+  },
+  {
+   "id": "PV12",
+   "video": "videos/PV12_El_espia_que_engano_a_Hitler.mp4",
+   "titulo": "EL ESPÍA QUE INVENTÓ 27 ESPÍAS"
+  },
+  {
+   "id": "PV83",
+   "video": "videos/PV83_Lustig_torre_Eiffel.mp4",
+   "titulo": "EL HOMBRE QUE VENDIÓ LA TORRE EIFFEL"
+  },
+  {
+   "id": "PV40",
+   "video": "videos/PV40_Doble_de_Montgomery_espias.mp4",
+   "titulo": "EL ACTOR QUE SE HIZO PASAR POR MONTGOMERY"
+  },
+  {
+   "id": "PV36",
+   "video": "videos/PV36_Virginia_Hall_espia.mp4",
+   "titulo": "LA ESPÍA DE LA PIERNA DE MADERA"
+  },
+  {
+   "id": "PV44",
+   "video": "videos/PV44_Josephine_Baker_espia.mp4",
+   "titulo": "LA ESTRELLA QUE ESPIABA A LOS NAZIS"
+  },
+  {
+   "id": "PV88",
+   "video": "videos/PV88_Se_envio_en_una_caja.mp4",
+   "titulo": "SE ENVIÓ A SÍ MISMO EN UNA CAJA"
+  }
+ ]
+}
