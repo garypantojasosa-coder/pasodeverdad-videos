@@ -1,0 +1,71 @@
+// PV96 · Ellen y William Craft (21-25 de diciembre de 1848): de Macon (Georgia) a Filadelfia, ~1.000 millas (~1.600 km) en tren y vapor.
+// Ellen, de piel muy clara, se disfrazó de joven plantador blanco enfermo: pelo corto, pantalones cosidos por ella, gafas verdes, sombrero de copa,
+// brazo en cabestrillo (no sabía escribir y había que firmar en hoteles y aduanas) y vendas en la cara. William fingió ser su esclavo.
+// En el tren se sentó a su lado un amigo de su amo que había cenado en su casa: ella se hizo la sorda. En Baltimore los retuvieron; un oficial
+// la vio tan enferma que les dejó seguir. Llegaron a Filadelfia el día de Navidad.
+// Fuentes: Smithsonian Magazine («The Great Escape From Slavery of Ellen and William Craft»), National Park Service, History.com, National Geographic.
+const CHIP='PASÓ DE VERDAD · FUGAS';
+const A=i=>WORDS[i].s;
+const KEY=['esclavitud…','amo','blanco.','1848.','clara','pelo,','pantalones,','gafas','sombrero','esclavo.','problema:','escribir,','firmar.','cabestrillo.','amigo','sorda.','Baltimore,','retuvo…','enferma','1.600','kilómetros','Libres.','Navidad.','Mándaselo','disfraza','hablar?'];
+const HOOK={end:A(12)-.05,y:110,lines:[['ESCAPÓ DE LA ESCLAVITUD…',WHITE,96],['DISFRAZADA DE AMO',YEL,118]]};
+var LOOPFIN=true;
+const FINALE={bubble:'¡Sígueme!',stamp:'VERIFICADO'};
+SHAKES=[[0.05,.25,6],[A(61),.3,8],[A(103),.4,12],[A(126),.4,10]];
+function UST(x,y,t,p,col,size,rot){UIBUF.push(stamp(x,y,t,p,col,size,rot));return ''}
+function finale(lt){const sc=SCENES[SCENES.length-1];const V=WORDS[WORDS.length-1].e+.25;const l=V-sc.at+lt;const c=camAt(sc,l,3);UIBUF=[];UIMODE=true;const dr=sc.draw(l);UIMODE=false;return `<g transform="translate(540,960) scale(${c[1]}) translate(${-c[2]},${-c[3]})">${dr}</g>`+UIBUF.join('')}
+
+const ESK='#f0d2b4',WSK='#7a4a2a';
+// Ellen. o.d = nivel de disfraz: {hair:corto, pants, glasses, hat, sling, band}
+function ellen(o){const d=o.d||{};const x=o.x,y=o.y,s=o.s;
+  let g=person(Object.assign({skin:ESK,hair:'#2a1a12',hs:d.hair?'short':'long',fem:!d.pants,coat:d.pants?'#2a2a3a':'#a84a5a',cs:d.pants?'suit':'dress',tie:'#2a2a2a',pants:d.pants?'#2a2a3a':'#a84a5a',shoes:'#1a1a1a'},o));
+  const hx=x,hy=y-560*s;
+  if(d.band)g+=`<g transform="translate(${hx},${hy}) scale(${s})"><path d="M-104 40 Q0 150 104 40 L112 80 Q0 190 -112 80Z" fill="#fff" ${sw(6)}/><path d="M-104 -10 Q-130 60 -104 70 M104 -10 Q130 60 104 70" stroke="#fff" stroke-width="30" stroke-linecap="round" fill="none"/></g>`;
+  if(d.glasses)g+=`<g transform="translate(${hx},${hy}) scale(${s})"><circle cx="-40" cy="-6" r="34" fill="#2f8a4a" fill-opacity=".85" ${sw(7)}/><circle cx="40" cy="-6" r="34" fill="#2f8a4a" fill-opacity=".85" ${sw(7)}/><path d="M-6 -8 H6 M-74 -10 L-108 -20 M74 -10 L108 -20" ${sw(6)}/></g>`;
+  if(d.hat){const k=back(cl(d.hat));g+=`<g transform="translate(${hx},${hy-(1-cl(d.hat))*200*s}) scale(${s*k})"><rect x="-150" y="-112" width="300" height="34" rx="16" fill="#1a1a22" ${sw(8)}/><path d="M-96 -100 L-90 -330 L90 -330 L96 -100Z" fill="#1a1a22" ${sw(8)}/><rect x="-94" y="-150" width="188" height="30" fill="#5a2a2a"/></g>`}
+  if(d.sling)g+=`<g transform="translate(${x},${y}) scale(${s})"><path d="M-80 -420 L90 -250 L-60 -220Z" fill="#fff" ${sw(7)}/><path d="M-90 -430 Q20 -380 100 -250" stroke="#fff" stroke-width="20" fill="none"/><circle cx="60" cy="-250" r="27" fill="${ESK}" ${sw(6)}/></g>`;
+  return g}
+const ELLEN=(o,full=1)=>ellen(Object.assign({d:full?{hair:1,pants:1,glasses:1,hat:1,sling:1,band:1}:{}},o));
+const WILL=o=>person(Object.assign({skin:WSK,hair:'#1a1a1a',hs:'short',coat:'#6a5a4a',cs:'coat',belt:'#3a2a1a',pants:'#3a3a3a'},o));
+function suitcase(x,y,s){return `<g transform="translate(${x},${y}) scale(${s})"><rect x="-90" y="-70" width="180" height="140" rx="16" fill="#8a5a34" ${sw(8)}/><path d="M-30 -70 Q-30 -110 0 -110 Q30 -110 30 -70" fill="none" ${sw(8)}/><path d="M-90 0 H90" stroke="#5a3a22" stroke-width="8"/></g>`}
+function station(){return sky('g_dawn')+city(1300,'#4a3a5a',8,false,.6)+`<rect x="-200" y="1300" width="1480" height="900" fill="#6a5a50" ${sw(8)}/>`+[0,1,2,3,4,5].map(i=>`<rect x="${-100+i*240}" y="1300" width="40" height="700" fill="#4a3a30"/>`).join('')+`<path d="M-200 1640 H1280" stroke="#3a3a3a" stroke-width="20"/>`}
+function train(x,y,s){const w=Math.sin(T*20)*3;return `<g transform="translate(${x},${y}) scale(${s})">${smoke(-250,-330,6,4,'#5a5060')}<rect x="-420" y="-200" width="420" height="200" rx="20" fill="#2a2a32" ${sw(9)}/><rect x="-300" y="-330" width="60" height="140" fill="#2a2a32" ${sw(8)}/><rect x="-80" y="-320" width="160" height="320" fill="#7a2a2a" ${sw(9)}/><rect x="-50" y="-280" width="100" height="90" fill="#ffd98a" ${sw(6)}/><rect x="100" y="-260" width="420" height="260" rx="14" fill="#3a6a4a" ${sw(9)}/>${[0,1,2].map(i=>`<rect x="${130+i*130}" y="-220" width="90" height="80" fill="#ffd98a" ${sw(6)}/>`).join('')}${[-330,-180,-30,180,420].map(cx=>`<g transform="translate(${cx},20) rotate(${T*300})"><circle r="58" fill="#3a3a3a" ${sw(8)}/><path d="M-50 0 H50 M0 -50 V50" stroke="#888" stroke-width="8"/></g>`).join('')}<path d="M-470 -10 L-420 -10 L-420 40 L-500 40Z" fill="${RED}" ${sw(6)}/></g>`}
+function wagonBG(){let s=`<rect x="-200" y="-200" width="1480" height="2320" fill="#5a3a2a"/>`;s+=`<rect x="60" y="560" width="960" height="460" rx="30" fill="#2a1d18" ${sw(10)}/>`;
+  s+=`<svg x="80" y="580" width="920" height="420"><rect width="920" height="420" fill="#9fd4ff"/>${[0,1,2,3,4,5].map(i=>{const xx=((i*260-T*500)%1560+1560)%1560-260;return `<g transform="translate(${xx},420)"><path d="M0 0 L130 -200 L260 0Z" fill="#4a8a5a" ${sw(6)}/></g>`}).join('')}${[0,1,2,3,4,5,6].map(i=>{const xx=((i*180-T*1200)%1260+1260)%1260-180;return `<rect x="${xx}" y="300" width="18" height="120" fill="#5a3a22"/>`}).join('')}</svg>`;
+  s+=`<path d="M540 560 V1020" ${sw(12)}/><rect x="-200" y="1500" width="1480" height="700" fill="#3a2a22" ${sw(8)}/>`;
+  s+=`<rect x="80" y="1180" width="920" height="80" rx="20" fill="#7a2a2a" ${sw(8)}/><rect x="80" y="1250" width="920" height="300" fill="#6a2020" ${sw(8)}/>`;return s}
+function mapLine(p){let g=`<g><path d="M300 1500 Q350 1250 520 1100 Q650 1000 760 820" fill="none" stroke="#fff" stroke-width="14" stroke-dasharray="20 16" opacity=".4"/>`;
+  const pts=[];const N=40;for(let i=0;i<=N*cl(p);i++){const u=i/N;const x=(1-u)*(1-u)*300+2*(1-u)*u*480+u*u*760,y=(1-u)*(1-u)*1500+2*(1-u)*u*1150+u*u*820;pts.push(x+' '+y)}
+  if(pts.length>1)g+=`<path d="M${pts.join(' L')}" fill="none" stroke="${YEL}" stroke-width="18" stroke-linecap="round"/>`;
+  g+=`<circle cx="300" cy="1500" r="26" fill="${RED}" ${sw(6)}/>`+txt(300,1590,'MACON',60,WHITE,'Anton',12)+`<circle cx="760" cy="820" r="26" fill="#3ad66b" ${sw(6)}/>`+txt(760,750,'FILADELFIA',60,WHITE,'Anton',12);return g+'</g>'}
+function xtree(x,y,s){let g=`<g transform="translate(${x},${y}) scale(${s})">`+pine(0,0,1,'#2a7a4a',true);for(let i=0;i<8;i++){g+=`<circle cx="${Math.sin(i*2.3)*100}" cy="${-80-i*45}" r="14" fill="${['#ff5a5a','#ffd23f','#5ac8fa'][i%3]}" opacity="${.6+.4*Math.sin(T*5+i)}" ${sw(3)}/>`}return g+`<path d="M0 -620 l14 30 h32 l-26 20 l10 32 l-30 -20 l-30 20 l10 -32 l-26 -20 h32Z" fill="${YEL}" ${sw(4)}/></g>`}
+const HOOKSC=(lt)=>station()+train(780,1560,.75)+WILL({x:300,y:1860,s:.78,look:.6,sad:1,arms:[12,12]})+suitcase(170,1790,.7)+ELLEN({x:600,y:1880,s:.95,look:-.3,tremble:.3});
+
+const SCENES=[
+ {at:0,cam:[[0,1.12,560,1250],[A(12)-.2,1.0,540,1250]],draw:(lt)=>HOOKSC(lt)},
+ {at:A(12)-.08,tr:'zoom',cam:[[0,1.0,540,1150],[4.8,1.08,540,1150]],draw:(lt)=>{let s=sky('g_night')+moon(820,620,90)+stars(60,1000,2);
+   s+=`<rect x="-200" y="1400" width="1480" height="800" fill="#2a3a2a" ${sw(8)}/><rect x="230" y="1050" width="620" height="360" fill="#e8e1d0" ${sw(9)}/><path d="M190 1060 L540 860 L890 1060Z" fill="#7a2a2a" ${sw(9)}/>${[0,1,2,3].map(i=>`<rect x="${290+i*140}" y="1120" width="70" height="230" fill="#ffd98a" ${sw(6)}/>`).join('')}`;
+   return s+sticker(540,820,'GEORGIA, EE. UU.',96,YEL,OUT,-3,(lt-.2)/.3)+counterBox(540,1720,'1848','',cl((lt-(A(17)-A(12)))/.3),YEL)}},
+ {at:A(18)-.1,tr:'slide',cam:[[0,1.15,540,1200],[3.4,1.0,540,1250]],draw:(lt)=>sky('g_wallw')+lampCone(540,220,520,.6)+floor(1650,'g_wood')+ellen({x:540,y:1880,s:1.0,smile:.5})+sticker(540,820,'PIEL MUY CLARA',100,YEL,OUT,-3,(lt-(A(24)-A(18)))/.3)},
+ {at:A(30)-.1,tr:'flash',cam:[[0,1.0,540,1250],[2.4,1.06,540,1250]],draw:(lt)=>sky('g_wallw')+lampCone(540,220,520,.6)+floor(1650,'g_wood')+ellen({x:380,y:1880,s:.9,smile:.5,look:.5})+WILL({x:720,y:1880,s:.95,smile:.5,look:-.5})+`<g transform="translate(550,${1000+Math.sin(T*3)*12}) scale(${back(cl((lt-.2)/.3))})"><path d="M0 40 C-80 -20 -60 -90 0 -50 C60 -90 80 -20 0 40Z" fill="${RED}" ${sw(7)}/></g>`+sticker(540,1740,'WILLIAM, NO',100,YEL,OUT,3,(lt-(A(33)-A(30)))/.3)},
+ {at:A(34)-.1,tr:'zoom',cam:[[0,1.2,540,1150],[5,1.05,540,1250]],draw:(lt)=>{const k=i=>cl((lt-(A(i)-A(34)))/.3);
+   let s=sky('g_lab')+lampCone(540,180,560,.7)+floor(1650,'g_floor')+ellen({x:540,y:1880,s:1.0,d:{hair:k(38),pants:k(44),glasses:k(47),hat:k(50)},look:0});
+   if(lt>A(38)-A(34)-.2&&lt<A(41)-A(34))s+=`<g transform="translate(720,${1120}) rotate(${Math.sin(T*30)*20})"><circle cx="-30" cy="40" r="22" fill="none" ${sw(8)}/><circle cx="30" cy="40" r="22" fill="none" ${sw(8)}/><path d="M-20 20 L40 -90 M20 20 L-40 -90" stroke="#c0c8d0" stroke-width="14"/></g>`;
+   return s+sticker(540,820,'EL DISFRAZ',110,YEL,OUT,-3,(lt-.1)/.3)}},
+ {at:A(53)-.1,tr:'slide',cam:[[0,1.0,540,1250],[2,1.06,540,1250]],draw:(lt)=>station()+ellen({x:400,y:1880,s:.95,d:{hair:1,pants:1,glasses:1,hat:1}})+WILL({x:760,y:1880,s:.9,look:-.5,arms:[30,30],elbows:[40,40]})+suitcase(760,1600,.6)+sticker(540,820,'ÉL, DE «ESCLAVO»',96,YEL,OUT,3,(lt-(A(56)-A(53)))/.3)},
+ {at:A(59)-.1,tr:'flash',cam:[[0,1.1,540,1250],[4.5,1.0,540,1250]],draw:(lt)=>{let s=sky('g_wallw')+lampCone(540,200,500,.7)+floor(1500,'g_wood');
+   s+=`<rect x="140" y="1400" width="800" height="80" fill="#8a5a34" ${sw(8)}/>`+paper(540,1180,520,420,-3,[.9,.8,.85,.7,.6],'FIRMA AQUÍ',RED,(lt-(A(65)-A(59)))/.3);
+   s+=`<g transform="translate(${700+Math.sin(T*3)*20},1240) rotate(30)"><rect x="-8" y="-140" width="16" height="160" fill="#2a2a2a" ${sw(4)}/><path d="M-8 20 L0 50 L8 20Z" fill="#888" ${sw(3)}/></g>`;
+   return s+exclaim(860,900,(lt-(A(61)-A(59)))/.3,'?')+sticker(540,1720,'NO SABÍA ESCRIBIR',96,YEL,OUT,-3,(lt-(A(64)-A(59)))/.3)}},
+ {at:A(73)-.1,tr:'zoom',cam:[[0,1.25,540,1150],[2.6,1.05,540,1250]],draw:(lt)=>sky('g_dawn')+rays(540,1100,'#fff',.15,16,T*.3)+floor(1650,'g_floor')+ELLEN({x:540,y:1880,s:1.0,smile:.3})+UST(540,1700,'¡CABESTRILLO!',(lt-(A(75)-A(73)))/.3,RED,100,-6)},
+ {at:A(78)-.1,tr:'slide',cam:[[0,1.0,540,1150],[5,1.05,540,1150]],draw:(lt)=>{let s=wagonBG();
+   s+=ELLEN({x:360,y:1800,s:.8,look:-.6,sweat:lt>A(91)-A(78)})+person({x:760,y:1800,s:.82,skin:'#f3c8a8',hair:'#c8c8c8',hs:'bald',coat:'#4a5a3a',cs:'suit',tie:'#8a2a2a',pants:'#3a3a3a',must:'#c8c8c8',look:-.6,talk:lt>A(87)-A(78)&&lt<A(91)-A(78),smile:.6});
+   return s+bubble(760,980,'¡Buen día, señor!',(lt-(A(87)-A(78)))/.3,52,'right')+sticker(540,1720,'EL AMIGO DE SU AMO',90,YEL,OUT,-3,(lt-(A(87)-A(78)))/.3)}},
+ {at:A(97)-.1,tr:'flash',cam:[[0,1.25,400,1250],[2,1.15,400,1250]],draw:(lt)=>wagonBG()+ELLEN({x:360,y:1800,s:.8,look:.6,sweat:1})+person({x:760,y:1800,s:.82,skin:'#f3c8a8',hair:'#c8c8c8',hs:'bald',coat:'#4a5a3a',cs:'suit',tie:'#8a2a2a',pants:'#3a3a3a',must:'#c8c8c8',look:-.6,talk:true,angry:1})+bubble(700,1000,'¿¡SEÑOR!?',(lt-.1)/.3,70,'right')+UST(400,1640,'SE HACE LA SORDA',(lt-(A(101)-A(97)))/.3,RED,84,-6)},
+ {at:A(102)-.1,tr:'iris',cam:[[0,1.0,540,1250],[2.6,1.08,540,1250]],draw:(lt)=>station()+ELLEN({x:330,y:1880,s:.9,sweat:1,look:.6})+WILL({x:120,y:1880,s:.85,shock:.6,look:.6})+person({x:800,y:1880,s:.95,skin:'#f1c4a0',hair:'#5a3a22',hs:'short',hat:'officer',hatc:'#1a2a4a',coat:'#1a2a4a',cs:'uniform',pants:'#1a2a4a',angry:1,arms:[20,95],elbows:[10,0],look:-.6})+sticker(540,820,'BALTIMORE',110,YEL,OUT,-3,(lt-.2)/.3)+UST(540,1720,'RETENIDOS',(lt-(A(107)-A(102)))/.3,RED,110,-8)},
+ {at:A(108)-.1,tr:'slide',cam:[[0,1.15,540,1200],[3,1.0,540,1250]],draw:(lt)=>station()+ELLEN({x:330,y:1880,s:.9,sweat:1,droop:1,eyes:'squint'})+WILL({x:120,y:1880,s:.85,look:.6})+person({x:800,y:1880,s:.95,skin:'#f1c4a0',hair:'#5a3a22',hs:'short',hat:'officer',hatc:'#1a2a4a',coat:'#1a2a4a',cs:'uniform',pants:'#1a2a4a',sad:1,arms:[20,140],elbows:[10,40],look:-.6})+bubble(780,960,'¡Pasen, pasen!',(lt-(A(114)-A(108)))/.3,58,'right')+sticker(540,1720,'¡TAN ENFERMA!',100,YEL,OUT,3,(lt-(A(111)-A(108)))/.3)},
+ {at:A(117)-.1,tr:'zoom',cam:[[0,1.0,540,1100],[3,1.05,540,1100]],draw:(lt)=>sky('g_night')+stars(80,1900,6)+mapLine(cl(lt/2.6))+counterBox(540,1760,'1.600 KM','4 DÍAS',cl((lt-(A(120)-A(117)))/.3),YEL)},
+ {at:A(123)-.1,tr:'flash',cam:[[0,1.1,540,1250],[4,1.0,540,1250]],draw:(lt)=>sky('g_dawn')+sun(540,1150,150)+rays(540,1150,'#fff6c8',.25,18,T*.3)+city(1450,'#5a3a5a',12,false,.7)+floor(1650,'g_floor')+ellen({x:390,y:1880,s:.95,d:{hair:1,pants:1},smile:1,arms:[150,20],elbows:[20,10]})+WILL({x:700,y:1880,s:.95,smile:1,arms:[20,150],elbows:[10,20]})+UST(540,1700,'LIBRES',(lt-(A(126)-A(123)))/.3,'#3ad66b',130,-8)+sticker(540,820,'FILADELFIA',110,YEL,OUT,-3,(lt-(A(125)-A(123)))/.3)},
+ {at:A(127)-.1,tr:'iris',cam:[[0,1.0,540,1250],[2.6,1.08,540,1250]],draw:(lt)=>sky('g_night')+snow(60,120)+floor(1650,'g_wood')+xtree(820,1640,.9)+ellen({x:330,y:1880,s:.9,d:{hair:1,pants:1},smile:1,arms:[60,60],elbows:[40,40]})+WILL({x:540,y:1880,s:.92,smile:1,arms:[60,60],elbows:[40,40],look:-.4})+sticker(540,820,'25 DE DICIEMBRE',100,YEL,OUT,3,(lt-(A(131)-A(127)))/.3)},
+ {at:A(132)-.1,tr:'slide',cam:[[0,1,540,1000],[1.9,1.05,540,1000]],draw:(lt)=>sky('g_dawn')+rays(540,1100,'#fff',.15,16,T*.3)+phone(320,1180,.95,lt/.35,'ENVIAR')+person({x:820,y:1840,s:.6,skin:'#f3d0b0',hair:'#d8a040',hs:'long',fem:true,coat:'#3a8ad8',cs:'sweater',pants:'#3a3a4a',smile:1,arms:[20,140],elbows:[10,40],look:-.5,hat:'cap',hatc:RED})+sticker(540,800,'A LA DEL DISFRAZ',96,YEL,OUT,3,(lt-.4)/.3)},
+ {at:A(142)-.08,tr:'zoom',cam:[[0,1.0,540,1250],[2.6,1.1,560,1250]],draw:(lt)=>HOOKSC(lt+1)+sticker(540,820,'¿AGUANTARÍAS CALLADO?',80,YEL,OUT,-3,(lt-.2)/.3)},
+];
