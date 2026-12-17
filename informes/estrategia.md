@@ -50,12 +50,15 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 - 17-12-2026: YouTube Shorts extra = 0 (Shorts con 0–9 vistas, 0 suscriptores; no se cumple la condición). Quinto largo: «14 curiosidades que tienes delante y nadie te explicó» (PV87, PV77, PV79, PV81, PV84, PV75, PV85, PV86, PV92, PV73, PV74, PV89, PV93, PV91), programado para el 18-12 a las 16:00. Primera recopilación de curiosidades (las 4 anteriores eran de guerra/fugas: 0–18 vistas).
 - 17-12-2026: regla para el 19-12: si PV96 (56 s) dobla a las historias de 30 s a la misma edad, historia_larga se queda fija y se plantea pasar tu_cerebro/objeto a 40–45 s en Facebook.
 
+- 17-12-2026 (13:00): IG 16-12 = 330 vistas (−82 %), FB 1.110 (−25 %, +3 seguidores). PV93 (último que_pasaria_si) publicado en las tres redes. Cambios: pregunta final de PV94 con dos opciones; primer comentario = «¿qué creías antes de verlo?» con dos opciones; **objeto_cotidiano a 45–50 s desde la tanda del 19-12**; tu_cerebro con la acción ya visible en el fotograma 0.
+
 ## Marcador de formatos (compartidos por 1.000 vistas / retención) — se rellena desde el 15-12
 | Día | historia_corta | que_pasaria_si | tu_cerebro |
 |---|---|---|---|
 | 14-12 | PV83 (18:00): IG 149 · 0 comp. · 38 % · FB 31 | PV84 (13:00): IG 226 · 0 comp. · 42 % · FB 339 | PV85 (21:30): IG 173 · 0 comp. · 29 % · FB 371 |
 | 15-12 | PV88 (21:30): IG 132 · 0 comp. · 28 % · skip 51,7 % · FB 229 | PV86 (13:00): IG 145 a 8,5 h · 0 comp. · 47 % · skip 38,2 % · FB 357 | **PV87 (18:00): IG 1.458 a 3,5 h · 5 comp. (3,4/1.000) · 57 % · skip 31,0 % · FB 267** |
 | 16-12 | PV90 (18:00, 37 s): IG 108 · 0 comp. · FB 212 | PV89 (13:00): IG 124 · 0 comp. · FB 380 | PV91 (21:30): IG 22 a 8 h · FB 442 |
+| 16-12 (24 h) | PV90: IG 108 · 22 % · skip 41 % · FB 212 | PV89: IG 124 · 42 % · skip 38,5 % · FB 389 | PV91: IG 30 · 27 % · skip 52 % · FB 464 |
 | 17-12 | PV94 (21:30, 37,5 s) | PV93 (13:00, 32 s) | PV92 (18:00, 30 s) |
 
 ## Formatos desde el 18-12 (día 5)
