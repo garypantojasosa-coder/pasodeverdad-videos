@@ -1,0 +1,94 @@
+{
+ "titulo_intro": [
+  "14 CURIOSIDADES",
+  "QUE TIENES DELANTE",
+  "Y NADIE TE EXPLICÓ"
+ ],
+ "intro_guion": "Hay cosas que ves todos los días... y nunca te has preguntado para qué sirven. Hoy te traigo catorce curiosidades reales y comprobadas: algunas las puedes probar ahora mismo, con tu propia mano. Y te aviso: la primera te va a hacer dudar de tu propio cerebro. Empezamos.",
+ "capitulos": [
+  {
+   "id": "PV87",
+   "video": "videos/PV87_Dos_narices.mp4",
+   "titulo": "CRUZA LOS DEDOS Y TÓCATE LA NARIZ",
+   "recorte_final": 0.5
+  },
+  {
+   "id": "PV77",
+   "video": "videos/PV77_Puntitos_parabrisas.mp4",
+   "titulo": "LOS PUNTITOS NEGROS DEL PARABRISAS",
+   "recorte_final": 2.0
+  },
+  {
+   "id": "PV79",
+   "video": "videos/PV79_Rayitas_monedas.mp4",
+   "titulo": "LAS RAYITAS DE TUS MONEDAS",
+   "recorte_final": 2.0
+  },
+  {
+   "id": "PV81",
+   "video": "videos/PV81_Rejilla_microondas.mp4",
+   "titulo": "LA REJILLA DEL MICROONDAS",
+   "recorte_final": 2.0
+  },
+  {
+   "id": "PV84",
+   "video": "videos/PV84_Agujero_Tierra.mp4",
+   "titulo": "SI SALTARAS A UN AGUJERO QUE CRUZA LA TIERRA",
+   "recorte_final": 0.5
+  },
+  {
+   "id": "PV75",
+   "video": "videos/PV75_Agujerito_movil.mp4",
+   "titulo": "EL AGUJERITO JUNTO A LA CÁMARA",
+   "recorte_final": 2.0
+  },
+  {
+   "id": "PV85",
+   "video": "videos/PV85_Cosquillas.mp4",
+   "titulo": "¿POR QUÉ NO PUEDES HACERTE COSQUILLAS?",
+   "recorte_final": 0.5
+  },
+  {
+   "id": "PV86",
+   "video": "videos/PV86_Tierra_deja_de_girar.mp4",
+   "titulo": "SI LA TIERRA DEJARA DE GIRAR 1 SEGUNDO",
+   "recorte_final": 0.5
+  },
+  {
+   "id": "PV92",
+   "video": "videos/PV92_Di_el_color.mp4",
+   "titulo": "DI EL COLOR, NO LA PALABRA",
+   "recorte_final": 0.5
+  },
+  {
+   "id": "PV73",
+   "video": "videos/PV73_Flecha_deposito.mp4",
+   "titulo": "LA FLECHITA DE LA GASOLINA",
+   "recorte_final": 2.0
+  },
+  {
+   "id": "PV74",
+   "video": "videos/PV74_Agujero_boli.mp4",
+   "titulo": "EL AGUJERO DEL CAPUCHÓN DEL BOLI",
+   "recorte_final": 2.0
+  },
+  {
+   "id": "PV89",
+   "video": "videos/PV89_Todos_saltamos_a_la_vez.mp4",
+   "titulo": "SI SALTÁRAMOS TODOS A LA VEZ",
+   "recorte_final": 0.5
+  },
+  {
+   "id": "PV93",
+   "video": "videos/PV93_Moneda_desde_el_Empire_State.mp4",
+   "titulo": "UNA MONEDA DESDE EL EMPIRE STATE",
+   "recorte_final": 0.5
+  },
+  {
+   "id": "PV91",
+   "video": "videos/PV91_Tu_pie_te_desobedece.mp4",
+   "titulo": "TU PIE TE VA A DESOBEDECER",
+   "recorte_final": 0.5
+  }
+ ]
+}

@@ -242,3 +242,10 @@
 - PV89 (que_pasaria_si, 27 s) publicado a las 13:00 del 16-12 en las tres redes sin fallos (IG 17962668729290915, YT vca-n_ALHrM, FB 1503753669483152_122112319467569748) + comentario + historia. (16-12, 13:00)
 - PV89 (que_pasaria_si, 13:00) a 5 h: 120 vistas en IG, 36,8 % de skip, 43 % de retención, 0 compartidos; FB 267. **que_pasaria_si 0 de 3 en Instagram y 0 compartidos en total**: si PV93 (17-12) repite, el formato sale. PV87 se estancó en ~1.490 (techo de segunda ronda). PV90 (Dillinger, fuga a las 18:00) publicado en las tres redes sin fallos. (16-12, 18:00)
 - PV90 (Dillinger, historia_corta de fuga a 37 s, 18:00) a 3,5 h: 65 vistas en IG, 23 % de retención y 0 compartidos, cuando las fugas de 50–56 s a las 18:00 iban por ~1.000 a esa edad: la franja de las 18:00 no salva una historia corta; lo que funcionaba eran las fugas largas con Marcos. PV91 (tu_cerebro, pie que desobedece) publicado a las 21:30 en las tres redes sin fallos + comentario de dos opciones + historia. (16-12, 21:30)
+
+## 17-12-2026
+- Día 5 del plan: **los shorts de 28–37 s hundieron el alcance** (IG ~−60 %, FB ~−90 % frente a la semana de historias de 50–56 s). Una regla de duración no puede aplicarse a todos los formatos: las historias necesitan 50–56 s; los retos (tu_cerebro) funcionan a ~30 s.
+- que_pasaria_si: 0 de 3, 0 compartidos, skip 38–45 %: la pregunta hipotética sin persona ni objeto que el espectador tenga delante no frena el scroll. Retirado.
+- Motor v3 con Brian: 96 palabras ≈ 33,8 s, 107 ≈ 37,7 s, 152 ≈ 55,8 s tras tighten 0,3.
+- Motor v3: la mano vista desde arriba (`hand()` en t1812/v97.js, con dedos que se levantan, temblor y modo rayos X con tendones) y los vaqueros (`jeansFront`/`jeansBack` con remaches, bolsillito y reloj en t1812/v95.js) son reutilizables. `ellen()` en v96.js añade sombrero de copa, gafas verdes, vendas y cabestrillo encima de `person()`.
+- Windsor (plan sin refresco): el día anterior de Instagram llega a medias por la mañana (318 vistas el 16-12); no compararlo con días cerrados.

@@ -45,11 +45,23 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 - 16-12-2026: regla para el 18-12 (día 5): si PV90/PV94 no mejoran, historia_corta sale y tu_cerebro ocupa 2 de 3 huecos (18:00 + otro); el tercer hueco, un formato nuevo de reto/mito («¿PASÓ DE VERDAD?» de mitos que todos creen) o que_pasaria_si si PV89/PV93 comparten.
 - 16-12-2026: YouTube Shorts extra = 0 (los Shorts siguen en 0 vistas). Cuarto largo: «Engaños tan geniales que parecen mentira» (9 capítulos: Alcatraz, tanques de goma, Mincemeat, Garbo, Lustig, doble de Montgomery, Virginia Hall, Joséphine Baker, Reg Spiers), programado para el 17-12 a las 16:00.
 - 16-12-2026: Facebook: los Reels de 28–32 s se quedan en 230–570 impresiones (los de 50–56 s: 3.400–5.700). Si sigue igual el 17-12, probar una versión extendida de 45–55 s solo para Facebook.
+- 17-12-2026 (día 5): **historia_corta y que_pasaria_si SALEN** (0 de 3 cada uno, 0 compartidos). Datos: desde que pasamos a 28–37 s la cuenta cayó ~60 % en Instagram y ~90 % en Facebook; 13 de 14 shorts nuevos en 100–250 vistas. Las historias de 50–56 s iban a 1.200–1.600 (IG) y 3.400–5.700 (FB). **Decisión (autorizada por el usuario a cambiar duración y formatos): se recupera la historia larga de 50–56 s** como formato «historia_larga»; tu_cerebro (único con compartidos) sigue a las 18:00; entra «objeto_cotidiano» (curiosidad de algo que tienes delante, 35–40 s, el mejor formato en Facebook).
+- 17-12-2026: tanda del 18-12: PV95 objeto_cotidiano (bolsillo mini de los vaqueros, 13:00, 37,7 s), PV97 tu_cerebro (dedo anular, 18:00, 33,8 s), PV96 historia_larga (Ellen Craft, 21:30, 55,8 s).
+- 17-12-2026: YouTube Shorts extra = 0 (Shorts con 0–9 vistas, 0 suscriptores; no se cumple la condición). Quinto largo: «14 curiosidades que tienes delante y nadie te explicó» (PV87, PV77, PV79, PV81, PV84, PV75, PV85, PV86, PV92, PV73, PV74, PV89, PV93, PV91), programado para el 18-12 a las 16:00. Primera recopilación de curiosidades (las 4 anteriores eran de guerra/fugas: 0–18 vistas).
+- 17-12-2026: regla para el 19-12: si PV96 (56 s) dobla a las historias de 30 s a la misma edad, historia_larga se queda fija y se plantea pasar tu_cerebro/objeto a 40–45 s en Facebook.
 
 ## Marcador de formatos (compartidos por 1.000 vistas / retención) — se rellena desde el 15-12
 | Día | historia_corta | que_pasaria_si | tu_cerebro |
 |---|---|---|---|
 | 14-12 | PV83 (18:00): IG 149 · 0 comp. · 38 % · FB 31 | PV84 (13:00): IG 226 · 0 comp. · 42 % · FB 339 | PV85 (21:30): IG 173 · 0 comp. · 29 % · FB 371 |
 | 15-12 | PV88 (21:30): IG 132 · 0 comp. · 28 % · skip 51,7 % · FB 229 | PV86 (13:00): IG 145 a 8,5 h · 0 comp. · 47 % · skip 38,2 % · FB 357 | **PV87 (18:00): IG 1.458 a 3,5 h · 5 comp. (3,4/1.000) · 57 % · skip 31,0 % · FB 267** |
-| 16-12 | PV90 (18:00, 37 s) | PV89 (13:00) | PV91 (21:30) |
+| 16-12 | PV90 (18:00, 37 s): IG 108 · 0 comp. · FB 212 | PV89 (13:00): IG 124 · 0 comp. · FB 380 | PV91 (21:30): IG 22 a 8 h · FB 442 |
 | 17-12 | PV94 (21:30, 37,5 s) | PV93 (13:00, 32 s) | PV92 (18:00, 30 s) |
+
+## Formatos desde el 18-12 (día 5)
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| tu_cerebro | 18:00 | 25–35 s | Ganador (compartidos) |
+| historia_larga | 21:30 | 50–56 s | Vuelve (vistas IG + FB) |
+| objeto_cotidiano | 13:00 | 35–40 s | Nuevo (FB + compartidos de PV77) |
+| historia_corta / que_pasaria_si | — | — | Retirados el 17-12 |
