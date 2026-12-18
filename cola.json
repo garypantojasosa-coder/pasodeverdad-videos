@@ -395,6 +395,24 @@
    "cta": "Mándaselo a quien dice que es imposible… ¿Tú te habrías subido? (vuelve al globo del principio: bucle)"
   },
   {
+   "id": "PV99",
+   "titulo": "Pon los dedos así y verás una salchicha flotando (pruébalo)",
+   "video": "videos/PV99_Salchicha_flotante.mp4",
+   "portada": "portadas/PV99_portada.jpg",
+   "hora_objetivo": "21:30",
+   "caption": "Pon los dedos así… y vas a ver una salchicha flotando 🌭👀\n\nPon los dos índices delante de los ojos, a un palmo de la cara, con las puntas casi tocándose. Ahora no mires los dedos: mira la pared del fondo. ¿La ves? Sepáralos un poco y se queda flotando. No es magia: cada ojo ve tus dedos desde un ángulo distinto y tu cerebro, al juntar las dos imágenes, se inventa ese trocito. Si la miras directamente, desaparece. Se describió en 1928 y se llama «ilusión del dedo flotante».\n\n📂 PASÓ DE VERDAD · TU CEREBRO\n\nMándaselo a tu grupo… a ver quién la ve.\n\n¿La has visto: SÍ o NO? 👇\n\n#pasodeverdad #tucerebro #pruebalo #ilusionoptica #reto #curiosidades #sabiasque #cerebro",
+   "fuentes": "Michael Bach, «Optical Illusions & Visual Phenomena» (The notorious Frankfurter Illusion; W. L. Sharp, 1928), Scientific American («Seeing in Stereo: Illusions of Depth»), Neuroscience for Kids – University of Washington (experimentos de visión binocular)",
+   "duracion_s": "35.5",
+   "estado": "pendiente",
+   "seccion": "F_formatos",
+   "estilo": "toon",
+   "formato": "tu_cerebro",
+   "no_antes_de": "2026-12-19",
+   "gancho": "vista en primera persona: dos índices delante de la cara con la salchicha brillando entre ellos + «VAS A VER UNA SALCHICHA FLOTANDO» en el fotograma 0 (acción visible ya hecha, como PV87)",
+   "a_quien": "al grupo de amigos (a ver quién la ve)",
+   "cta": "Mándaselo a tu grupo… ¿La habéis visto? ¿SÍ o NO? (vuelve a los dedos del principio: bucle)"
+  },
+  {
    "id": "PV95",
    "titulo": "Ese bolsillo mini de tus vaqueros no es para monedas",
    "video": "videos/PV95_Bolsillo_mini_vaqueros.mp4",
