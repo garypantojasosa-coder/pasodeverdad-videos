@@ -55,6 +55,8 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 - 18-12-2026: **historia_larga pasa a las 18:00** (franja donde 13 de 13 fugas de 50–56 s pasaron de 1.200) y **tu_cerebro a las 21:30** con la acción hecha en el fotograma 0. objeto_cotidiano con marco de mito («no es un fallo») y de temporada (viajes de Navidad). Tanda del 19-12: PV98 objeto_cotidiano (ventanilla del avión, 13:00, 42,4 s), PV100 historia_larga (fuga en globo de la RDA, 18:00, 55,7 s), PV99 tu_cerebro (salchicha flotante, 21:30, 35,5 s).
 - 18-12-2026: YouTube Shorts extra = 0 (sin datos de YouTube hoy y, hasta ayer, Shorts con 0–9 vistas y 0 suscriptores: la condición no se cumple; además la cuota de la API compartida se agota y hay que reservarla para los 3 shorts y el largo). Sexto largo: «Sobrevivieron a lo imposible: 6 historias reales» (PV22, PV35, PV39, PV43, PV14, PV16, PV11, PV18), programado para el 19-12 a las 16:00.
 
+- 18-12-2026 (13:00): IG 17-12 cerrado = 972 vistas (+195 %), FB 1.159 (+4 %), YouTube 24 vistas el 15-12 (largos). **PV93 (mito de la moneda) 901 vistas en IG, 33 % de skip**: entra el formato «mito» en el hueco de las 13:00 desde la tanda del 20-12 (alternando con objeto_cotidiano). historia_larga a las 18:00 adelantada a HOY (PV96 a las 18:00, PV97 a las 21:30). El largo del 20-12 vuelve a historias de supervivencia/guerra. PV95 publicado en las tres redes.
+
 ## Marcador de formatos (compartidos por 1.000 vistas / retención) — se rellena desde el 15-12
 | Día | historia_corta | que_pasaria_si | tu_cerebro |
 |---|---|---|---|
