@@ -51,6 +51,9 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 - 17-12-2026: regla para el 19-12: si PV96 (56 s) dobla a las historias de 30 s a la misma edad, historia_larga se queda fija y se plantea pasar tu_cerebro/objeto a 40–45 s en Facebook.
 
 - 17-12-2026 (13:00): IG 16-12 = 330 vistas (−82 %), FB 1.110 (−25 %, +3 seguidores). PV93 (último que_pasaria_si) publicado en las tres redes. Cambios: pregunta final de PV94 con dos opciones; primer comentario = «¿qué creías antes de verlo?» con dos opciones; **objeto_cotidiano a 45–50 s desde la tanda del 19-12**; tu_cerebro con la acción ya visible en el fotograma 0.
+- 18-12-2026: IG 17-12 = 719 vistas (+118 % frente al 16-12, pero −75 % frente al 13-12), 0 compartidos; FB 1.125 impresiones (+1 %), 52 seguidores; YouTube sin datos (cuota de la API de Windsor agotada). PV93 (mito de la moneda) fue el mejor del día (473 IG, 34 % de skip); PV92 (Stroop) se repite (visionado 128 %) pero 48 % de skip; PV94 (historia de 37 s a las 21:30) 48 vistas.
+- 18-12-2026: **historia_larga pasa a las 18:00** (franja donde 13 de 13 fugas de 50–56 s pasaron de 1.200) y **tu_cerebro a las 21:30** con la acción hecha en el fotograma 0. objeto_cotidiano con marco de mito («no es un fallo») y de temporada (viajes de Navidad). Tanda del 19-12: PV98 objeto_cotidiano (ventanilla del avión, 13:00, 42,4 s), PV100 historia_larga (fuga en globo de la RDA, 18:00, 55,7 s), PV99 tu_cerebro (salchicha flotante, 21:30, 35,5 s).
+- 18-12-2026: YouTube Shorts extra = 0 (sin datos de YouTube hoy y, hasta ayer, Shorts con 0–9 vistas y 0 suscriptores: la condición no se cumple; además la cuota de la API compartida se agota y hay que reservarla para los 3 shorts y el largo). Sexto largo: «Sobrevivieron a lo imposible: 6 historias reales» (PV22, PV35, PV39, PV43, PV14, PV16, PV11, PV18), programado para el 19-12 a las 16:00.
 
 ## Marcador de formatos (compartidos por 1.000 vistas / retención) — se rellena desde el 15-12
 | Día | historia_corta | que_pasaria_si | tu_cerebro |
@@ -59,12 +62,12 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | 15-12 | PV88 (21:30): IG 132 · 0 comp. · 28 % · skip 51,7 % · FB 229 | PV86 (13:00): IG 145 a 8,5 h · 0 comp. · 47 % · skip 38,2 % · FB 357 | **PV87 (18:00): IG 1.458 a 3,5 h · 5 comp. (3,4/1.000) · 57 % · skip 31,0 % · FB 267** |
 | 16-12 | PV90 (18:00, 37 s): IG 108 · 0 comp. · FB 212 | PV89 (13:00): IG 124 · 0 comp. · FB 380 | PV91 (21:30): IG 22 a 8 h · FB 442 |
 | 16-12 (24 h) | PV90: IG 108 · 22 % · skip 41 % · FB 212 | PV89: IG 124 · 42 % · skip 38,5 % · FB 389 | PV91: IG 30 · 27 % · skip 52 % · FB 464 |
-| 17-12 | PV94 (21:30, 37,5 s) | PV93 (13:00, 32 s) | PV92 (18:00, 30 s) |
+| 17-12 | PV94 (21:30, 37,5 s): IG 48 · 0 comp. · skip 36 % · FB 240 | PV93 (13:00, 32 s): IG 473 · 0 comp. · skip 34 % · FB 478 | PV92 (18:00, 30 s): IG 143 · 0 comp. · skip 48 % · visionado 128 % · FB 355 |
 
 ## Formatos desde el 18-12 (día 5)
 | Formato | Hueco | Duración | Estado |
 |---|---|---|---|
-| tu_cerebro | 18:00 | 25–35 s | Ganador (compartidos) |
-| historia_larga | 21:30 | 50–56 s | Vuelve (vistas IG + FB) |
+| tu_cerebro | 21:30 (desde el 19-12; antes 18:00) | 25–35 s | Ganador (compartidos) |
+| historia_larga | 18:00 (desde el 19-12; antes 21:30) | 50–56 s | Vuelve (vistas IG + FB) |
 | objeto_cotidiano | 13:00 | 35–40 s | Nuevo (FB + compartidos de PV77) |
 | historia_corta / que_pasaria_si | — | — | Retirados el 17-12 |
