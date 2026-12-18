@@ -1,0 +1,46 @@
+{
+ "duracion": 513.8,
+ "capitulos": [
+  {
+   "id": "PV22",
+   "titulo": "3 DÍAS EN EL FONDO DEL MAR",
+   "inicio": 23.25
+  },
+  {
+   "id": "PV35",
+   "titulo": "LO DIERON POR MUERTO EN EL EVEREST (1)",
+   "inicio": 94.55
+  },
+  {
+   "id": "PV39",
+   "titulo": "…Y ENTRÓ ANDANDO EN EL CAMPAMENTO (2)",
+   "inicio": 161.45
+  },
+  {
+   "id": "PV43",
+   "titulo": "EL RESCATE MÁS ALTO DEL EVEREST (3)",
+   "inicio": 228.38
+  },
+  {
+   "id": "PV14",
+   "titulo": "133 DÍAS SOLO EN UNA BALSA",
+   "inicio": 297.21
+  },
+  {
+   "id": "PV16",
+   "titulo": "9 DÍAS PERDIDO EN EL SÁHARA",
+   "inicio": 350.21
+  },
+  {
+   "id": "PV11",
+   "titulo": "UNA BARRA DE HIERRO LE ATRAVESÓ LA CABEZA",
+   "inicio": 405.75
+  },
+  {
+   "id": "PV18",
+   "titulo": "64 DÍAS VOLANDO SIN ATERRIZAR",
+   "inicio": 458.75
+  }
+ ],
+ "mb": 73.0
+}

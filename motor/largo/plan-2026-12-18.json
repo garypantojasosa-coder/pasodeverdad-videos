@@ -1,0 +1,58 @@
+{
+ "titulo_intro": [
+  "SOBREVIVIERON",
+  "A LO IMPOSIBLE",
+  "6 HISTORIAS REALES"
+ ],
+ "intro_guion": "Nadie debería haber sobrevivido a esto... y ellos sí. Un cocinero atrapado tres días en el fondo del mar. Un alpinista al que dieron por muerto en el Everest... dos veces. Un marinero ciento treinta y tres días solo en una balsa. Seis historias reales y comprobadas. Y la primera... pasó a treinta metros bajo el agua. Empezamos.",
+ "capitulos": [
+  {
+   "id": "PV22",
+   "video": "videos/PV22_Tres_dias_en_el_fondo_del_mar.mp4",
+   "titulo": "3 DÍAS EN EL FONDO DEL MAR",
+   "recorte_final": 2.0
+  },
+  {
+   "id": "PV35",
+   "video": "videos/PV35_Beck_Weathers_parte1.mp4",
+   "titulo": "LO DIERON POR MUERTO EN EL EVEREST (1)",
+   "recorte_final": 2.0
+  },
+  {
+   "id": "PV39",
+   "video": "videos/PV39_Beck_Weathers_parte2.mp4",
+   "titulo": "…Y ENTRÓ ANDANDO EN EL CAMPAMENTO (2)",
+   "recorte_final": 2.0
+  },
+  {
+   "id": "PV43",
+   "video": "videos/PV43_Beck_Weathers_parte3.mp4",
+   "titulo": "EL RESCATE MÁS ALTO DEL EVEREST (3)",
+   "recorte_final": 2.0
+  },
+  {
+   "id": "PV14",
+   "video": "videos/PV14_133_dias_en_una_balsa.mp4",
+   "titulo": "133 DÍAS SOLO EN UNA BALSA",
+   "recorte_final": 2.0
+  },
+  {
+   "id": "PV16",
+   "video": "videos/PV16_Nueve_dias_perdido_en_el_Sahara.mp4",
+   "titulo": "9 DÍAS PERDIDO EN EL SÁHARA",
+   "recorte_final": 2.0
+  },
+  {
+   "id": "PV11",
+   "video": "videos/PV11_La_barra_de_hierro.mp4",
+   "titulo": "UNA BARRA DE HIERRO LE ATRAVESÓ LA CABEZA",
+   "recorte_final": 2.0
+  },
+  {
+   "id": "PV18",
+   "video": "videos/PV18_64_dias_sin_aterrizar.mp4",
+   "titulo": "64 DÍAS VOLANDO SIN ATERRIZAR",
+   "recorte_final": 2.0
+  }
+ ]
+}
