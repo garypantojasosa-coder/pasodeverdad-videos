@@ -1,0 +1,61 @@
+{
+ "duracion": 572.3,
+ "capitulos": [
+  {
+   "id": "PV97",
+   "titulo": "EL DEDO QUE NO PODRÁS LEVANTAR",
+   "inicio": 21.73
+  },
+  {
+   "id": "PV99",
+   "titulo": "LA SALCHICHA FLOTANTE",
+   "inicio": 54.37
+  },
+  {
+   "id": "PV34",
+   "titulo": "TU OJO TIENE UN PUNTO CIEGO",
+   "inicio": 88.67
+  },
+  {
+   "id": "PV38",
+   "titulo": "EL BRAZO QUE SUBE SOLO",
+   "inicio": 144.78
+  },
+  {
+   "id": "PV46",
+   "titulo": "¿CUÁNTOS PUNTOS NEGROS VES?",
+   "inicio": 213.78
+  },
+  {
+   "id": "PV42",
+   "titulo": "¿TIENES ESTE TENDÓN?",
+   "inicio": 276.29
+  },
+  {
+   "id": "PV32",
+   "titulo": "POR QUÉ SE ARRUGAN LOS DEDOS EN EL AGUA",
+   "inicio": 338.96
+  },
+  {
+   "id": "PV28",
+   "titulo": "¿CÓMO SABE LA PASTILLA DÓNDE TE DUELE?",
+   "inicio": 402.13
+  },
+  {
+   "id": "PV98",
+   "titulo": "EL AGUJERITO DE LA VENTANILLA DEL AVIÓN",
+   "inicio": 447.13
+  },
+  {
+   "id": "PV95",
+   "titulo": "EL BOLSILLO MINI DE TUS VAQUEROS",
+   "inicio": 488.29
+  },
+  {
+   "id": "PV31",
+   "titulo": "TU NEVERA NO FABRICA FRÍO",
+   "inicio": 524.73
+  }
+ ],
+ "mb": 81.2
+}

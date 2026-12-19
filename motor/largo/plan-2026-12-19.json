@@ -1,0 +1,17 @@
+{
+ "titulo_intro": ["11 COSAS QUE", "PUEDES COMPROBAR", "AHORA MISMO"],
+ "intro_guion": "Tu cuerpo te engaña todos los días... y hoy lo vas a pillar. Un dedo que no puedes levantar. Una salchicha que flota entre tus dedos. Un punto en el que tu ojo no ve nada. Once cosas que puedes comprobar ahora mismo, sin moverte del sofá. Ten las manos preparadas... porque la primera falla casi siempre. Empezamos.",
+ "capitulos": [
+  {"id": "PV97", "video": "videos/PV97_Dedo_que_no_se_levanta.mp4", "titulo": "EL DEDO QUE NO PODRÁS LEVANTAR", "recorte_final": 1.2},
+  {"id": "PV99", "video": "videos/PV99_Salchicha_flotante.mp4", "titulo": "LA SALCHICHA FLOTANTE", "recorte_final": 1.2},
+  {"id": "PV34", "video": "videos/PV34_Pruebalo_punto_ciego.mp4", "titulo": "TU OJO TIENE UN PUNTO CIEGO", "recorte_final": 2.0},
+  {"id": "PV38", "video": "videos/PV38_Pruebalo_brazo_sube_solo.mp4", "titulo": "EL BRAZO QUE SUBE SOLO", "recorte_final": 2.0},
+  {"id": "PV46", "video": "videos/PV46_Pruebalo_rejilla_puntos.mp4", "titulo": "¿CUÁNTOS PUNTOS NEGROS VES?", "recorte_final": 2.0},
+  {"id": "PV42", "video": "videos/PV42_Pruebalo_palmar_largo.mp4", "titulo": "¿TIENES ESTE TENDÓN?", "recorte_final": 2.0},
+  {"id": "PV32", "video": "videos/PV32_Por_que_se_arrugan_los_dedos.mp4", "titulo": "POR QUÉ SE ARRUGAN LOS DEDOS EN EL AGUA", "recorte_final": 2.0},
+  {"id": "PV28", "video": "videos/PV28_Como_sabe_la_pastilla_donde_te_duele.mp4", "titulo": "¿CÓMO SABE LA PASTILLA DÓNDE TE DUELE?", "recorte_final": 2.0},
+  {"id": "PV98", "video": "videos/PV98_Agujerito_ventanilla_avion.mp4", "titulo": "EL AGUJERITO DE LA VENTANILLA DEL AVIÓN", "recorte_final": 1.2},
+  {"id": "PV95", "video": "videos/PV95_Bolsillo_mini_vaqueros.mp4", "titulo": "EL BOLSILLO MINI DE TUS VAQUEROS", "recorte_final": 1.2},
+  {"id": "PV31", "video": "videos/PV31_Tu_nevera_no_fabrica_frio.mp4", "titulo": "TU NEVERA NO FABRICA FRÍO", "recorte_final": 2.0}
+ ]
+}
