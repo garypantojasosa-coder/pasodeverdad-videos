@@ -84,3 +84,4 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | tu_cerebro (con las manos, orden en el fotograma 0) | 18:00 y 21:30 | 30–36 s | Ganador (PV87 1.499, PV97 1.375 + 1.100 FB) |
 | mito (lo que todo el mundo cree, de temporada si se puede) | 13:00 | 30–35 s | En prueba (PV93 915) |
 | historia_larga / objeto_cotidiano | — | — | Retirados el 19-12 (pendientes de PV98 y PV100, que salen hoy) |
+- 19-12-2026 (13:00): IG 18-12 = 2.103 vistas (+116 %), 1 compartido (0,5/1.000); FB 1.909 (+64 %), 56 seguidores; YouTube Analytics parado desde el 16-12. PV98 publicado en las tres redes. Cambios: tu_cerebro de manos fijo a las 18:00 y 21:30 (también la tanda del 21-12); CTA de reto a dos («pruébalo con quien tengas al lado») en todos los tu_cerebro desde la tanda del 21-12; YouTube sin Shorts extra y largo del 21-12 otra vez de «pruébalo».
