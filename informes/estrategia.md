@@ -57,6 +57,10 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 
 - 18-12-2026 (13:00): IG 17-12 cerrado = 972 vistas (+195 %), FB 1.159 (+4 %), YouTube 24 vistas el 15-12 (largos). **PV93 (mito de la moneda) 901 vistas en IG, 33 % de skip**: entra el formato «mito» en el hueco de las 13:00 desde la tanda del 20-12 (alternando con objeto_cotidiano). historia_larga a las 18:00 adelantada a HOY (PV96 a las 18:00, PV97 a las 21:30). El largo del 20-12 vuelve a historias de supervivencia/guerra. PV95 publicado en las tres redes.
 
+- 19-12-2026: **tu_cerebro de manos gana claramente** (PV97 dedo anular, 21:30: IG 1.375 vistas + 1 compartido, FB 1.100 — el mejor Reel de FB desde el 13-12). Junto con PV87 (1.499), son los únicos shorts nuevos que pasan de 1.300: prueba con las manos, orden en la primera frase, se hace en el momento. IG 18-12: alcance 1.684 (+108 %); FB 1.901 impresiones (+64 %), 55 seguidores. historia_larga (PV96 207) y objeto_cotidiano (PV95 149) pierden 2 días seguidos → SALEN.
+- 19-12-2026: tanda del 20-12: PV103 mito (Papá Noel no es rojo por Coca-Cola, 13:00, 33 s), PV101 tu_cerebro (manos cruzadas, 18:00, 33,4 s, necesita a otra persona), PV102 tu_cerebro (agujero en la mano con un tubo de papel, 21:30, 35,8 s).
+- 19-12-2026: YouTube Shorts extra = 0 (Shorts en 0–9 vistas, Analytics solo hasta el 16-12; la condición no se cumple). Séptimo largo: «11 cosas que puedes comprobar ahora mismo» (PV97, PV99, PV34, PV38, PV46, PV42, PV32, PV28, PV98, PV95, PV31), programado para el 20-12 a las 16:00. Los largos «pruébalo/curiosidades» son los que más vistas sacan (26 en un día).
+
 ## Marcador de formatos (compartidos por 1.000 vistas / retención) — se rellena desde el 15-12
 | Día | historia_corta | que_pasaria_si | tu_cerebro |
 |---|---|---|---|
@@ -73,3 +77,10 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | historia_larga | 18:00 (desde el 19-12; antes 21:30) | 50–56 s | Vuelve (vistas IG + FB) |
 | objeto_cotidiano | 13:00 | 35–40 s | Nuevo (FB + compartidos de PV77) |
 | historia_corta / que_pasaria_si | — | — | Retirados el 17-12 |
+
+## Formatos desde el 20-12
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| tu_cerebro (con las manos, orden en el fotograma 0) | 18:00 y 21:30 | 30–36 s | Ganador (PV87 1.499, PV97 1.375 + 1.100 FB) |
+| mito (lo que todo el mundo cree, de temporada si se puede) | 13:00 | 30–35 s | En prueba (PV93 915) |
+| historia_larga / objeto_cotidiano | — | — | Retirados el 19-12 (pendientes de PV98 y PV100, que salen hoy) |
