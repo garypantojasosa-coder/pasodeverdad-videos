@@ -96,3 +96,4 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | tu_cerebro (manos/cuerpo, acción en el fotograma 0, final de comparar) | 18:00 y 21:30 | 27–35 s | Ganador (PV87, PV97, PV99 > 1.300) |
 | mito de temporada / objeto con marco de mito | 13:00 | 30–42 s | 2.º (PV98 1.127, PV93 917) |
 | historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
+- 20-12-2026 (13:00): IG 19-12 cerrado = 2.959 vistas (+41 %), 49 cuentas que interactúan; FB 2.182 (+14 %), 58 seguidores; YouTube Analytics parado en el 17-12. PV103 (mito Papá Noel) publicado en las tres redes. Cambios: final de dos opciones en pantalla («SÍ / NO») + «mándaselo y comparad» desde la tanda del 22-12; mito de temporada fijo a las 13:00 hasta Reyes (roscón/campanadas para el 22-12), prioritario por Facebook; YouTube sin Shorts extra y largo del 22-12 de supervivencia.
