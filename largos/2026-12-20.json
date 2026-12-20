@@ -1,0 +1,51 @@
+{
+ "duracion": 527.6,
+ "capitulos": [
+  {
+   "id": "PV96",
+   "titulo": "ESCAPÓ DISFRAZADA DE AMO BLANCO",
+   "inicio": 24.58
+  },
+  {
+   "id": "PV100",
+   "titulo": "LA FUGA EN UN GLOBO HECHO EN CASA",
+   "inicio": 79.11
+  },
+  {
+   "id": "PV90",
+   "titulo": "LA FUGA CON UNA PISTOLA DE MADERA",
+   "inicio": 133.61
+  },
+  {
+   "id": "PV94",
+   "titulo": "OPERÓ EN UNA GUERRA SIN SER MÉDICO",
+   "inicio": 169.31
+  },
+  {
+   "id": "PV48",
+   "titulo": "NANCY WAKE, LA ESPÍA MÁS BUSCADA",
+   "inicio": 205.61
+  },
+  {
+   "id": "PV52",
+   "titulo": "LA ESPÍA QUE ENGAÑÓ A LA GESTAPO",
+   "inicio": 275.48
+  },
+  {
+   "id": "PV60",
+   "titulo": "LOS ESQUIADORES QUE FRENARON LA BOMBA",
+   "inicio": 337.98
+  },
+  {
+   "id": "PV65",
+   "titulo": "EL PLAN DE LAS BOMBAS MURCIÉLAGO",
+   "inicio": 397.48
+  },
+  {
+   "id": "PV08",
+   "titulo": "LA GUERRA QUE GANARON LOS EMÚS",
+   "inicio": 455.25
+  }
+ ],
+ "mb": 75.1
+}
