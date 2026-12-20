@@ -1,0 +1,15 @@
+{
+ "titulo_intro": ["9 HISTORIAS REALES", "TAN LOCAS QUE PARECEN", "DE PELÍCULA"],
+ "intro_guion": "Una mujer que escapó disfrazada de amo... un globo cosido en secreto para cruzar una frontera... y un ejército que perdió una guerra contra unos pájaros. Parecen películas, pero pasaron de verdad. Hoy te traigo nueve historias reales tan locas que cuesta creerlas. Todas están comprobadas. Y quédate hasta el final, porque la última es la más absurda de todas. Empezamos.",
+ "capitulos": [
+  {"id": "PV96", "video": "videos/PV96_Disfrazada_de_amo.mp4", "titulo": "ESCAPÓ DISFRAZADA DE AMO BLANCO", "recorte_final": 1.2},
+  {"id": "PV100", "video": "videos/PV100_Globo_hecho_en_casa.mp4", "titulo": "LA FUGA EN UN GLOBO HECHO EN CASA", "recorte_final": 1.2},
+  {"id": "PV90", "video": "videos/PV90_Pistola_de_madera.mp4", "titulo": "LA FUGA CON UNA PISTOLA DE MADERA", "recorte_final": 1.2},
+  {"id": "PV94", "video": "videos/PV94_Opero_sin_ser_medico.mp4", "titulo": "OPERÓ EN UNA GUERRA SIN SER MÉDICO", "recorte_final": 1.2},
+  {"id": "PV48", "video": "videos/PV48_Nancy_Wake_espia.mp4", "titulo": "NANCY WAKE, LA ESPÍA MÁS BUSCADA", "recorte_final": 2.0},
+  {"id": "PV52", "video": "videos/PV52_Skarbek_Gestapo.mp4", "titulo": "LA ESPÍA QUE ENGAÑÓ A LA GESTAPO", "recorte_final": 2.0},
+  {"id": "PV60", "video": "videos/PV60_Gunnerside_esquiadores.mp4", "titulo": "LOS ESQUIADORES QUE FRENARON LA BOMBA", "recorte_final": 2.0},
+  {"id": "PV65", "video": "videos/PV65_Murcielagos_bomba.mp4", "titulo": "EL PLAN DE LAS BOMBAS MURCIÉLAGO", "recorte_final": 2.0},
+  {"id": "PV08", "video": "videos/PV08_La_guerra_de_los_emus.mp4", "titulo": "LA GUERRA QUE GANARON LOS EMÚS", "recorte_final": 2.0}
+ ]
+}

@@ -85,3 +85,14 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | mito (lo que todo el mundo cree, de temporada si se puede) | 13:00 | 30–35 s | En prueba (PV93 915) |
 | historia_larga / objeto_cotidiano | — | — | Retirados el 19-12 (pendientes de PV98 y PV100, que salen hoy) |
 - 19-12-2026 (13:00): IG 18-12 = 2.103 vistas (+116 %), 1 compartido (0,5/1.000); FB 1.909 (+64 %), 56 seguidores; YouTube Analytics parado desde el 16-12. PV98 publicado en las tres redes. Cambios: tu_cerebro de manos fijo a las 18:00 y 21:30 (también la tanda del 21-12); CTA de reto a dos («pruébalo con quien tengas al lado») en todos los tu_cerebro desde la tanda del 21-12; YouTube sin Shorts extra y largo del 21-12 otra vez de «pruébalo».
+
+- 20-12-2026: IG 19-12 = **2.918 vistas (+39 %, mejor día desde el 13-12)**, 1 compartido; FB 2.139 impresiones (+12 %), 58 seguidores; YouTube: el largo de supervivencia sacó 45 vistas en su primer día. **PV99 (manos, 21:30) 1.360** → tu_cerebro de manos FIJO en 18:00 y 21:30. **PV98 (objeto con marco de mito, 13:00) 1.127 en IG y 1.122 en FB** → mito de temporada fijo a las 13:00. PV100 (historia de 56 s, 18:00) 146: la historia larga queda retirada.
+- 20-12-2026: tanda del 21-12: PV104 mito (uvas de Nochevieja, 13:00, 31 s), PV106 tu_cerebro (enrollar la lengua, 18:00, 28 s), PV105 tu_cerebro (ojo dominante con las manos, 21:30, 33 s). Nuevo: CTA de COMPARAR el resultado con otra persona. Descartado a mitad de producción un short del brazo que sube solo (ya existía como PV38).
+- 20-12-2026: YouTube Shorts extra = 0 (Shorts en 0–14 vistas; la condición no se cumple). Octavo largo: «9 historias reales tan locas que parecen de película» (PV96, PV100, PV90, PV94, PV48, PV52, PV60, PV65, PV08), programado para el 21-12 a las 16:00. Los largos alternan «pruébalo/curiosidades» e «historias»: son los dos tipos con más vistas.
+
+## Formatos desde el 21-12
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| tu_cerebro (manos/cuerpo, acción en el fotograma 0, final de comparar) | 18:00 y 21:30 | 27–35 s | Ganador (PV87, PV97, PV99 > 1.300) |
+| mito de temporada / objeto con marco de mito | 13:00 | 30–42 s | 2.º (PV98 1.127, PV93 917) |
+| historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
