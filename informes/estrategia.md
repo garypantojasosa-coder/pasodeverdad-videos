@@ -108,3 +108,4 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | tu_cerebro de manos (revelación visual + comparar/competir) | 13:00 (prueba), 18:00 y 21:30 | 30–33 s | Ganador claro (5 de 5 > 1.250 en IG) |
 | mito de temporada | 13:00 del 21-12 (PV104) | 31 s | En duda en IG (PV103 262), bueno en FB (1.247) |
 | historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
+- 21-12-2026 (13:00): IG 20-12 cerrado = 3.571 vistas (+21 %), FB 4.014 (+83 %), 61 seguidores. PV104 (mito uvas) publicado en las tres redes. Cambios: el hueco de las 13:00 se decide comparando PV104 (mito, 21-12) con PV109 (manos, 22-12) a ~24 h; si PV109 dobla, mito solo como extra de Facebook desde el 24-12. Toda prueba de manos con revelación para enseñar. Shorts de YouTube con título de reto («¿Puedes…?») desde la tanda del 23-12.
