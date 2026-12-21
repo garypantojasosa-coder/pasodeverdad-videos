@@ -1,0 +1,51 @@
+{
+ "duracion": 571.2,
+ "capitulos": [
+  {
+   "id": "PV13",
+   "titulo": "LE CAYÓ UN METEORITO EN EL SOFÁ",
+   "inicio": 26.91
+  },
+  {
+   "id": "PV41",
+   "titulo": "¿EINSTEIN SUSPENDIÓ MATEMÁTICAS?",
+   "inicio": 79.91
+  },
+  {
+   "id": "PV37",
+   "titulo": "¿EL TRIÁNGULO DE LAS BERMUDAS?",
+   "inicio": 149.11
+  },
+  {
+   "id": "PV103",
+   "titulo": "¿PAPÁ NOEL ES ROJO POR COCA-COLA?",
+   "inicio": 218.75
+  },
+  {
+   "id": "PV23",
+   "titulo": "FUE A LA GUERRA SIN UN ARMA",
+   "inicio": 250.69
+  },
+  {
+   "id": "PV33",
+   "titulo": "¿UN AVIÓN ATERRIZÓ 37 AÑOS DESPUÉS?",
+   "inicio": 321.99
+  },
+  {
+   "id": "PV20",
+   "titulo": "EL MICROONDAS NACIÓ POR UNA BARRITA",
+   "inicio": 394.15
+  },
+  {
+   "id": "PV45",
+   "titulo": "¿LOS LEMMINGS SE SUICIDAN?",
+   "inicio": 447.92
+  },
+  {
+   "id": "PV19",
+   "titulo": "LA EPIDEMIA DE BAILE DE 1518",
+   "inicio": 517.49
+  }
+ ],
+ "mb": 77.0
+}

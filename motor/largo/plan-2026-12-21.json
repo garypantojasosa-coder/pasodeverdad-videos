@@ -1,0 +1,15 @@
+{
+ "titulo_intro": ["¿PASÓ DE VERDAD?", "9 HISTORIAS QUE TODO", "EL MUNDO CUENTA"],
+ "intro_guion": "Un meteorito que cae encima de una mujer dormida... un avión que aterriza treinta y siete años tarde... y un Einstein que suspende matemáticas. Todo el mundo cuenta estas historias. Pero, ¿pasaron de verdad? Unas son ciertas... y otras, mentiras que te has creído toda la vida. Hoy te traigo nueve, comprobadas una a una. Intenta adivinar cuáles son verdad antes de que te lo diga. Empezamos.",
+ "capitulos": [
+  {"id": "PV13", "video": "videos/PV13_El_meteorito_del_sofa.mp4", "titulo": "LE CAYÓ UN METEORITO EN EL SOFÁ", "recorte_final": 2.0},
+  {"id": "PV41", "video": "videos/PV41_Einstein_paso_de_verdad.mp4", "titulo": "¿EINSTEIN SUSPENDIÓ MATEMÁTICAS?", "recorte_final": 2.0},
+  {"id": "PV37", "video": "videos/PV37_Triangulo_Bermudas_paso_de_verdad.mp4", "titulo": "¿EL TRIÁNGULO DE LAS BERMUDAS?", "recorte_final": 2.0},
+  {"id": "PV103", "video": "videos/PV103_Papa_Noel_rojo_Coca_Cola.mp4", "titulo": "¿PAPÁ NOEL ES ROJO POR COCA-COLA?", "recorte_final": 1.2},
+  {"id": "PV23", "video": "videos/PV23_Fue_a_la_guerra_sin_un_arma.mp4", "titulo": "FUE A LA GUERRA SIN UN ARMA", "recorte_final": 2.0},
+  {"id": "PV33", "video": "videos/PV33_Vuelo_914_paso_de_verdad.mp4", "titulo": "¿UN AVIÓN ATERRIZÓ 37 AÑOS DESPUÉS?", "recorte_final": 2.0},
+  {"id": "PV20", "video": "videos/PV20_El_microondas_y_la_barrita.mp4", "titulo": "EL MICROONDAS NACIÓ POR UNA BARRITA", "recorte_final": 2.0},
+  {"id": "PV45", "video": "videos/PV45_Lemmings_paso_de_verdad.mp4", "titulo": "¿LOS LEMMINGS SE SUICIDAN?", "recorte_final": 2.0},
+  {"id": "PV19", "video": "videos/PV19_La_epidemia_de_baile.mp4", "titulo": "LA EPIDEMIA DE BAILE DE 1518", "recorte_final": 2.0}
+ ]
+}

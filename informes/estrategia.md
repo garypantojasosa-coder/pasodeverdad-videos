@@ -97,3 +97,14 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | mito de temporada / objeto con marco de mito | 13:00 | 30–42 s | 2.º (PV98 1.127, PV93 917) |
 | historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
 - 20-12-2026 (13:00): IG 19-12 cerrado = 2.959 vistas (+41 %), 49 cuentas que interactúan; FB 2.182 (+14 %), 58 seguidores; YouTube Analytics parado en el 17-12. PV103 (mito Papá Noel) publicado en las tres redes. Cambios: final de dos opciones en pantalla («SÍ / NO») + «mándaselo y comparad» desde la tanda del 22-12; mito de temporada fijo a las 13:00 hasta Reyes (roscón/campanadas para el 22-12), prioritario por Facebook; YouTube sin Shorts extra y largo del 22-12 de supervivencia.
+
+- 21-12-2026: **mejor día del plan en las tres redes**: IG 20-12 = 3.562 vistas (+20 %), 72 cuentas que interactúan (+47 %), 4 compartidos (todos de PV102, 3,2/1.000); FB 3.728 impresiones (+70 %), 60 seguidores; YouTube 54 vistas el 18-12 (último dato). PV101 (manos cruzadas, 18:00) 1.606 IG + 1.408 FB con 28,8 % de skip: 5.º tu_cerebro de manos seguido por encima de 1.250. PV103 (mito Papá Noel) 262 en IG pero 1.247 en FB.
+- 21-12-2026: **tanda del 22-12 = 3 tu_cerebro de manos** (prueba de un día del formato ganador también a las 13:00): PV109 boli de goma (13:00, 31,6 s), PV107 círculo y cuadrado a la vez (18:00, 30 s, reto de competir), PV108 qué pulgar queda arriba (21:30, 31,2 s, comparar). Cada uno con una revelación visual para enseñar (lo que tuvieron PV87 y PV102, los únicos con compartidos).
+- 21-12-2026: YouTube Shorts extra = 0 (Shorts 0–9 vistas). Noveno largo: «¿PASÓ DE VERDAD? 9 historias que todos creen: ¿verdad o mentira?» (PV13, PV41, PV37, PV103, PV23, PV33, PV20, PV45, PV19), programado para el 22-12 a las 16:00. Ya no quedan shorts de supervivencia/guerra libres en 30 días: los largos tendrán que reutilizar tras 30 días o mezclar temas; a partir del 13-01 vuelven a quedar libres los de las primeras recopilaciones.
+
+## Formatos desde el 22-12
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| tu_cerebro de manos (revelación visual + comparar/competir) | 13:00 (prueba), 18:00 y 21:30 | 30–33 s | Ganador claro (5 de 5 > 1.250 en IG) |
+| mito de temporada | 13:00 del 21-12 (PV104) | 31 s | En duda en IG (PV103 262), bueno en FB (1.247) |
+| historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
