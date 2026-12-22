@@ -1,4 +1,4 @@
-# Diagnóstico – 22-12-2026 (Windsor ~05:50 Canarias; YouTube sin datos: cuota diaria de la API de Windsor agotada hasta las 08:00)
+# Diagnóstico – 22-12-2026 (Windsor ~05:50 Canarias; YouTube leído a las 08:05, Analytics solo hasta el 19-12)
 
 ## Cifras de ayer (21-12) frente a anteayer (20-12)
 | Red | 20-12 | 21-12 | Cambio |
@@ -10,7 +10,7 @@
 | Facebook (impresiones de la página) | 4.020 | **1.041** | −74 % (posible dato a medias) |
 | Facebook (vistas de vídeo) | 1.931 | 484 | −75 % |
 | Facebook (seguidores) | 61 | 62 | +1 |
-| YouTube | — | sin datos (cuota) | — |
+| YouTube (canal, último dato de Analytics) | 18-12: 54 vistas, 96 min | **19-12: 91 vistas, 202 min** | +69 % (récord) |
 
 ## Shorts del 21-12 (IG vistas · skip 3 s · visionado medio · compartidos · guardados · FB impresiones), a ~8–17 h
 | Short | Formato | Hora | IG | Skip | Visionado | Comp. | Guard. | FB |
@@ -33,4 +33,4 @@
 ## Regla para mañana
 - Si PV109 (boli, 13:00 de hoy) pasa de 1.000 en IG, tu_cerebro se queda en los 3 huecos y el formato nuevo entra solo como cuarto video de Facebook.
 - Si PV111 o PV112 sacan ≥ 3 compartidos por 1.000, el gancho «hazlo con alguien / mándaselo a X que lo haga» pasa a ser obligatorio en todos.
-- YouTube Shorts extra = 0 (sin datos de YouTube hoy; hasta el 21-12 los Shorts seguían en 0–16 vistas).
+- YouTube: los largos «pruébalo» son lo más visto del canal (11 cosas 101, 14 curiosidades 75, supervivencia 71); el mejor Short tiene 20 (manos cruzadas). YouTube Shorts extra = 0: los Shorts rinden ~80 veces menos que en Instagram.
