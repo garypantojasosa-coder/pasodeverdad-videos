@@ -1,0 +1,85 @@
+{
+ "titulo_intro": [
+  "10 TRUCOS QUE TU",
+  "CEREBRO NO PUEDE EVITAR",
+  "PRUÉBALOS AHORA"
+ ],
+ "intro_guion": "En los próximos minutos vas a mover el dedo equivocado sin querer... vas a ver un agujero en tu propia mano... y vas a notar el dedo de otra persona como si fuera de corcho. Son diez trucos que tu cerebro no puede evitar, y todos tienen detrás un experimento de verdad. No los mires solo: hazlos. Y si tienes a alguien al lado, mejor todavía. Empezamos. Te recomiendo verlo con alguien cerca: varios de estos trucos son mucho más divertidos en pareja.",
+ "capitulos": [
+  {
+   "id": "PV101",
+   "video": "videos/PV101_Manos_cruzadas_dedo_equivocado.mp4",
+   "titulo": "VAS A MOVER EL DEDO EQUIVOCADO",
+   "recorte_final": 1.2,
+   "intro": "Número uno, el que más os ha gustado. Para este necesitas a otra persona que te señale un dedo. Estira los brazos delante de ti y prepárate, porque casi nadie lo consigue a la primera. Si fallas, tranquilo: le pasa a casi todo el mundo, y ahora verás por qué."
+  },
+  {
+   "id": "PV105",
+   "video": "videos/PV105_Ojo_dominante.mp4",
+   "titulo": "¿QUÉ OJO MANDA EN TU CARA?",
+   "recorte_final": 1.2,
+   "intro": "Número dos. Tienes un ojo que manda... y seguramente no sabes cuál. Busca algo lejano para mirar, una lámpara o una puerta, y junta las manos delante de la cara. Y atento al final, porque no siempre coincide con la mano con la que escribes."
+  },
+  {
+   "id": "PV106",
+   "video": "videos/PV106_Enrollar_la_lengua.mp4",
+   "titulo": "¿PUEDES ENROLLAR LA LENGUA?",
+   "recorte_final": 1.2,
+   "intro": "Número tres. Esto te lo explicaron mal en el colegio. Antes de verlo, intenta enrollar la lengua... y acuérdate de si te ha salido, porque la respuesta te va a sorprender. Pregúntale también a quien tengas al lado, y comparad."
+  },
+  {
+   "id": "PV102",
+   "video": "videos/PV102_Agujero_en_la_mano.mp4",
+   "titulo": "UN AGUJERO EN TU MANO",
+   "recorte_final": 1.2,
+   "intro": "Número cuatro, el que más habéis compartido. Coge una hoja de papel, la que sea. En diez segundos vas a ver un agujero en mitad de tu mano. Enróllala como un catalejo y espera a que te diga dónde poner la otra mano."
+  },
+  {
+   "id": "PV109",
+   "video": "videos/PV109_Boli_de_goma.mp4",
+   "titulo": "TU BOLI ES DE GOMA",
+   "recorte_final": 1.2,
+   "intro": "Número cinco. Para este solo necesitas un boli o un lápiz. Cógelo y no lo sueltes... porque está a punto de volverse de goma. Luego enséñaselo a alguien sin explicarle nada, y mira su cara."
+  },
+  {
+   "id": "PV107",
+   "video": "videos/PV107_Circulo_y_cuadrado.mp4",
+   "titulo": "UN CÍRCULO Y UN CUADRADO A LA VEZ",
+   "recorte_final": 1.2,
+   "intro": "Número seis, un reto. Si tienes a alguien cerca, competid a ver quién aguanta más. Pon las dos manos delante, como si fueras a dibujar en el aire. Parece facilísimo... hasta que lo intentas con las dos a la vez."
+  },
+  {
+   "id": "PV108",
+   "video": "videos/PV108_Que_pulgar_queda_arriba.mp4",
+   "titulo": "¿QUÉ PULGAR QUEDA ARRIBA?",
+   "recorte_final": 1.2,
+   "intro": "Número siete. Este lo haces cientos de veces al día sin pensar. Antes de verlo, entrelaza los dedos de las manos, rápido, sin mirar... y no los muevas. Fíjate bien en qué pulgar ha quedado encima, porque luego te voy a pedir que lo cambies."
+  },
+  {
+   "id": "PV110",
+   "video": "videos/PV110_Agua_caliente_y_fria.mp4",
+   "titulo": "LA MISMA AGUA, CALIENTE Y FRÍA",
+   "recorte_final": 1.2,
+   "intro": "Número ocho, perfecto para hacer con niños. Necesitas tres cuencos de agua, y te prometo que tus dos manos no se van a poner de acuerdo. Uno con agua caliente, que no queme, otro con agua fría y otro con agua del grifo."
+  },
+  {
+   "id": "PV111",
+   "video": "videos/PV111_Dedo_de_corcho.mp4",
+   "titulo": "SU DEDO SE VUELVE DE CORCHO",
+   "recorte_final": 1.2,
+   "intro": "Número nueve. Busca a alguien, porque este no se puede hacer solo. Vais a juntar los dedos... y uno de los dos va a parecer de corcho. Lo descubrieron unos científicos en Suiza, y casi nadie lo conoce."
+  },
+  {
+   "id": "PV112",
+   "video": "videos/PV112_E_en_la_frente.mp4",
+   "titulo": "DIBUJA UNA E EN TU FRENTE",
+   "recorte_final": 1.2,
+   "intro": "Y número diez, el último. Este dice algo de ti. Hazlo antes de escuchar la explicación: con el dedo, dibuja una letra E en tu frente. Ya. Cuando lo tengas, mira hacia dónde apunta y escucha lo que significa."
+  }
+ ],
+ "cierre_titulo": [
+  "¿CUÁL TE HA SALIDO?",
+  "DÍMELO EN LOS COMENTARIOS"
+ ],
+ "cierre_guion": "¿Cuál te ha salido y cuál no? Dímelo en los comentarios, que los leo todos. ¿Y cuál le vas a hacer primero a tu familia en la cena de Navidad? Si quieres más trucos como estos, y más historias que parecen mentira pero pasaron de verdad, suscríbete. Nos vemos mañana."
+}

@@ -1,0 +1,60 @@
+{
+ "capitulos": [
+  {
+   "id": "PV101",
+   "titulo": "VAS A MOVER EL DEDO EQUIVOCADO",
+   "inicio": 29.0
+  },
+  {
+   "id": "PV105",
+   "titulo": "¿QUÉ OJO MANDA EN TU CARA?",
+   "inicio": 79.37
+  },
+  {
+   "id": "PV106",
+   "titulo": "¿PUEDES ENROLLAR LA LENGUA?",
+   "inicio": 127.77
+  },
+  {
+   "id": "PV102",
+   "titulo": "UN AGUJERO EN TU MANO",
+   "inicio": 169.6
+  },
+  {
+   "id": "PV109",
+   "titulo": "TU BOLI ES DE GOMA",
+   "inicio": 219.04
+  },
+  {
+   "id": "PV107",
+   "titulo": "UN CÍRCULO Y UN CUADRADO A LA VEZ",
+   "inicio": 263.17
+  },
+  {
+   "id": "PV108",
+   "titulo": "¿QUÉ PULGAR QUEDA ARRIBA?",
+   "inicio": 307.29
+  },
+  {
+   "id": "PV110",
+   "titulo": "LA MISMA AGUA, CALIENTE Y FRÍA",
+   "inicio": 354.09
+  },
+  {
+   "id": "PV111",
+   "titulo": "SU DEDO SE VUELVE DE CORCHO",
+   "inicio": 401.52
+  },
+  {
+   "id": "PV112",
+   "titulo": "DIBUJA UNA E EN TU FRENTE",
+   "inicio": 445.52
+  },
+  {
+   "id": "cierre",
+   "titulo": "¿CUÁL TE HA SALIDO?",
+   "inicio": 490.79
+  }
+ ],
+ "duracion": 508.9
+}
