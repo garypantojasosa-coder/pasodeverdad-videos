@@ -109,3 +109,14 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | mito de temporada | 13:00 del 21-12 (PV104) | 31 s | En duda en IG (PV103 262), bueno en FB (1.247) |
 | historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
 - 21-12-2026 (13:00): IG 20-12 cerrado = 3.571 vistas (+21 %), FB 4.014 (+83 %), 61 seguidores. PV104 (mito uvas) publicado en las tres redes. Cambios: el hueco de las 13:00 se decide comparando PV104 (mito, 21-12) con PV109 (manos, 22-12) a ~24 h; si PV109 dobla, mito solo como extra de Facebook desde el 24-12. Toda prueba de manos con revelación para enseñar. Shorts de YouTube con título de reto («¿Puedes…?») desde la tanda del 23-12.
+
+- 22-12-2026: IG 21-12 = 3.120 vistas (−13 %, 2.º mejor día del plan), 1 compartido (PV104 uvas); FB 1.041 impresiones (−74 %, posible dato a medias), 62 seguidores; YouTube sin datos (cuota de Windsor agotada). **PV105 ojo dominante 1.586 y PV106 lengua 1.304: 7 de 7 pruebas con el cuerpo por encima de 1.250 en IG.** PV104 (mito, 13:00) 243 → se cumple la regla: el mito sale de las 13:00.
+- 22-12-2026: **tanda del 23-12 = 3 tu_cerebro escritos para una persona concreta de las fiestas**: PV110 tres cuencos de agua «con los niños» (13:00, 33 s), PV111 dedo de corcho «con quien tengas al lado» (18:00, 31 s), PV112 la E en la frente «mándaselo a tu jefe» (21:30, 31 s).
+- 22-12-2026: YouTube Shorts extra = 0 (sin datos de YouTube; los Shorts seguían en 0–16 vistas). Décimo largo: «10 trucos que tu cerebro no puede evitar» (PV101, PV105, PV106, PV102, PV109, PV107, PV108, PV110, PV111, PV112) con **intro de Brian en cada capítulo** («coge un boli», «busca a alguien») para llegar a 8–9 min con los shorts de 30 s y subir la retención; programado para el 23-12 a las 16:00. recopilacion.py admite ahora `intro` por capítulo y `cierre_guion`.
+
+## Formatos desde el 23-12
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| tu_cerebro (prueba con el cuerpo, para hacer con una persona concreta) | 13:00, 18:00 y 21:30 | 30–34 s | Ganador (7 de 7 > 1.250 en IG) |
+| mito de temporada | — (solo como extra de Facebook si hace falta) | 31–33 s | Fuera de IG (243–272) |
+| historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
