@@ -132,3 +132,4 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | mito de temporada (para FB y para contar en la cena) | 13:00 | 30–33 s | El hueco de las 13:00 es para Facebook |
 | historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
 | Video largo de YouTube | cada 3 días, 16:00 | 8–9 min | Recopilación de los ~9 shorts nuevos + intros |
+- 23-12-2026 (13:00): IG 22-12 cerrado = 2.753 (−12 %), FB 1.255 (+19 %), YouTube 20-12 = 121 vistas (récord). PV110 publicado a las 13:00 en las tres redes. Cambios: reto «contra alguien» con ganador en todos los shorts desde la tanda del 25-12; las 13:00 se miden solo en FB (PV110 > 427 o el hueco pasa a ser solo temporada desde el 25-12); el largo del 27-12 se titula en formato «N pruebas para hacer en la cena de Navidad».
