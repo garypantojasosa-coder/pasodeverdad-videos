@@ -120,3 +120,15 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | tu_cerebro (prueba con el cuerpo, para hacer con una persona concreta) | 13:00, 18:00 y 21:30 | 30–34 s | Ganador (7 de 7 > 1.250 en IG) |
 | mito de temporada | — (solo como extra de Facebook si hace falta) | 31–33 s | Fuera de IG (243–272) |
 | historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
+
+- 23-12-2026: IG 22-12 = 2.748 vistas (−12 %), 1 compartido (PV107, reto de competir); FB 1.243 impresiones (+17 %), 63 seguidores; YouTube sin datos (cuota de Windsor agotada). **PV109 (manos, 13:00) 130 con el mismo skip/retención que PV107 (1.231, 18:00): la franja de las 13:00 no da segunda ronda en IG con ningún formato** → las 13:00 pasan a ser el hueco de Facebook (temas de temporada).
+- 23-12-2026: tanda del 24-12 (Nochebuena): PV113 mito renos hembras (13:00, 32 s, para FB y la cena), PV114 dedo en la frente y la silla (18:00, 33 s, reto para la cena «a tu cuñado»), PV115 suelo y alfombra (21:30, 33 s, prueba descalzo con giro de mito).
+- 23-12-2026: **VIDEO LARGO: de diario a cada 3 días.** Con 3 shorts nuevos al día (~90 s) es imposible llenar 8–10 min diarios sin repetir shorts en 30 días (hoy solo quedan PV82, PV104 y PV113–115 libres). El usuario autorizó cambiar el número de videos de YouTube. Próximo largo: montaje el 26-12 con PV113–PV121 + PV104 + PV82 e intros de Brian, publicado el 27-12 a las 16:00. Hoy no se sube largo. YouTube Shorts extra = 0.
+
+## Formatos desde el 24-12
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| tu_cerebro (prueba con el cuerpo; reto con otra persona o giro de mito) | 18:00 y 21:30 | 30–34 s | Ganador en IG (10 de 10 > 1.200 en esas franjas) |
+| mito de temporada (para FB y para contar en la cena) | 13:00 | 30–33 s | El hueco de las 13:00 es para Facebook |
+| historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
+| Video largo de YouTube | cada 3 días, 16:00 | 8–9 min | Recopilación de los ~9 shorts nuevos + intros |
