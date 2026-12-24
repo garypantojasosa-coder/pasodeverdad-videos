@@ -38,21 +38,21 @@ const SCENES=[
    let s=room()+wall(SX-150)+stander(SX,SY,SS,{lift:30*k,tilt:6*k+12*fall,p:{shock:.4+.5*fall,arms:[14,60+60*fall],elbows:[0,-20]}});
    return s+sticker(780,1000,'EL OTRO PIE',90,YEL,OUT,4,(lt-(A(16)-A(13)))/.3)+UST(700,1450,'¡NO PUEDES!',fall,RED,120,-8)}},
  {at:A(21)-.1,tr:'flash',cam:[[0,1.05,540,1200],[A(26)-A(21),1.0,540,1200]],draw:(lt)=>{let s=room()+person(Object.assign({},ME,{x:540,y:1620,s:1.25,smile:1,arms:[150,150],elbows:[-90,-90]}));
-   s+=sticker(540,1780,'FUERZA',120,YEL,OUT,-3,(lt-.1)/.3);
-   return s+(lt>A(24)-A(21)?`<path d="M330 1700 L750 1860 M750 1700 L330 1860" stroke="${RED}" stroke-width="26" stroke-linecap="round"/>`:'')}},
+   s+=sticker(540,1580,'FUERZA',120,YEL,OUT,-3,(lt-.1)/.3);
+   return s+(lt>A(24)-A(21)?`<path d="M330 1500 L750 1660 M750 1500 L330 1660" stroke="${RED}" stroke-width="26" stroke-linecap="round"/>`:'')}},
  {at:A(26)-.1,tr:'slide',cam:[[0,1.0,540,1200],[A(41)-A(26),1.06,540,1220]],draw:(lt)=>{const lift=lt>A(29)-A(26)?28:0;const t=-7;let s=room()+stander(540,SY,SS,{lift,tilt:t*(lift?1:0),p:{arms:[60,60],smile:.5}});
    s+=cog(540,SY,SS,t*(lift?1:0))+(lift?footZone(540-10,SY,SS,true):'');
-   return s+sticker(540,820,'EL PESO, ENCIMA DEL PIE',84,YEL,OUT,3,(lt-(A(31)-A(26)))/.3)}},
+   return s+sticker(540,1580,'EL PESO, ENCIMA DEL PIE',84,YEL,OUT,3,(lt-(A(31)-A(26)))/.3)}},
  {at:A(41)-.1,tr:'zoom',cam:[[0,1.0,540,1200],[A(53)-A(41),1.08,500,1220]],draw:(lt)=>{const k=cl((lt-(A(43)-A(41)))/.8);let s=room()+stander(560,SY,SS,{lift:28*k,tilt:-8*k,p:{arms:[60,70],smile:.8}});
    s+=cog(560,SY,SS,-8*k,'#3ad66b')+arrow([760,980],[600,930],cl((lt-(A(44)-A(41)))/.3),YEL,20);
-   return s+sticker(540,800,'TE INCLINAS',110,YEL,OUT,-3,(lt-(A(44)-A(41)))/.3)+UST(780,1240,'SIN DARTE CUENTA',cl((lt-(A(50)-A(41)))/.3),RED,70,6)}},
+   return s+sticker(540,1580,'TE INCLINAS',110,YEL,OUT,-3,(lt-(A(44)-A(41)))/.3)+UST(780,1240,'SIN DARTE CUENTA',cl((lt-(A(50)-A(41)))/.3),RED,70,6)}},
  {at:A(53)-.1,tr:'flash',cam:[[0,1.08,460,1220],[A(62)-A(53),1.0,520,1220]],draw:(lt)=>{let s=room()+wall(SX-150)+stander(SX,SY,SS,{lift:0,p:{arms:[14,30],look:-.6}});
    const p=cl((lt-(A(58)-A(53)))/.4);s+=`<g opacity="${p}"><rect x="${SX-460}" y="900" width="300" height="700" fill="${RED}" opacity=".25"/>${arrow([SX+60,1000],[SX-240,1000],1,RED,20)}</g>`;
    return s+sticker(770,1280,'LA PARED ESTÁ AHÍ',64,YEL,OUT,3,(lt-(A(55)-A(53)))/.3)}},
  {at:A(62)-.1,tr:'slide',cam:[[0,1.0,540,1220],[A(76)-A(62),1.06,600,1220]],draw:(lt)=>{const k=cl((lt-.2)/.5);const fall=cl((lt-(A(72)-A(62)))/.6);const t=4*k+60*ei(fall);
    let s=room()+wall(SX-150)+stander(SX,SY,SS,{lift:24*k,tilt:t,p:{shock:.6+.4*fall,arms:[60,120],elbows:[-20,-30]}});
    s+=fall<.2?cog(SX,SY,SS,t)+footZone(SX-10,SY,SS,false):'';
-   s+=sticker(560,800,'PESO EN EL AIRE',100,YEL,OUT,-3,(lt-(A(66)-A(62)))/.3);
+   s+=sticker(540,1580,'PESO EN EL AIRE',100,YEL,OUT,-3,(lt-(A(66)-A(62)))/.3);
    return s+UST(820,1500,'¡PUM!',cl((fall-.6)/.3),RED,140,8)}},
  {at:A(76)-.1,tr:'iris',cam:[[0,1,540,1200],[A(86)-A(76),1.05,540,1200]],draw:(lt)=>{let s=room()+wall(200)+CUN({x:360,y:1620,s:1.0,smile:.7,arms:[14,40],look:.4})+phone(800,1150,.8,lt/.35,'ENVIAR');
    s+=turron(800,1640,.9*back(cl((lt-(A(77)-A(76)))/.3)));

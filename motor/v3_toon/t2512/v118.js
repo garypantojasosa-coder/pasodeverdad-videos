@@ -44,7 +44,7 @@ const SCENES=[
  {at:A(38)-.1,tr:'iris',cam:[[0,1.0,540,1200],[A(54)-A(38),1.07,540,1200]],draw:(lt)=>{let s=sky('g_night')+stars(60,1900,4)+earth(540,1180,360);
    for(let i=0;i<25;i++){const a=i/25*6.283+T*.2,k=cl((lt-.3-i*.05)/.3);if(k>0)s+=`<g transform="translate(${540+Math.cos(a)*460},${1180+Math.sin(a)*460}) scale(${back(k)*.22})">${i%2?kiki(0,0,120):bouba(0,0,110)}</g>`}
    s+=UST(540,760,'2022',cl((lt-(A(39)-A(38)))/.3),RED,120,-6);
-   return s+sticker(540,1180,'25 IDIOMAS',120,YEL,OUT,-3,(lt-(A(45)-A(38)))/.3)+sticker(540,1760,'LA MAYORÍA, IGUAL',90,'#3ad66b',OUT,3,(lt-(A(49)-A(38)))/.3)}},
+   return s+sticker(540,1180,'25 IDIOMAS',120,YEL,OUT,-3,(lt-(A(45)-A(38)))/.3)+sticker(540,1660,'LA MAYORÍA, IGUAL',90,'#3ad66b',OUT,3,(lt-(A(49)-A(38)))/.3)}},
  {at:A(54)-.1,tr:'zoom',cam:[[0,1.0,540,1250],[A(60)-A(54),1.06,540,1250]],draw:(lt)=>{let s=sky('g_day')+floor(1700)+kiki(820,1180,150);
    s+=person({x:360,y:1720,s:.85,skin:'#f6d2b8',hair:'#e8a03a',hs:'messy',coat:'#ff7ab8',cs:'sweater',pants:'#3aa0ff',smile:1,arms:[14,120],elbows:[0,-10],look:.5});
    return s+sticker(540,640,'HASTA LOS NIÑOS',100,YEL,OUT,-3,(lt-(A(55)-A(54)))/.3)+UST(820,1420,'KIKI',cl((lt-.6)/.3),ORA,110,-6)}},
