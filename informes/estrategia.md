@@ -133,3 +133,15 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
 | Video largo de YouTube | cada 3 días, 16:00 | 8–9 min | Recopilación de los ~9 shorts nuevos + intros |
 - 23-12-2026 (13:00): IG 22-12 cerrado = 2.753 (−12 %), FB 1.255 (+19 %), YouTube 20-12 = 121 vistas (récord). PV110 publicado a las 13:00 en las tres redes. Cambios: reto «contra alguien» con ganador en todos los shorts desde la tanda del 25-12; las 13:00 se miden solo en FB (PV110 > 427 o el hueco pasa a ser solo temporada desde el 25-12); el largo del 27-12 se titula en formato «N pruebas para hacer en la cena de Navidad».
+
+- 24-12-2026: IG 23-12 = 2.563 vistas (−7 %), 1 compartido (PV112); **FB 5.328 impresiones (+324 %, récord de la página), 66 seguidores**; YouTube sin datos (cuota de Windsor agotada). **PV112 (E en la frente, «mándaselo a tu jefe») 3.032 en FB y 1.229 en IG con 4 guardados: el resultado dice algo de ti y el CTA nombra a alguien con humor.** PV111 (dedo de corcho, 18:00) 136 en IG con el mejor skip de la cuenta (24,8 %): necesitaba a otra persona para probarlo → regla: la otra persona va en el CTA, nunca en la prueba.
+- 24-12-2026: tanda del 25-12 (Navidad): PV116 ojos de los renos dorados→azules (13:00, 34,7 s, temporada para FB), PV117 pegado a la pared no puedes levantar el pie (18:00, 31,3 s, apuesta del turrón con el cuñado), PV118 Bouba/Kiki (21:30, 35,4 s, nuevo subformato «elige y compara con tu grupo», de los «retos que dividen» de la competencia).
+- 24-12-2026: YouTube Shorts extra = 0 (sin datos; la condición no se cumple). Sin largo hoy (plan cada 3 días: montaje el 26-12, estreno el 27-12 a las 16:00).
+
+## Formatos desde el 25-12
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| tu_cerebro «elige y compara» (resultado que dice algo de ti, CTA a un grupo o a alguien concreto con humor) | 21:30 | 31–36 s | En prueba (PV112 3.032 FB) |
+| tu_cerebro reto con apuesta, hacible solo en 2 s | 18:00 | 30–32 s | Ganador en IG |
+| mito/curiosidad de temporada | 13:00 | 32–35 s | Hueco de Facebook |
+| historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
