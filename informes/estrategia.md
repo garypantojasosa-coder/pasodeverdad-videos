@@ -145,3 +145,4 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | tu_cerebro reto con apuesta, hacible solo en 2 s | 18:00 | 30–32 s | Ganador en IG |
 | mito/curiosidad de temporada | 13:00 | 32–35 s | Hueco de Facebook |
 | historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
+- 24-12-2026 (13:00): IG 23-12 = 2.581 (−6 %), 54 cuentas que interactúan; **FB 5.411 (+330 %, récord), 66 seguidores**; YouTube 21-12 = 106 (−12 %). PV113 (mito renos) publicado a las 13:00 en las tres redes. Cambios: las 13:00 pasan a reto familiar tu_cerebro desde la tanda del 26-12 si PV113 no supera a PV110 en FB (1.137); 2 de 3 shorts con el molde de PV112 (resultado que dice algo de ti + destinatario con humor); ninguna prueba que exija a otra persona en IG (solo en el CTA; las de pareja, para FB o el largo).
