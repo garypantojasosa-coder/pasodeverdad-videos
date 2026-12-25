@@ -146,3 +146,15 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | mito/curiosidad de temporada | 13:00 | 32–35 s | Hueco de Facebook |
 | historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
 - 24-12-2026 (13:00): IG 23-12 = 2.581 (−6 %), 54 cuentas que interactúan; **FB 5.411 (+330 %, récord), 66 seguidores**; YouTube 21-12 = 106 (−12 %). PV113 (mito renos) publicado a las 13:00 en las tres redes. Cambios: las 13:00 pasan a reto familiar tu_cerebro desde la tanda del 26-12 si PV113 no supera a PV110 en FB (1.137); 2 de 3 shorts con el molde de PV112 (resultado que dice algo de ti + destinatario con humor); ninguna prueba que exija a otra persona en IG (solo en el CTA; las de pareja, para FB o el largo).
+
+- 25-12-2026: IG 24-12 = 2.704 vistas (+5 %), 2 compartidos (0,74/1.000, máximo desde el 20-12), 66 interacciones; FB 2.080 impresiones (−62 % tras el récord de PV112), 67 seguidores; YouTube sin datos (cuota de Windsor agotada). **PV114 (reto para la cena + cuñado) 1.299 IG, 16 guardados (récord) y 2 compartidos.** PV113 (mito, 13:00) 161 con 47,5 % de skip: **el mito de temporada sale de las 13:00** (PV116, hoy, es el último).
+- 25-12-2026: tanda del 26-12: PV119 post-imagen del árbol en negativo (13:00, 39 s, revelación en la propia pantalla, «con los niños»), PV120 tragar y respirar a la vez (18:00, 32 s, apuesta del polvorón con el cuñado), PV121 «FELIZ / NAVIDAD Y / Y PRÓSPERO…» (21:30, 32 s, broma de enviar: «pídele que lo lea en voz alta»).
+- 25-12-2026: YouTube Shorts extra = 0 (sin datos y la condición nunca se ha cumplido). Sin largo hoy (cada 3 días: montaje el 26-12, estreno el 27-12 a las 16:00).
+
+## Formatos desde el 26-12
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| tu_cerebro «mándaselo para pillarle» (el envío es el juego) | 21:30 | 30–33 s | En prueba (PV121) |
+| tu_cerebro reto con apuesta en 2 s, momento + destinatario concretos | 18:00 | 30–33 s | Ganador (PV114: 16 guardados, 2 comp.) |
+| tu_cerebro con revelación visual en la pantalla, para la familia | 13:00 | 30–40 s | En prueba (PV119) |
+| mito de temporada / historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
