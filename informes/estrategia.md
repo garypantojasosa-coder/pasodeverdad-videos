@@ -158,3 +158,4 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | tu_cerebro reto con apuesta en 2 s, momento + destinatario concretos | 18:00 | 30–33 s | Ganador (PV114: 16 guardados, 2 comp.) |
 | tu_cerebro con revelación visual en la pantalla, para la familia | 13:00 | 30–40 s | En prueba (PV119) |
 | mito de temporada / historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
+- 25-12-2026 (13:00): IG 24-12 = 2.741 (+6 %), 2 compartidos; FB 2.222 (−59 %), 68 seguidores; YouTube 22-12 = 97 (−8 %). PV116 (último mito de temporada) publicado a las 13:00 en las tres redes. Cambios: CTA con momento + persona en todos los shorts (aplicado ya a PV117 y PV118); primer comentario de los retos pide guardarlo para ese momento; si PV116 no pasa de 500 impresiones en FB a ~24 h, el mito se retira también de Facebook.
