@@ -159,3 +159,15 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | tu_cerebro con revelación visual en la pantalla, para la familia | 13:00 | 30–40 s | En prueba (PV119) |
 | mito de temporada / historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
 - 25-12-2026 (13:00): IG 24-12 = 2.741 (+6 %), 2 compartidos; FB 2.222 (−59 %), 68 seguidores; YouTube 22-12 = 97 (−8 %). PV116 (último mito de temporada) publicado a las 13:00 en las tres redes. Cambios: CTA con momento + persona en todos los shorts (aplicado ya a PV117 y PV118); primer comentario de los retos pide guardarlo para ese momento; si PV116 no pasa de 500 impresiones en FB a ~24 h, el mito se retira también de Facebook.
+
+- 26-12-2026: IG 25-12 = 2.604 vistas (−5 %), **0 compartidos**; FB 1.061 impresiones (−52 %), 68 seguidores; YouTube sin datos (cuota de Windsor agotada). PV118 (Bouba/Kiki) 1.289 con récord de likes (28) pero 0 envíos; PV117 (pared) 1.141 con skip 40 % y 8 s de visionado; PV116 (último mito) 113. **Techo claro**: los shorts de 18:00/21:30 se quedan en 1.140–1.620; compartidos a 0,3 por 1.000 (igual que el 12-12).
+- 26-12-2026: tanda del 27-12: PV123 talones en la pared + billete (13:00, 31,8 s, apuesta «a tu primo»), PV124 punto verde que no existe / lilac chaser (18:00, 34,8 s, ilusión dentro de la pantalla, sin moverse), PV122 ilusión de Moisés (21:30, 30,9 s, pregunta trampa para hacer a otro). Las pruebas que exigen levantarse o material pasan a las 13:00.
+- 26-12-2026: YouTube Shorts extra = 0. Largo (cada 3 días) montado hoy: «10 retos para hacer en familia estas fiestas» (PV114, PV118, PV115, PV117, PV119, PV120, PV121, PV113, PV104, PV116), programado para el 27-12 a las 16:00. Próximo largo: montaje el 29-12 con PV119–PV127.
+
+## Formatos desde el 27-12
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| tu_cerebro «para pillar a alguien» (pregunta/broma que hay que hacer a otro) | 21:30 | 30–32 s | En prueba (PV121, PV122) |
+| tu_cerebro ilusión dentro de la pantalla, sin moverse ni material | 18:00 | 30–35 s | En prueba (PV119, PV124) |
+| tu_cerebro reto con apuesta que exige levantarse/material | 13:00 | 30–32 s | Hueco flojo (PV117, PV123) |
+| mito de temporada / historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
