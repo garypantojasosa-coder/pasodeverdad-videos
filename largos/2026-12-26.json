@@ -1,0 +1,56 @@
+{
+ "duracion": 515.8,
+ "capitulos": [
+  {
+   "id": "PV114",
+   "titulo": "CON UN DEDO NO SE PUEDE LEVANTAR",
+   "inicio": 23.2
+  },
+  {
+   "id": "PV118",
+   "titulo": "¿CUÁL ES KIKI?",
+   "inicio": 70.74
+  },
+  {
+   "id": "PV115",
+   "titulo": "¿EL SUELO O LA ALFOMBRA?",
+   "inicio": 122.62
+  },
+  {
+   "id": "PV117",
+   "titulo": "PEGADO A LA PARED",
+   "inicio": 168.52
+  },
+  {
+   "id": "PV119",
+   "titulo": "EL ÁRBOL QUE CAMBIA DE COLOR",
+   "inicio": 214.49
+  },
+  {
+   "id": "PV120",
+   "titulo": "TRAGA Y RESPIRA A LA VEZ",
+   "inicio": 268.46
+  },
+  {
+   "id": "PV121",
+   "titulo": "LÉELO EN VOZ ALTA",
+   "inicio": 315.14
+  },
+  {
+   "id": "PV113",
+   "titulo": "LOS RENOS DE PAPÁ NOEL",
+   "inicio": 361.94
+  },
+  {
+   "id": "PV104",
+   "titulo": "EL MITO DE LAS UVAS",
+   "inicio": 407.49
+  },
+  {
+   "id": "PV116",
+   "titulo": "LOS OJOS DE LOS RENOS",
+   "inicio": 451.82
+  }
+ ],
+ "mb": 71.9
+}
