@@ -226,6 +226,30 @@
    ],
    "youtube_id": "Xrvt06_xMZk",
    "miniatura_subida": true
+  },
+  {
+   "fecha": "2026-12-26",
+   "video": "largos/2026-12-26.mp4",
+   "miniatura": "largos/2026-12-26.jpg",
+   "titulo": "10 RETOS para hacer en FAMILIA estas fiestas (¿quién gana en tu casa?)",
+   "publicar": "2026-12-27T16:00:00+00:00",
+   "duracion_s": 515.8,
+   "mb": 71.9,
+   "shorts": [
+    "PV114",
+    "PV118",
+    "PV115",
+    "PV117",
+    "PV119",
+    "PV120",
+    "PV121",
+    "PV113",
+    "PV104",
+    "PV116"
+   ],
+   "youtube_id": "F5EZwNwbK2k",
+   "miniatura_subida": false,
+   "nota": "update_video_thumbnail falló por cuota de YouTube agotada en Windsor; reintentar en la próxima ejecución con cuota."
   }
  ],
  "nota_2026-12-23": "Sin largo el 23-12: no quedan shorts libres en 30 días para 8–10 min. Desde ahora, un largo cada 3 días (próximo: montaje el 26-12, publicación el 27-12 16:00)."
