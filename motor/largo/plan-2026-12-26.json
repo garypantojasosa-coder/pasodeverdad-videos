@@ -1,0 +1,85 @@
+{
+ "titulo_intro": [
+  "10 RETOS PARA HACER",
+  "EN FAMILIA ESTAS FIESTAS",
+  "¿QUIÉN GANA?"
+ ],
+ "intro_guion": "¿Tienes a la familia en casa estas fiestas? Pues aquí tienes diez retos y trucos para hacer con ellos ahora mismo. Vas a dejar a alguien pegado a una silla con un solo dedo, vas a ver un árbol cambiar de color en tu pantalla y vas a pillar a medio salón leyendo un cartel. Todo es real y tiene un experimento detrás. Busca a alguien con quien competir... y empezamos.",
+ "cierre_titulo": [
+  "¿CUÁL HA GANADO EN TU CASA?",
+  "DÍMELO EN LOS COMENTARIOS"
+ ],
+ "cierre_guion": "¿Cuál ha ganado en tu casa? ¿Y quién ha caído en el cartel de Navidad? Cuéntamelo en los comentarios, que los leo todos. Si quieres más retos como estos, y más historias que parecen mentira pero pasaron de verdad, suscríbete. Nos vemos pronto.",
+ "capitulos": [
+  {
+   "id": "PV114",
+   "video": "videos/PV114_Dedo_en_la_frente_silla.mp4",
+   "titulo": "CON UN DEDO NO SE PUEDE LEVANTAR",
+   "recorte_final": 1.2,
+   "intro": "Número uno, el que más habéis guardado. Para este necesitas una silla y a alguien que se crea muy fuerte. Siéntalo bien recto, con la espalda pegada al respaldo. Tú solo vas a usar un dedo. Uno. Y ahora mira lo que pasa."
+  },
+  {
+   "id": "PV118",
+   "video": "videos/PV118_Bouba_o_Kiki.mp4",
+   "titulo": "¿CUÁL ES KIKI?",
+   "recorte_final": 1.2,
+   "intro": "Número dos. Aquí no hace falta moverse: solo elegir. Vas a ver dos formas y dos nombres. Decide rápido, sin pensarlo, y luego pregunta a los que tengas al lado. Lo raro no es lo que elijas tú... es que casi todo el planeta elige lo mismo."
+  },
+  {
+   "id": "PV115",
+   "video": "videos/PV115_Suelo_y_alfombra.mp4",
+   "titulo": "¿EL SUELO O LA ALFOMBRA?",
+   "recorte_final": 1.2,
+   "intro": "Número tres. Quítate los zapatos un momento. Vas a tocar el suelo y luego la alfombra, y vas a jurar que uno está más frío que el otro. Pues prepárate, porque lo que vas a descubrir es justo al revés de lo que te dice tu pie."
+  },
+  {
+   "id": "PV117",
+   "video": "videos/PV117_Pegado_a_la_pared.mp4",
+   "titulo": "PEGADO A LA PARED",
+   "recorte_final": 1.2,
+   "intro": "Número cuatro. Busca una pared libre. Parece el reto más fácil del mundo: levantar un pie. Lo haces cien veces al día. Pero con el costado pegado a la pared, la cosa cambia. Apuesta algo con alguien antes de verlo."
+  },
+  {
+   "id": "PV119",
+   "video": "videos/PV119_Arbol_en_negativo.mp4",
+   "titulo": "EL ÁRBOL QUE CAMBIA DE COLOR",
+   "recorte_final": 1.2,
+   "intro": "Número cinco. Este se hace mirando la pantalla, así que no apartes la vista. Vas a ver un árbol de Navidad con unos colores muy raros. Quédate mirando el punto del centro sin parpadear... y cuando te avise, prepárate para la sorpresa."
+  },
+  {
+   "id": "PV120",
+   "video": "videos/PV120_Tragar_y_respirar.mp4",
+   "titulo": "TRAGA Y RESPIRA A LA VEZ",
+   "recorte_final": 1.2,
+   "intro": "Número seis. Para este no necesitas nada, solo tu garganta. Intenta hacer dos cosas que haces miles de veces al día... pero a la vez. Parece fácil, ¿verdad? Pues tu cuerpo tiene un sistema de seguridad que no te deja."
+  },
+  {
+   "id": "PV121",
+   "video": "videos/PV121_Feliz_Navidad_y_y.mp4",
+   "titulo": "LÉELO EN VOZ ALTA",
+   "recorte_final": 1.2,
+   "intro": "Número siete. Este es para pillar a alguien. Vas a ver un cartel de Navidad. Léelo en voz alta, rápido, sin pararte. Y si crees que lo has leído bien... vuelve a mirar, porque a casi todo el mundo se le escapa algo."
+  },
+  {
+   "id": "PV113",
+   "video": "videos/PV113_Renos_de_Papa_Noel_hembras.mp4",
+   "titulo": "LOS RENOS DE PAPÁ NOEL",
+   "recorte_final": 1.2,
+   "intro": "Número ocho. Ahora un dato para soltar en la próxima cena. Todo el mundo se imagina a los renos de Papá Noel como machos fuertes con grandes cuernos. Pero la biología dice otra cosa... y tiene que ver con la fecha de Navidad."
+  },
+  {
+   "id": "PV104",
+   "video": "videos/PV104_Uvas_Nochevieja_mito.mp4",
+   "titulo": "EL MITO DE LAS UVAS",
+   "recorte_final": 1.2,
+   "intro": "Número nueve. Quedan pocos días para las campanadas, así que esta te viene perfecta. Seguro que te han contado por qué nos comemos doce uvas en Nochevieja. Lo que casi nadie cuenta es que esa historia está a medias."
+  },
+  {
+   "id": "PV116",
+   "video": "videos/PV116_Ojos_de_los_renos.mp4",
+   "titulo": "LOS OJOS DE LOS RENOS",
+   "recorte_final": 1.2,
+   "intro": "Y número diez, el más sorprendente de los renos. Sus ojos hacen algo que ningún ojo humano puede hacer: cambian de color según la estación. Y no es un cuento: lo midieron científicos en el Ártico."
+  }
+ ]
+}
