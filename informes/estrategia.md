@@ -171,3 +171,14 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | tu_cerebro ilusión dentro de la pantalla, sin moverse ni material | 18:00 | 30–35 s | En prueba (PV119, PV124) |
 | tu_cerebro reto con apuesta que exige levantarse/material | 13:00 | 30–32 s | Hueco flojo (PV117, PV123) |
 | mito de temporada / historia_larga / historia_corta / que_pasaria_si / objeto sin mito | — | — | Retirados |
+- 27-12-2026: IG 26-12 = 2.685 vistas (+3 %), 1 compartido (PV121); FB 1.127 impresiones (+5 %), 69 seguidores; YouTube sin datos (cuota de Windsor agotada, octavo día). PV121 (broma «léelo en voz alta», 21:30) 1.267 con el único compartido pero 44 % de skip; PV120 (apuesta del polvorón, 18:00) 1.225 con el mejor skip (31 %) y 0 envíos → **la apuesta «con tu cuñado» se retira** (3 seguidas sin compartidos); PV119 (ilusión con espera, 13:00) 146 con 58 % de skip.
+- 27-12-2026: regla del 26-12 aplicada (PV121 < 3 compartidos): **formato nuevo a las 13:00, «test_que_ves»** (qué ves primero + resultado para comparar en grupo, sin pseudociencia). Tanda del 28-12 (**Día de los Santos Inocentes**): PV127 pato o conejo (13:00, 33 s, «al grupo de la familia»), PV125 bate y pelota (18:00, 35 s, «pregúntaselo al listo de la familia… en 2 segundos»), PV126 «te leo la mente» con el 9 y Dinamarca (21:30, 37 s, «házselo hoy a alguien»). Regla nueva: el problema o la instrucción entera en pantalla desde el fotograma 0.
+- 27-12-2026: YouTube Shorts extra = 0 (sin datos; la condición nunca se ha cumplido). Sin largo hoy: se estrena a las 16:00 «10 retos para hacer en familia estas fiestas»; el siguiente se monta el 29-12 con PV119–PV127 (+ PV122–PV124) para el 30-12 a las 16:00.
+
+## Formatos desde el 28-12
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| tu_cerebro «pregunta/truco para hacer a otro» (inocentada; el envío es el juego) | 18:00 y 21:30 | 31–37 s | En prueba fuerte (PV121 1 comp.; PV122, PV125, PV126) |
+| test_que_ves (figura ambigua / resultado para comparar en grupo) | 13:00 | 30–35 s | Nuevo (PV127) |
+| tu_cerebro ilusión en pantalla sin moverse | — (vuelve si PV124 comparte) | 30–35 s | Pendiente de PV124 |
+| reto con apuesta «con tu cuñado» / mito de temporada / historias | — | — | Retirados |
