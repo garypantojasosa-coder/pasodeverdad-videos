@@ -182,3 +182,14 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | test_que_ves (figura ambigua / resultado para comparar en grupo) | 13:00 | 30–35 s | Nuevo (PV127) |
 | tu_cerebro ilusión en pantalla sin moverse | — (vuelve si PV124 comparte) | 30–35 s | Pendiente de PV124 |
 | reto con apuesta «con tu cuñado» / mito de temporada / historias | — | — | Retirados |
+- 28-12-2026: IG 27-12 = 1.754 vistas (−35 %, dato aún parcial), 0 compartidos; **FB 11.708 impresiones (+858 %, récord) y 82 seguidores (+12, récord)** por la segunda ola de PV121/PV120/PV123; YouTube sin datos (cuota de Windsor agotada, noveno día). **PV123 (reto con el cuerpo, 13:00) 1.476 IG con 29 % de skip y 50 % de retención, el mejor de la cuenta; PV124 (ilusión en pantalla) 139 y PV122 (pregunta trampa) 129** → las ilusiones de mirar y las preguntas de leer salen de IG.
+- 28-12-2026: **tanda del 29-12 = 3 retos con el propio cuerpo, hacibles en el sitio** (el ganador ocupa 3 de 3): PV130 puntillas contra el canto de la puerta (13:00, 32 s, «al más alto de la casa»), PV129 tararear con la nariz tapada (18:00, 30 s, «al que se pasa el día tarareando»), PV128 pie en círculos + dibujar un 6 (21:30, 32 s, «al que dice que lo controla todo»). Titular con la orden entera y el cuerpo haciéndola en el fotograma 0.
+- 28-12-2026: YouTube Shorts extra = 0 (sin datos; la condición nunca se ha cumplido). Sin largo hoy (cada 3 días): se monta el 29-12 con PV119–PV130 para el 30-12 a las 16:00.
+
+## Formatos desde el 29-12
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| reto con el propio cuerpo, hacible ya (sentado o en casa), CTA «al que se cree…» | 13:00, 18:00 y 21:30 | 30–33 s | Ganador (PV123 1.476, 9 de los 10 mejores de 14 días) |
+| pregunta/truco para leer (inocentada) | — (pendiente de PV125/PV126; si < 400, solo FB) | 31–37 s | En duda (PV122 129) |
+| test_que_ves | — (pendiente de PV127) | 33 s | En prueba |
+| ilusión en pantalla / reto con apuesta «con tu cuñado» / mito de temporada / historias | — | — | Retirados |
