@@ -456,10 +456,17 @@
       "gancho": "«SI CONTESTAS EN 2 S, FALLAS» + el problema entero en una tarjeta y un cronómetro en el fotograma 0",
       "a_quien": "al listo de la familia, para pillarle el Día de los Inocentes",
       "cta": "Hoy es el día de los Inocentes: pregúntaselo al listo de la familia… en 2 segundos (bucle a «Si contestas en 2 segundos, fallas»)",
-      "estado": "pendiente",
+      "estado": "publicado",
       "seccion": "F_formatos",
       "estilo": "toon",
-      "no_antes_de": "2026-12-28"
+      "no_antes_de": "2026-12-28",
+      "media_id": "18159085918501167",
+      "publicado_utc": "2026-12-28T17:58:00Z",
+      "youtube_id": "3fZ0CxynDl4",
+      "facebook_post_id": "1503753669483152_122117697165569748",
+      "facebook_video_id": "3375078862882434",
+      "ig_comentario_id": "17960519415035456",
+      "ig_historia_id": "17955609960360097"
     },
     {
       "id": "PV126",
