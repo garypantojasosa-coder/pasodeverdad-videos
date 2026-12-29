@@ -444,13 +444,13 @@
       "ig_historia_id": "18121651547142750"
     },
     {
-      "estado": "pendiente",
+      "estado": "publicado",
       "seccion": "F_formatos",
       "estilo": "toon",
       "formato": "tu_cerebro",
       "no_antes_de": "2026-12-29",
-      "media_id": null,
-      "publicado_utc": null,
+      "media_id": "18171316852494830",
+      "publicado_utc": "2026-12-29T17:55:00Z",
       "id": "PV129",
       "titulo": "Tápate la nariz y tararea… no puedes",
       "video": "videos/PV129_Tararea_con_la_nariz_tapada.mp4",
@@ -461,7 +461,12 @@
       "a_quien": "al que se pasa el día tarareando",
       "cta": "Mándaselo al que se pasa el día tarareando… y que se tape la nariz y tararee (bucle a «Tápate la nariz y tararea»)",
       "fuentes": "Cleveland Clinic (cuerdas vocales, nasofaringe); Healthline «Nasal voice» (voz hiponasal: m, n); Grunge «Why it's impossible to hum when holding your nose» (London Singing Institute, The World); fonética: /m/ y /n/ consonantes nasales",
-      "caption": "Tápate la nariz y tararea una canción… con la boca cerrada 🎵🤐\n\n¿Nada? A los 2 segundos el sonido se apaga. Para tararear, el aire tiene que salir por algún sitio: con la boca cerrada, sale por la nariz. Si te la tapas, el aire se queda atrapado, la presión sube y tus cuerdas vocales dejan de vibrar. Por eso la M y la N suenan tan raras cuando estás resfriado.\n\n📂 PASÓ DE VERDAD · RETO\n\nMándaselo al que se pasa el día tarareando 🎶\n\n¿A quién le dura más el sonido? Mándaselo y comparad 👇\n\n#pasodeverdad #reto #pruebalo #cuerpohumano #curiosidades #sabiasque #tucerebro #ciencia"
+      "caption": "Tápate la nariz y tararea una canción… con la boca cerrada 🎵🤐\n\n¿Nada? A los 2 segundos el sonido se apaga. Para tararear, el aire tiene que salir por algún sitio: con la boca cerrada, sale por la nariz. Si te la tapas, el aire se queda atrapado, la presión sube y tus cuerdas vocales dejan de vibrar. Por eso la M y la N suenan tan raras cuando estás resfriado.\n\n📂 PASÓ DE VERDAD · RETO\n\nMándaselo al que se pasa el día tarareando 🎶\n\n¿A quién le dura más el sonido? Mándaselo y comparad 👇\n\n#pasodeverdad #reto #pruebalo #cuerpohumano #curiosidades #sabiasque #tucerebro #ciencia",
+      "youtube_id": "IlFoM6focPI",
+      "facebook_post_id": "1503753669483152_122118060309569748",
+      "facebook_video_id": "1533114512041498",
+      "ig_comentario_id": "18111684997999235",
+      "ig_historia_id": "18111626579202749"
     },
     {
       "estado": "pendiente",
