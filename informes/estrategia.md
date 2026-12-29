@@ -193,3 +193,13 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | pregunta/truco para leer (inocentada) | — (pendiente de PV125/PV126; si < 400, solo FB) | 31–37 s | En duda (PV122 129) |
 | test_que_ves | — (pendiente de PV127) | 33 s | En prueba |
 | ilusión en pantalla / reto con apuesta «con tu cuñado» / mito de temporada / historias | — | — | Retirados |
+- 29-12-2026: IG 28-12 = 1.624 vistas (−8 %), **6 compartidos (todos de PV127, 4,5 por 1.000: récord de la cuenta)**; FB 1.030 impresiones (−91 % tras el récord de la segunda ola), 82 seguidores; YouTube sin datos (cuota de Windsor agotada, décimo día). PV125 (bate y pelota) 143 y PV126 (te leo la mente) 132 → **las preguntas trampa y los trucos para leer salen de IG** (regla < 400 cumplida).
+- 29-12-2026: **test_que_ves gana 2 de 3 huecos** (único formato con envíos): tanda del 30-12 = PV131 bailarina que gira (21:30, 29 s, «al grupo»), PV133 di «mamá» sin cerrar los labios (18:00, 33 s, reto con el cuerpo, «al que nunca cierra la boca»), PV132 copa o dos caras (13:00, 30 s, Nochevieja, «a quien vaya a brindar contigo»).
+- 29-12-2026: YouTube Shorts extra = 0 (sin datos; la condición nunca se ha cumplido). Largo (cada 3 días): «12 JUEGOS para NOCHEVIEJA que engañan a tu cerebro» (PV127, PV123, PV131, PV132, PV128, PV129, PV130, PV133, PV125, PV126, PV124, PV122), para el 30-12 a las 16:00. Próximo largo: montaje el 01-01 con PV128–PV139 que no hayan entrado (o reutilizando los de las primeras recopilaciones, libres desde el 13-01).
+
+## Formatos desde el 30-12
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| test_que_ves (imagen ambigua con dos respuestas válidas + dato real; CTA para comparar en grupo) | 13:00 y 21:30 | 29–33 s | Ganador en compartidos (PV127 4,5/1.000) |
+| reto con el propio cuerpo, hacible ya, CTA «al que…» con humor | 18:00 | 30–33 s | Ganador en vistas y retención (PV123 50 %) |
+| pregunta trampa / truco para leer / ilusión de mirar fijo / mito / historias | — | — | Retirados de IG |
