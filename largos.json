@@ -250,6 +250,31 @@
    "youtube_id": "F5EZwNwbK2k",
    "miniatura_subida": false,
    "nota": "update_video_thumbnail falló por cuota de YouTube agotada en Windsor; reintentar en la próxima ejecución con cuota."
+  },
+  {
+   "fecha": "2026-12-29",
+   "video": "largos/2026-12-29.mp4",
+   "miniatura": "largos/2026-12-29.jpg",
+   "titulo": "12 JUEGOS para NOCHEVIEJA que engañan a tu cerebro (¿qué ves tú?)",
+   "publicar": "2026-12-30T16:00:00+00:00",
+   "duracion_s": 538.6,
+   "mb": 74.0,
+   "shorts": [
+    "PV127",
+    "PV123",
+    "PV131",
+    "PV132",
+    "PV128",
+    "PV129",
+    "PV130",
+    "PV133",
+    "PV125",
+    "PV126",
+    "PV124",
+    "PV122"
+   ],
+   "youtube_id": null,
+   "miniatura_subida": false
   }
  ],
  "nota_2026-12-23": "Sin largo el 23-12: no quedan shorts libres en 30 días para 8–10 min. Desde ahora, un largo cada 3 días (próximo: montaje el 26-12, publicación el 27-12 16:00)."

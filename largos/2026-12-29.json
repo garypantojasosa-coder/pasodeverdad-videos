@@ -1,0 +1,66 @@
+{
+ "duracion": 538.6,
+ "capitulos": [
+  {
+   "id": "PV127",
+   "titulo": "¿PATO O CONEJO?",
+   "inicio": 22.49
+  },
+  {
+   "id": "PV123",
+   "titulo": "TALONES EN LA PARED",
+   "inicio": 67.26
+  },
+  {
+   "id": "PV131",
+   "titulo": "¿HACIA DÓNDE GIRA?",
+   "inicio": 108.76
+  },
+  {
+   "id": "PV132",
+   "titulo": "¿COPA O DOS CARAS?",
+   "inicio": 147.29
+  },
+  {
+   "id": "PV128",
+   "titulo": "GIRA EL PIE Y DIBUJA UN 6",
+   "inicio": 186.29
+  },
+  {
+   "id": "PV129",
+   "titulo": "TARAREA CON LA NARIZ TAPADA",
+   "inicio": 227.79
+  },
+  {
+   "id": "PV130",
+   "titulo": "DE PUNTILLAS CONTRA LA PUERTA",
+   "inicio": 266.23
+  },
+  {
+   "id": "PV133",
+   "titulo": "DI «MAMÁ» SIN CERRAR LOS LABIOS",
+   "inicio": 308.14
+  },
+  {
+   "id": "PV125",
+   "titulo": "EL BATE Y LA PELOTA",
+   "inicio": 350.19
+  },
+  {
+   "id": "PV126",
+   "titulo": "TE LEO LA MENTE",
+   "inicio": 395.02
+  },
+  {
+   "id": "PV124",
+   "titulo": "EL PUNTO VERDE QUE NO EXISTE",
+   "inicio": 440.6
+  },
+  {
+   "id": "PV122",
+   "titulo": "LA PREGUNTA DEL ARCA",
+   "inicio": 482.02
+  }
+ ],
+ "mb": 74.0
+}
