@@ -1,0 +1,32 @@
+{
+ "titulo_intro": ["12 JUEGOS PARA NOCHEVIEJA", "QUE ENGAÑAN", "A TU CEREBRO"],
+ "intro_guion": "¿Cena de Nochevieja con la familia? Aquí tienes doce juegos para hacer en la mesa mientras esperáis las campanadas. Vas a ver dibujos que cada uno ve de una forma, retos con tu propio cuerpo que nadie consigue y preguntas trampa que pillan hasta al más listo. Todo es real y tiene un experimento detrás. Busca a alguien con quien comparar... y empezamos.",
+ "cierre_titulo": ["¿CUÁL OS HA DIVIDIDO MÁS?", "DÍMELO EN LOS COMENTARIOS"],
+ "cierre_guion": "¿Cuál ha dividido más a tu familia? ¿Pato o conejo, copa o caras? Cuéntamelo en los comentarios, que los leo todos. Si quieres más juegos como estos, y más historias que parecen mentira pero pasaron de verdad, suscríbete. Feliz año nuevo.",
+ "capitulos": [
+  {"id": "PV127", "video": "videos/PV127_Pato_o_conejo.mp4", "titulo": "¿PATO O CONEJO?", "recorte_final": 1.2,
+   "intro": "Número uno, el que más habéis compartido. Vas a ver un dibujo. Di en voz alta lo primero que ves, sin pensarlo. Y luego pregunta a los demás... porque no todos ven lo mismo."},
+  {"id": "PV123", "video": "videos/PV123_Talones_en_la_pared_billete.mp4", "titulo": "TALONES EN LA PARED", "recorte_final": 1.2,
+   "intro": "Número dos. Necesitas una pared y un billete. Si lo coges del suelo, el billete es tuyo. Parece dinero fácil... pero nadie lo consigue."},
+  {"id": "PV131", "video": "videos/PV131_Hacia_donde_gira.mp4", "titulo": "¿HACIA DÓNDE GIRA?", "recorte_final": 1.2,
+   "intro": "Número tres. Una bailarina que da vueltas. Solo tienes que decir hacia dónde gira. Fácil, ¿no? Pues en tu mesa va a haber dos bandos."},
+  {"id": "PV132", "video": "videos/PV132_Copa_o_caras.mp4", "titulo": "¿COPA O DOS CARAS?", "recorte_final": 1.2,
+   "intro": "Número cuatro, perfecto para el brindis. Una copa de cava... o dos personas mirándose. Lo que veas primero, dilo rápido."},
+  {"id": "PV128", "video": "videos/PV128_Gira_el_pie_y_dibuja_un_6.mp4", "titulo": "GIRA EL PIE Y DIBUJA UN 6", "recorte_final": 1.2,
+   "intro": "Número cinco. Este se hace sentado, así que no tienes excusa. Pie derecho y mano derecha. Vas a ver cómo tu cuerpo deja de obedecerte."},
+  {"id": "PV129", "video": "videos/PV129_Tararea_con_la_nariz_tapada.mp4", "titulo": "TARAREA CON LA NARIZ TAPADA", "recorte_final": 1.2,
+   "intro": "Número seis. Para el que no para de cantar villancicos. Tápate la nariz, cierra la boca y tararea. Cuenta cuánto aguantas."},
+  {"id": "PV130", "video": "videos/PV130_De_puntillas_contra_la_puerta.mp4", "titulo": "DE PUNTILLAS CONTRA LA PUERTA", "recorte_final": 1.2,
+   "intro": "Número siete. Busca una puerta abierta. Ponerse de puntillas lo hace cualquiera... menos en esta postura. Que lo intente el más alto de la casa."},
+  {"id": "PV133", "video": "videos/PV133_Di_mama_sin_cerrar_los_labios.mp4", "titulo": "DI «MAMÁ» SIN CERRAR LOS LABIOS", "recorte_final": 1.2,
+   "intro": "Número ocho. Una sola palabra, la primera que aprendiste. Pero con una condición. Mira las caras que pone tu familia al intentarlo."},
+  {"id": "PV125", "video": "videos/PV125_Bate_y_pelota.mp4", "titulo": "EL BATE Y LA PELOTA", "recorte_final": 1.2,
+   "intro": "Número nueve. Una pregunta de matemáticas de primaria. Contesta en dos segundos, en voz alta. Más de la mitad de los estudiantes de Harvard falló."},
+  {"id": "PV126", "video": "videos/PV126_Te_leo_la_mente.mp4", "titulo": "TE LEO LA MENTE", "recorte_final": 1.2,
+   "intro": "Número diez. Un truco de magia para hacérselo a otro en la cena. Sigue los pasos con calma... y prepárate para la sorpresa final."},
+  {"id": "PV124", "video": "videos/PV124_Punto_verde_que_no_existe.mp4", "titulo": "EL PUNTO VERDE QUE NO EXISTE", "recorte_final": 1.2,
+   "intro": "Número once. Mira el centro de la pantalla sin mover los ojos. Vas a ver un color que no está en la imagen."},
+  {"id": "PV122", "video": "videos/PV122_Moises_en_el_arca.mp4", "titulo": "LA PREGUNTA DEL ARCA", "recorte_final": 1.2,
+   "intro": "Y el número doce, para cerrar la cena. Una pregunta sencilla. Contesta rápido y en voz alta... y luego házsela a los demás."}
+ ]
+}
