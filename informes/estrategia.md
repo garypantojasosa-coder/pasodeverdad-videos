@@ -203,3 +203,4 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | test_que_ves (imagen ambigua con dos respuestas válidas + dato real; CTA para comparar en grupo) | 13:00 y 21:30 | 29–33 s | Ganador en compartidos (PV127 4,5/1.000) |
 | reto con el propio cuerpo, hacible ya, CTA «al que…» con humor | 18:00 | 30–33 s | Ganador en vistas y retención (PV123 50 %) |
 | pregunta trampa / truco para leer / ilusión de mirar fijo / mito / historias | — | — | Retirados de IG |
+- 29-12-2026 (13:00): IG 28-12 cerrado = 1.633 vistas (−7 %), 6 compartidos (3,7/1.000); FB 1.053 (−91 %), 82 seguidores; YouTube Analytics hasta el 26-12 (33 vistas). PV130 (reto con el cuerpo) publicado en las tres redes. Cambios: CTA «mándaselo y comparad» también en los retos con el cuerpo (PV129, PV128 reescritos); test_que_ves 2 de 3 huecos el 30-12 y la tanda del 31-12 = 2 tests + 1 reto; Facebook decide a 48 h (si PV127 < 1.500 en FB, en FB manda el reto con el cuerpo).
