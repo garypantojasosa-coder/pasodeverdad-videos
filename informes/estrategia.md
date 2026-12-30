@@ -204,3 +204,14 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | reto con el propio cuerpo, hacible ya, CTA «al que…» con humor | 18:00 | 30–33 s | Ganador en vistas y retención (PV123 50 %) |
 | pregunta trampa / truco para leer / ilusión de mirar fijo / mito / historias | — | — | Retirados de IG |
 - 29-12-2026 (13:00): IG 28-12 cerrado = 1.633 vistas (−7 %), 6 compartidos (3,7/1.000); FB 1.053 (−91 %), 82 seguidores; YouTube Analytics hasta el 26-12 (33 vistas). PV130 (reto con el cuerpo) publicado en las tres redes. Cambios: CTA «mándaselo y comparad» también en los retos con el cuerpo (PV129, PV128 reescritos); test_que_ves 2 de 3 huecos el 30-12 y la tanda del 31-12 = 2 tests + 1 reto; Facebook decide a 48 h (si PV127 < 1.500 en FB, en FB manda el reto con el cuerpo).
+
+- 30-12-2026: IG 29-12 = 1.842 vistas (+13 %), 0 compartidos; FB 1.300 impresiones (+23 %), 82 seguidores; YouTube sin datos (cuota de Windsor agotada, undécimo día). **PV129 (tararear, sentado, orden entera en el titular) 1.492 con 49 % de retención; PV128 (sentado, pero titular de promesa «Tu pie te va a desobedecer») 143 con 41 % de skip** → regla: la orden completa en el fotograma 0, nunca una promesa. PV130 (hay que levantarse) 126. PV127 cierra en 526 FB a 48 h: en FB manda el reto con el cuerpo.
+- 30-12-2026: tanda del 31-12 (Nochevieja) = 2 test_que_ves + 1 reto sentado: PV134 «¿una B o un 13?» (21:30, 33,5 s, «al grupo»), PV136 palmaditas en la cabeza + frotar la barriga y cambiar (18:00, 33 s, «al que dice que puede hacer dos cosas a la vez»), PV135 cubo de Necker «¿desde arriba o desde abajo?» (13:00, 33,5 s, «al grupo»).
+- 30-12-2026: YouTube Shorts extra = 0 (sin datos; la condición nunca se ha cumplido). Sin largo hoy (cada 3 días): hoy 16:00 se estrena XwNBNQAnNOc; el siguiente se monta el 01-01 con PV131–PV139 (+ los de las primeras recopilaciones, libres desde el 13-01).
+
+## Formatos desde el 31-12
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| test_que_ves (figura con dos respuestas válidas + dato real; CTA «que cada uno diga…») | 13:00 y 21:30 | 29–34 s | Ganador en compartidos (PV127 4,5/1.000); PV131/PV132 por medir |
+| reto con el propio cuerpo, sentado, ORDEN COMPLETA en el titular y el cuerpo haciéndola en el fotograma 0 | 18:00 | 30–33 s | Ganador en vistas y retención (PV129 49 %, PV123 50 %) |
+| retos que obligan a levantarse / titulares de promesa / preguntas trampa / ilusión de mirar fijo / mito / historias | — | — | Retirados de IG |
