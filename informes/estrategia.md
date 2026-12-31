@@ -215,3 +215,15 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | test_que_ves (figura con dos respuestas válidas + dato real; CTA «que cada uno diga…») | 13:00 y 21:30 | 29–34 s | Ganador en compartidos (PV127 4,5/1.000); PV131/PV132 por medir |
 | reto con el propio cuerpo, sentado, ORDEN COMPLETA en el titular y el cuerpo haciéndola en el fotograma 0 | 18:00 | 30–33 s | Ganador en vistas y retención (PV129 49 %, PV123 50 %) |
 | retos que obligan a levantarse / titulares de promesa / preguntas trampa / ilusión de mirar fijo / mito / historias | — | — | Retirados de IG |
+
+- 31-12-2026: **IG 30-12 = 3.799 vistas (+105 %, mejor día desde el 20-12), alcance 3.351; por primera vez los 3 shorts pasan la primera ronda** (PV132 1.181, PV133 1.243, PV131 1.337), pero solo 1 compartido (0,27/1.000). FB 825 impresiones (−38 %), 82 seguidores; YouTube sin datos (cuota de Windsor agotada, duodécimo día). PV133 pasó de 205 (3,5 h) a 1.243: no dar un short por perdido antes de 12 h. Regla aplicada: PV131/PV132 < 1 compartido por 1.000 → **test_que_ves vuelve a 1 hueco**.
+- 31-12-2026: tanda del 01-01 (Año Nuevo, en casa con la familia), todos con un resultado que depende de la persona: PV137 «mueve las orejas sin tocarlas» (13:00, 31,3 s, «siempre hay uno en la familia»), PV138 «¿chica joven o anciana?» (18:00, 31,7 s, test con dato de edad), PV139 «intenta no bostezar» (21:30, 29,5 s, **formato nuevo «intenta no…»**, «mándaselo y mira si bosteza»).
+- 31-12-2026: YouTube Shorts extra = 0 (sin datos; la condición nunca se ha cumplido). Sin largo hoy (cada 3 días): se monta el 01-01 con PV131–PV139 para el 02-01 a las 16:00.
+
+## Formatos desde el 01-01
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| intenta_no («intenta no bostezar»: el reto empieza al mirar) | 21:30 | 29–32 s | Nuevo (PV139) |
+| test_que_ves con dato que depende de la persona (edad, fecha…) | 18:00 | 30–33 s | 1 hueco (PV127 sí comparte; PV131/PV132 no) |
+| reto/habilidad del cuerpo, sentado, orden completa en el titular, «¿quién de tu familia puede?» | 13:00 | 30–33 s | Ganador en vistas (PV129, PV133, PV123) |
+| preguntas trampa / ilusiones de mirar fijo / mito / historias | — | — | Retirados de IG |
