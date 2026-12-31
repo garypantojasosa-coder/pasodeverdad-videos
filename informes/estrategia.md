@@ -227,3 +227,4 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | test_que_ves con dato que depende de la persona (edad, fecha…) | 18:00 | 30–33 s | 1 hueco (PV127 sí comparte; PV131/PV132 no) |
 | reto/habilidad del cuerpo, sentado, orden completa en el titular, «¿quién de tu familia puede?» | 13:00 | 30–33 s | Ganador en vistas (PV129, PV133, PV123) |
 | preguntas trampa / ilusiones de mirar fijo / mito / historias | — | — | Retirados de IG |
+- 31-12-2026 (13:00): IG 30-12 cerrado = 3.846 vistas (+107 %), 1 compartido (0,26/1.000); FB 826 (−38 %), 84 seguidores hoy; YouTube 28-12 = 29 vistas. PV135 (cubo de Necker) publicado en las tres redes. Cambios: CTA «según la persona» en PV134; «(pruébalo)» en los títulos de YouTube de los retos con las manos (PV136); un reto con broma «a otro» para FB en la tanda del 02-01.
