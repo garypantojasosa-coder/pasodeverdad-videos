@@ -228,3 +228,15 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | reto/habilidad del cuerpo, sentado, orden completa en el titular, «¿quién de tu familia puede?» | 13:00 | 30–33 s | Ganador en vistas (PV129, PV133, PV123) |
 | preguntas trampa / ilusiones de mirar fijo / mito / historias | — | — | Retirados de IG |
 - 31-12-2026 (13:00): IG 30-12 cerrado = 3.846 vistas (+107 %), 1 compartido (0,26/1.000); FB 826 (−38 %), 84 seguidores hoy; YouTube 28-12 = 29 vistas. PV135 (cubo de Necker) publicado en las tres redes. Cambios: CTA «según la persona» en PV134; «(pruébalo)» en los títulos de YouTube de los retos con las manos (PV136); un reto con broma «a otro» para FB en la tanda del 02-01.
+
+- 01-01-2027: IG 31-12 = 728 vistas (−81 %, Nochevieja y dato aún incompleto), 0 compartidos; **FB 2.066 impresiones (+150 %) y 88 seguidores (+6)** por la segunda ola de PV131 (bailarina, 1.012); YouTube sin datos (cuota de Windsor agotada, decimotercer día). PV136 (mismo molde que PV129) 158 y PV135 (Necker, mirar fijo) 160 con 48 % de skip; PV134 (B o 13) 407 a ~8 h con la mejor retención del día (44 %). **El 31-12 no se usa para decidir formatos** (solo confirma que las ilusiones de mirar fijo no funcionan en IG).
+- 01-01-2027: tanda del 02-01 (sábado, sin referencias a Año Nuevo): PV140 «No pienses en un oso blanco» (13:00, 33 s, segunda prueba de intenta_no con broma para enviar), PV141 «Toca tu nariz con la lengua» (18:00, 27 s, reto sentado 1 de cada 10, prueba de duración corta), PV142 «¿Qué número ves?» (21:30, 32 s, test con dato sobre la persona: lámina de puntos propia y simulación de daltonismo).
+- 01-01-2027: YouTube Shorts extra = 0 (sin datos; la condición nunca se ha cumplido). Largo (cada 3 días): «9 PRUEBAS que tu CEREBRO no puede pasar (¿cuántas superas?)» con PV134–PV142 e intros de Brian por capítulo, para el 02-01 a las 16:00. Próximo largo: montaje el 04-01 con PV143–PV151 (y, desde el 13-01, los shorts de las primeras recopilaciones vuelven a estar libres).
+
+## Formatos desde el 02-01
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| test_que_ves con dato sobre la persona (edad, vista, fecha…) | 21:30 | 30–33 s | Prueba fuerte (PV142); PV127 6 envíos |
+| reto del cuerpo sentado, sin material, «1 de cada 10», CTA «siempre hay uno» | 18:00 | 27–33 s | Ganador en vistas (PV129, PV123); prueba de 27 s |
+| intenta_no (el reto empieza al mirar; broma para reenviar) | 13:00 | 29–33 s | En prueba (PV139 el 01-01, PV140 el 02-01) |
+| ilusiones de mirar fijo / preguntas trampa / mito / historias | — | — | Retirados de IG |
