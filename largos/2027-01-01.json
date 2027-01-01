@@ -1,0 +1,51 @@
+{
+ "duracion": 487.6,
+ "capitulos": [
+  {
+   "id": "PV134",
+   "titulo": "¿UNA B O UN 13?",
+   "inicio": 32.78
+  },
+  {
+   "id": "PV142",
+   "titulo": "¿QUÉ NÚMERO VES?",
+   "inicio": 83.73
+  },
+  {
+   "id": "PV137",
+   "titulo": "MUEVE LAS OREJAS SIN TOCARLAS",
+   "inicio": 132.36
+  },
+  {
+   "id": "PV138",
+   "titulo": "¿JOVEN O ANCIANA?",
+   "inicio": 180.31
+  },
+  {
+   "id": "PV141",
+   "titulo": "TOCA TU NARIZ CON LA LENGUA",
+   "inicio": 228.81
+  },
+  {
+   "id": "PV139",
+   "titulo": "INTENTA NO BOSTEZAR",
+   "inicio": 271.99
+  },
+  {
+   "id": "PV136",
+   "titulo": "PALMADITAS Y FROTA LA BARRIGA",
+   "inicio": 317.24
+  },
+  {
+   "id": "PV135",
+   "titulo": "¿DESDE ARRIBA O DESDE ABAJO?",
+   "inicio": 365.23
+  },
+  {
+   "id": "PV140",
+   "titulo": "NO PIENSES EN UN OSO BLANCO",
+   "inicio": 414.01
+  }
+ ],
+ "mb": 67.4
+}

@@ -1,26 +1,78 @@
 {
- "titulo_intro": ["9 PRUEBAS QUE", "TU CEREBRO", "NO PUEDE PASAR"],
- "intro_guion": "Vamos a poner a prueba tu cerebro con nueve cosas que puedes comprobar ahora mismo, sin moverte del sofá. Hay dibujos que cada persona ve de una forma distinta, retos con tu propio cuerpo que casi nadie consigue, y una prueba que empieza en cuanto la miras. Todo es real y tiene un estudio detrás. Cuenta cuántas superas... y empezamos.",
- "cierre_titulo": ["¿CUÁNTAS HAS SUPERADO?", "DÍMELO EN LOS COMENTARIOS"],
- "cierre_guion": "¿Cuántas has superado de las nueve? Y, sobre todo... ¿qué número has visto en el círculo? Cuéntamelo en los comentarios, que los leo todos. Si quieres más pruebas como estas, y más cosas que parecen mentira pero pasaron de verdad, suscríbete. Y ahora... no pienses en un oso blanco.",
+ "titulo_intro": [
+  "9 PRUEBAS QUE",
+  "TU CEREBRO",
+  "NO PUEDE PASAR"
+ ],
+ "intro_guion": "Vamos a poner a prueba tu cerebro con nueve cosas que puedes comprobar ahora mismo, sin moverte del sofá. Hay dibujos que cada persona ve de una forma distinta, retos con tu propio cuerpo que casi nadie consigue, y una prueba que empieza en cuanto la miras. Todo es real y tiene un estudio detrás. Cuenta cuántas superas... y empezamos. Y un consejo: busca a alguien que esté cerca, porque en varias de estas pruebas lo divertido es comparar. Lo que a ti te sale, a la otra persona puede salirle justo al revés.",
+ "cierre_titulo": [
+  "¿CUÁNTAS HAS SUPERADO?",
+  "DÍMELO EN LOS COMENTARIOS"
+ ],
+ "cierre_guion": "¿Cuántas has superado de las nueve? Y, sobre todo... ¿qué número has visto en el círculo? Cuéntamelo en los comentarios, que los leo todos. Y si has hecho las pruebas con alguien, dime quién ha ganado. Si quieres más pruebas como estas, y más cosas que parecen mentira pero pasaron de verdad, suscríbete. Y ahora... no pienses en un oso blanco.",
  "capitulos": [
-  {"id": "PV134", "video": "videos/PV134_Una_B_o_un_13.mp4", "titulo": "¿UNA B O UN 13?", "recorte_final": 1.2,
-   "intro": "Número uno. Vas a ver un dibujo muy sencillo, una letra... o un número. Dilo en voz alta en cuanto aparezca, sin pensarlo. Lo curioso es que la respuesta no depende de tus ojos, sino de lo que estabas mirando justo antes."},
-  {"id": "PV142", "video": "videos/PV142_Que_numero_ves.mp4", "titulo": "¿QUÉ NÚMERO VES?", "recorte_final": 1.2,
-   "intro": "Número dos. Un círculo lleno de puntos de colores y un número escondido dentro. La mayoría lo ve a la primera. Pero en cualquier familia grande hay alguien que ve otra cosa... y muchas veces ni lo sabe."},
-  {"id": "PV137", "video": "videos/PV137_Mueve_las_orejas.mp4", "titulo": "MUEVE LAS OREJAS SIN TOCARLAS", "recorte_final": 1.2,
-   "intro": "Número tres. Un reto que se hace sentado y sin manos. Tienes los músculos para hacerlo, igual que un gato. El problema es que tus antepasados dejaron de usarlos hace muchísimo tiempo. A ver si tú eres de los pocos que pueden."},
-  {"id": "PV138", "video": "videos/PV138_Joven_o_anciana.mp4", "titulo": "¿JOVEN O ANCIANA?", "recorte_final": 1.2,
-   "intro": "Número cuatro. Un dibujo de hace más de cien años. Unos ven a una chica joven mirando hacia atrás. Otros, a una anciana de perfil. Y un estudio encontró algo curioso: lo que ves primero puede tener que ver con tu edad."},
-  {"id": "PV141", "video": "videos/PV141_Toca_tu_nariz_con_la_lengua.mp4", "titulo": "TOCA TU NARIZ CON LA LENGUA", "recorte_final": 1.2,
-   "intro": "Número cinco. Este es para hacer las caras más raras de todo el vídeo. Sin manos, solo con la lengua. Parece fácil, pero muy poca gente llega. Y los médicos hasta le han puesto nombre."},
-  {"id": "PV139", "video": "videos/PV139_Intenta_no_bostezar.mp4", "titulo": "INTENTA NO BOSTEZAR", "recorte_final": 1.2,
-   "intro": "Número seis. Aquí no tienes que hacer nada. Solo mirar. El reto empieza en cuanto ves la primera cara... y casi la mitad de la gente lo pierde antes de que termine. Vamos a ver si aguantas."},
-  {"id": "PV136", "video": "videos/PV136_Palmaditas_y_frota_la_barriga.mp4", "titulo": "PALMADITAS Y FROTA LA BARRIGA", "recorte_final": 1.2,
-   "intro": "Número siete. Un clásico de los patios de colegio, con truco. Hacer dos cosas a la vez con las manos lo consigue casi cualquiera. Lo difícil viene cuando hay que cambiar. Ponte cómodo y usa las dos manos."},
-  {"id": "PV135", "video": "videos/PV135_Desde_arriba_o_desde_abajo.mp4", "titulo": "¿DESDE ARRIBA O DESDE ABAJO?", "recorte_final": 1.2,
-   "intro": "Número ocho. Una caja dibujada con doce líneas, nada más. Fíjate bien en ella unos segundos. En algún momento va a dar la vuelta sola delante de tus ojos... aunque el dibujo no se mueva ni un pelo."},
-  {"id": "PV140", "video": "videos/PV140_No_pienses_en_un_oso_blanco.mp4", "titulo": "NO PIENSES EN UN OSO BLANCO", "recorte_final": 1.2,
-   "intro": "Y el número nueve, el más difícil de todos. Solo tienes que no pensar en una cosa durante diez segundos. Una sola. Parece lo más fácil del mundo... hasta que lo intentas. Un psicólogo lo comprobó con una campana."}
+  {
+   "id": "PV134",
+   "video": "videos/PV134_Una_B_o_un_13.mp4",
+   "titulo": "¿UNA B O UN 13?",
+   "recorte_final": 1.2,
+   "intro": "Número uno. Vas a ver un dibujo muy sencillo, una letra... o un número. Dilo en voz alta en cuanto aparezca, sin pensarlo. Lo curioso es que la respuesta no depende de tus ojos, sino de lo que estabas mirando justo antes. Prepárate, que aparece enseguida."
+  },
+  {
+   "id": "PV142",
+   "video": "videos/PV142_Que_numero_ves.mp4",
+   "titulo": "¿QUÉ NÚMERO VES?",
+   "recorte_final": 1.2,
+   "intro": "Número dos. Un círculo lleno de puntos de colores y un número escondido dentro. La mayoría lo ve a la primera. Pero en cualquier familia grande hay alguien que ve otra cosa... y muchas veces ni lo sabe. Así que, cuando lo veas, pregunta también a los que tengas al lado."
+  },
+  {
+   "id": "PV137",
+   "video": "videos/PV137_Mueve_las_orejas.mp4",
+   "titulo": "MUEVE LAS OREJAS SIN TOCARLAS",
+   "recorte_final": 1.2,
+   "intro": "Número tres. Un reto que se hace sentado y sin manos. Tienes los músculos para hacerlo, igual que un gato. El problema es que tus antepasados dejaron de usarlos hace muchísimo tiempo. A ver si tú eres de los pocos que pueden. Mírate en un espejo si puedes."
+  },
+  {
+   "id": "PV138",
+   "video": "videos/PV138_Joven_o_anciana.mp4",
+   "titulo": "¿JOVEN O ANCIANA?",
+   "recorte_final": 1.2,
+   "intro": "Número cuatro. Un dibujo de hace más de cien años. Unos ven a una chica joven mirando hacia atrás. Otros, a una anciana de perfil. Y un estudio encontró algo curioso: lo que ves primero puede tener que ver con tu edad. Di en voz alta lo primero que veas."
+  },
+  {
+   "id": "PV141",
+   "video": "videos/PV141_Toca_tu_nariz_con_la_lengua.mp4",
+   "titulo": "TOCA TU NARIZ CON LA LENGUA",
+   "recorte_final": 1.2,
+   "intro": "Número cinco. Este es para hacer las caras más raras de todo el vídeo. Sin manos, solo con la lengua. Parece fácil, pero muy poca gente llega. Y los médicos hasta le han puesto nombre. Si estás acompañado, haced la prueba a la vez."
+  },
+  {
+   "id": "PV139",
+   "video": "videos/PV139_Intenta_no_bostezar.mp4",
+   "titulo": "INTENTA NO BOSTEZAR",
+   "recorte_final": 1.2,
+   "intro": "Número seis. Aquí no tienes que hacer nada. Solo mirar. El reto empieza en cuanto ves la primera cara... y casi la mitad de la gente lo pierde antes de que termine. Vamos a ver si aguantas. Y si bostezas, no pasa nada: es lo normal."
+  },
+  {
+   "id": "PV136",
+   "video": "videos/PV136_Palmaditas_y_frota_la_barriga.mp4",
+   "titulo": "PALMADITAS Y FROTA LA BARRIGA",
+   "recorte_final": 1.2,
+   "intro": "Número siete. Un clásico de los patios de colegio, con truco. Hacer dos cosas a la vez con las manos lo consigue casi cualquiera. Lo difícil viene cuando hay que cambiar. Ponte cómodo y usa las dos manos. Y no vale ir despacio."
+  },
+  {
+   "id": "PV135",
+   "video": "videos/PV135_Desde_arriba_o_desde_abajo.mp4",
+   "titulo": "¿DESDE ARRIBA O DESDE ABAJO?",
+   "recorte_final": 1.2,
+   "intro": "Número ocho. Una caja dibujada con doce líneas, nada más. Fíjate bien en ella unos segundos. En algún momento va a dar la vuelta sola delante de tus ojos... aunque el dibujo no se mueva ni un pelo. Intenta que gire cuando tú quieras."
+  },
+  {
+   "id": "PV140",
+   "video": "videos/PV140_No_pienses_en_un_oso_blanco.mp4",
+   "titulo": "NO PIENSES EN UN OSO BLANCO",
+   "recorte_final": 1.2,
+   "intro": "Y el número nueve, el más difícil de todos. Solo tienes que no pensar en una cosa durante diez segundos. Una sola. Parece lo más fácil del mundo... hasta que lo intentas. Un psicólogo lo comprobó con una campana. Prepárate, que empezamos ya."
+  }
  ]
 }

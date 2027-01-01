@@ -275,6 +275,28 @@
    "youtube_id": "XwNBNQAnNOc",
    "miniatura_subida": true,
    "nota": "Primer intento a las 06:12 UTC falló por cupo de Windsor agotado; reintento a las 08:01 UTC (tras el reinicio) correcto."
+  },
+  {
+   "fecha": "2027-01-01",
+   "video": "largos/2027-01-01.mp4",
+   "miniatura": "largos/2027-01-01.jpg",
+   "titulo": "9 PRUEBAS que tu CEREBRO no puede pasar (¿cuántas superas?)",
+   "publicar": "2027-01-02T16:00:00+00:00",
+   "duracion_s": 487.6,
+   "mb": 67.4,
+   "shorts": [
+    "PV134",
+    "PV142",
+    "PV137",
+    "PV138",
+    "PV141",
+    "PV139",
+    "PV136",
+    "PV135",
+    "PV140"
+   ],
+   "youtube_id": null,
+   "miniatura_subida": false
   }
  ],
  "nota_2026-12-23": "Sin largo el 23-12: no quedan shorts libres en 30 días para 8–10 min. Desde ahora, un largo cada 3 días (próximo: montaje el 26-12, publicación el 27-12 16:00)."
