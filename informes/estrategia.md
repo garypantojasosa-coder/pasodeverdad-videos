@@ -240,3 +240,4 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | reto del cuerpo sentado, sin material, «1 de cada 10», CTA «siempre hay uno» | 18:00 | 27–33 s | Ganador en vistas (PV129, PV123); prueba de 27 s |
 | intenta_no (el reto empieza al mirar; broma para reenviar) | 13:00 | 29–33 s | En prueba (PV139 el 01-01, PV140 el 02-01) |
 | ilusiones de mirar fijo / preguntas trampa / mito / historias | — | — | Retirados de IG |
+- 01-01-2027 (13:00): IG 31-12 cerrado = 905 vistas (−76 %, Nochevieja), 0 compartidos; FB 2.085 impresiones (+152 %), 88 seguidores (+6); YouTube 29-12 = 33 vistas (+14 %). PV137 publicado en las tres redes. Cambios: «(pruébalo)» en el título de YouTube de todos los retos con el cuerpo (campo `titulo_youtube` en cola.json; ya en PV141); cierre de PV138 pidiendo la edad en comentarios; el largo del 04-01 con molde «COMPROBAR / (pruébalo)» y retos hacibles, no tests ni historias.
