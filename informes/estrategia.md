@@ -241,3 +241,14 @@ Objetivo del usuario: que Instagram, YouTube y Facebook despeguen lo antes posib
 | intenta_no (el reto empieza al mirar; broma para reenviar) | 13:00 | 29–33 s | En prueba (PV139 el 01-01, PV140 el 02-01) |
 | ilusiones de mirar fijo / preguntas trampa / mito / historias | — | — | Retirados de IG |
 - 01-01-2027 (13:00): IG 31-12 cerrado = 905 vistas (−76 %, Nochevieja), 0 compartidos; FB 2.085 impresiones (+152 %), 88 seguidores (+6); YouTube 29-12 = 33 vistas (+14 %). PV137 publicado en las tres redes. Cambios: «(pruébalo)» en el título de YouTube de todos los retos con el cuerpo (campo `titulo_youtube` en cola.json; ya en PV141); cierre de PV138 pidiendo la edad en comentarios; el largo del 04-01 con molde «COMPROBAR / (pruébalo)» y retos hacibles, no tests ni historias.
+
+## Formatos desde el 03-01
+| Formato | Hueco | Duración | Estado |
+|---|---|---|---|
+| intenta_no (el reto empieza al mirar; el envío es la broma) | 18:00 y 21:30 | 28–33 s | **Ganador en compartidos (PV139 4,9/1.000, récord)**; PV140 por medir |
+| reto del cuerpo con destinatario claro («a tus padres», «siempre hay uno en la familia») | 13:00 | 27–31 s | Ganador en vistas (PV137 1.262 + 2 envíos a las 13:00) |
+| test_que_ves con dato sobre la persona | — (vuelve si PV142 ≥ 3/1.000) | 30–33 s | En espera; fuerte en FB (PV138 1.054) |
+| ilusiones de mirar fijo / preguntas trampa / mito / historias | — | — | Retirados de IG |
+- 02-01-2027: **IG 01-01 = 4.752 vistas (+423 %, récord del plan), 10 compartidos (récord), 88 interacciones**; FB 2.208 impresiones (+6 %), 90 seguidores (+2); YouTube sin datos (cuota de Windsor agotada, decimocuarto día). PV139 (intenta no bostezar) 1.633 y 8 envíos; PV137 (orejas) 1.262 y 2; PV138 (joven/anciana) 1.388 y 0 (mejor de FB, 1.054).
+- 02-01-2027: tanda del 03-01 (domingo): PV143 «¿Aguantas 10 segundos a la pata coja?» (13:00, 29,9 s, cronómetro real, dato del Br J Sports Med 2022, «mándaselo a tus padres»), PV144 «Intenta no sonreír» (18:00, 28,6 s, «al más serio de la familia»), PV145 «Ahora estás viendo tu nariz» (21:30, 28,5 s, broma «mira tu nariz»).
+- 02-01-2027: YouTube Shorts extra = 0 (sin datos; la condición no se puede comprobar). Sin largo hoy (cada 3 días): hoy 16:00 se estrena 20QSCcOxh1U; el siguiente se monta el 04-01 con PV140–PV148 para el 05-01, con molde «intenta no… / pruébalo».
